@@ -12,7 +12,7 @@ const squares = 'M3.75 6A2.25 2.25 0 0 1 6 3.75h2.25A2.25 2.25 0 0 1 10.5 6v2.25
 // Active icons are filled, inactive ones outlined.
 const fill = (active: boolean) => active
   ? { fill: 'currentColor' }
-  : { fill: 'none', stroke: 'currentColor', 'stroke-width': 1.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' };
+  : { fill: 'none', stroke: 'currentColor', 'stroke-width': 1.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' } as const;
 
 const favLabel = favActive ? 'Show all books' : 'Show favorites';
 const gridLabel = gridActive ? 'Switch to list view' : 'Switch to grid view';

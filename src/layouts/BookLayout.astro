@@ -4,16 +4,18 @@ import Footer from '@components/Footer.astro';
 import MainNav from '@components/MainNav.astro'; // logo, nav
 import BuyBook from '@components/BuyBook.astro';
 import { formatDate } from '../lib/format';
+import siteMeta from '../site-meta.config';
 
 const { title, author, coverImage, added, reread, library, bookshop, amazon, other } = Astro.props;
 const bookCover = `/covers/${coverImage}`;
 const pageTitle = `${title} by ${author}`;
+const description = `${pageTitle}, from ${siteMeta.title}.`;
 const permalink = Astro.url.href;
 ---
 
 <html lang="en">
 	<head>
-		<BaseHead {pageTitle} {permalink} />
+		<BaseHead {pageTitle} {description} {permalink} />
 	</head>
 
 	<body>
