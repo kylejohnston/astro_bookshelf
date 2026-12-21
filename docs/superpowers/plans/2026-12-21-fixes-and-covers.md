@@ -111,7 +111,7 @@ test('titles and authors survive a YAML round trip', () => {
 
 **Files:**
 - Create: `src/lib/urls.ts`, `src/lib/description.ts`, `src/pages/sitemap.xml.ts`
-- Modify: `src/components/BaseHead.astro`, `src/components/BookShelf.astro`, `src/layouts/BookLayout.astro`, `src/pages/book/[...slug].astro`, `src/pages/[...page].astro`, `src/pages/list.astro`, `src/pages/favorites.astro`, `src/pages/about.astro`, `src/pages/rss.xml.js`, `public/robots.txt`
+- Modify: `src/components/BaseHead.astro`, `src/components/BookShelf.astro`, `src/layouts/BookLayout.astro`, `src/pages/book/[...slug].astro`, `src/pages/[...page].astro`, `src/pages/list.astro`, `src/pages/favorites.astro`, `src/pages/about.astro`, `public/robots.txt`
 - Test: `tests/lib.test.ts`
 
 **Interfaces:**
@@ -144,13 +144,14 @@ test('descriptions are short plain text', () => {
 
 - [ ] **Step 2:** Run `npm test`. Expected: the new tests fail because the modules do not exist.
 - [ ] **Step 3:** Implement the three functions. `plainDescription` uses the first paragraph, and returns the fallback if the body is empty or starts with a heading.
-- [ ] **Step 4:** Use `bookPath` for every book link, including RSS and the list page.
+- [ ] **Step 4:** Use `bookPath` for every book link on the site, including the list page. Leave the links in `rss.xml.js` unchanged: the feed uses them as item IDs, so changing them could show all 298 books as new to subscribers.
 - [ ] **Step 5:** In `BaseHead`, output `<link rel="canonical">` and an `og:url` with the same value. Replace the `<a rel="me">` with `<link rel="me" href="https://mastodon.online/@kylejohnston">`. `image` defaults to the existing `/social.png?v=1` and `card` to `summary_large_image`.
 - [ ] **Step 6:** Book pages pass `plainDescription(book.body, ...)`, with the current description as the fallback. They also pass `card="summary"` and an absolute JPEG URL made with `getImage({ src: coverImage, width: 600, format: 'jpeg' })`.
 - [ ] **Step 7:** Pages after the first are titled `Kyle Johnston’s Bookshelf · Page N`.
 - [ ] **Step 8:** Write the sitemap endpoint, listing home, list, favorites, about and all books with canonical URLs. Add `Sitemap: https://books.kyleio.com/sitemap.xml` to `robots.txt`.
 - [ ] **Step 9: Verify.** Run `npm test`, `npx astro check` and `npm run build`. Then, in `dist`:
-  - No `href="/book/…/"` with a trailing slash remains in any HTML file or in `rss.xml`.
+  - No `href="/book/…/"` with a trailing slash remains in any HTML file.
+  - The `<guid>` values in `rss.xml` are identical to those in a build of `main`.
   - Every page has exactly one canonical URL, equal to its `og:url`, with no `.html`.
   - The sitemap has 302 URLs.
   - In `book/1q84.html`, `og:image` is an absolute `.jpeg` or `.jpg` URL whose file exists in `dist`.

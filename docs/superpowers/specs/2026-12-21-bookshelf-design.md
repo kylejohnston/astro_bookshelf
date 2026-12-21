@@ -77,7 +77,7 @@ Run `/init` first, because the project has no `CLAUDE.md`.
 
 **Links and metadata**
 
-- Link to `/book/<slug>` without a trailing slash everywhere, including RSS. This removes a redirect from every click.
+- Link to `/book/<slug>` without a trailing slash everywhere on the site. This removes a redirect from every click. RSS links stay as they are, because the feed uses them as item IDs and changing them could show every book as new to subscribers.
 - Add canonical URLs. `og:url` matches the canonical and has no `.html`.
 - Paginated pages get their own title and canonical URL.
 - Each book page uses its own cover as a JPEG social image, and a description that starts with the book's own text.
