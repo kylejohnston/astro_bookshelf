@@ -7,12 +7,14 @@ export interface Props {
 	description: string;
 	image?: string; // absolute URL
 	card?: 'summary' | 'summary_large_image';
+	noindex?: boolean;
 }
 const {
 	pageTitle,
 	description,
 	image = new URL('/social.png?v=1', Astro.site).href,
 	card = 'summary_large_image',
+	noindex = false,
 } = Astro.props;
 const canonical = canonicalUrl(Astro.url.pathname, Astro.site!);
 ---
@@ -29,7 +31,7 @@ const canonical = canonicalUrl(Astro.url.pathname, Astro.site!);
 <title>{pageTitle}</title>
 <meta name="title" content={pageTitle} />
 <meta name="description" content={description} />
-<link rel="canonical" href={canonical} />
+{noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
 
 <!-- Open Graph / Facebook -->
 <meta property="og:type" content="website" />
