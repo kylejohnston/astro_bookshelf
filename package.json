@@ -13,6 +13,7 @@
     "preview": "astro preview",
     "deploy": "npm run build && wrangler deploy",
     "dev:cf": "npm run build && wrangler dev",
+    "test": "node --import tsx --test tests/*.test.ts",
     "admin": "tsx scripts/admin.ts",
     "add": "tsx scripts/admin.ts create"
   },

@@ -20,10 +20,13 @@ export function generateSlug(title: string): string {
 
 /**
  * Format a date for frontmatter
- * Uses ISO 8601 format: YYYY-MM-DD
+ * Uses ISO 8601 format: YYYY-MM-DD, in local time so that a book added in
+ * the evening doesn't get tomorrow's (UTC) date
  */
 export function formatDate(date: Date = new Date()): string {
-  return date.toISOString().split('T')[0];
+  const month = String(date.getMonth() + 1).padStart(2, '0');
+  const day = String(date.getDate()).padStart(2, '0');
+  return `${date.getFullYear()}-${month}-${day}`;
 }
 
 /**

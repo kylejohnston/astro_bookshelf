@@ -6,6 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 - `npm run dev`: development server
 - `npm run build`: production build to `dist/`, including the Pagefind search index
+- `npm test`: unit tests; run one file with `node --import tsx --test tests/admin.test.ts`
 - `npm run check`: generate Worker types, then type-check
 - `npm run dev:cf`: build, then serve through Wrangler, which handles clean URLs and 404s as production does
 - `npm run add`: add a book through the interactive CLI (`npm run admin` for the full menu)
