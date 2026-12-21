@@ -3,7 +3,7 @@ title: "Continuous Discovery Habits, Discover Products that Create Customer Valu
 author: Teresa Torres
 startDate: 2023-06-14
 finishDate: 2023-09-22
-added: 2023-07-1
+added: 2023-07-01
 notes: false
 coverImage: continuous-discovery-habits.webp
 library: https://share.libbyapp.com/title/6271426

@@ -1,7 +1,7 @@
 ---
 title: "This Time Tomorrow, A Novel"
 author: Emma Straub
-startDate: 2023 Feb 26
+startDate: 2023-02-26
 finishDate: 2023-03-17
 added: 2023-03-18
 notes: false

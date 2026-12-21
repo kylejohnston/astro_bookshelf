@@ -4,7 +4,7 @@ author: Josh Weltman
 # startDate:
 finishDate: 2015-04-17
 added: 2015-04-17
-notes: false
+notes: true
 coverImage: seducing-strangers.webp
 # library:
 bookshop: https://bookshop.org/books/seducing-strangers-how-to-get-people-to-buy-what-you-re-selling-the-little-black-book-of-advertising-secrets/9780761181750

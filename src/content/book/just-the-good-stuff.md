@@ -2,8 +2,8 @@
 title: "Just the Good Stuff"
 author: Jim VandeHei
 startDate: 2025-01-26
-finishDate: 2025 Feb 1
-added: 2025 Feb 1
+finishDate: 2025-02-01
+added: 2025-02-01
 notes: true
 coverImage: just-the-good-stuff.webp
 library: https://share.libbyapp.com/title/9991701

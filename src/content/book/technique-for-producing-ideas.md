@@ -2,8 +2,8 @@
 title: "A Technique for Producing Ideas"
 author: James Webb Young
 #startDate:
-finishDate: 2016 Feb 27
-added: 2016 Feb 27
+finishDate: 2016-02-27
+added: 2016-02-27
 notes: true
 coverImage: technique-for-producing-ideas.webp
 # library:

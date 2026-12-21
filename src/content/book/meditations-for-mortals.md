@@ -1,7 +1,7 @@
 ---
 title: "Meditations for Mortals"
 author: Oliver Burkeman
-startDate: 2025-01-5
+startDate: 2025-01-05
 finishDate: 2025-01-25
 added: 2025-01-25
 notes: true

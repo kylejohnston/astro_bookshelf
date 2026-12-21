@@ -2,8 +2,8 @@
 title: "Annihilation"
 author: Jeff VanderMeer
 #startDate:
-finishDate: 2020 Feb 15
-added: 2020 Feb 15
+finishDate: 2020-02-15
+added: 2020-02-15
 notes: false
 coverImage: annihilation.webp
 library: https://share.libbyapp.com/title/1377954

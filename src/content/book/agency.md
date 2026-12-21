@@ -1,7 +1,7 @@
 ---
 title: "Agency"
 author: William Gibson
-startDate: 2024 Feb 18
+startDate: 2024-02-18
 finishDate: 2024-03-12
 added: 2024-03-12
 notes: false

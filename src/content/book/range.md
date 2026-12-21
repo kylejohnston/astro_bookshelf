@@ -2,8 +2,8 @@
 title: "Range: Why Generalists Triumph in a Specialized World"
 author: David Epstein
 #startDate:
-finishDate: 2021 Feb 21
-added: 2021 Feb 21
+finishDate: 2021-02-21
+added: 2021-02-21
 notes: true
 coverImage: range.webp
 library: https://share.libbyapp.com/title/4265158

@@ -2,8 +2,8 @@
 title: "The Peripheral"
 author: William Gibson
 startDate: 2024-01-15
-finishDate: 2024 Feb 10
-added: 2024 Feb 10
+finishDate: 2024-02-10
+added: 2024-02-10
 notes: true
 coverImage: the-peripheral.webp
 library: https://share.libbyapp.com/title/1744279

@@ -2,8 +2,8 @@
 title: "The Outlier: The Unfinished Presidency of Jimmy Carter"
 author: Kai Bird
 startDate: 2022-01-17
-finishDate: 2022 Feb 04
-added: 2022 Feb 04
+finishDate: 2022-02-04
+added: 2022-02-04
 coverImage: outlier.webp
 library: https://share.libbyapp.com/title/5775731
 bookshop: https://bookshop.org/books/the-outlier-the-unfinished-presidency-of-jimmy-carter/9780451495235

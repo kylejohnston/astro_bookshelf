@@ -2,7 +2,7 @@
 title: "The Creative Act: A Way of Being"
 author: Rick Rubin
 startDate: 2023-01-30
-finishDate: 2023 Feb 25
+finishDate: 2023-02-25
 added: 2023-01-30
 notes: true
 favorite: true

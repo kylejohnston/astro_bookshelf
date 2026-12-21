@@ -1,9 +1,9 @@
 ---
 title: "Reinvention In Middle America — Innovation From the Interior"
 author: Sparks & Honey
-startDate: 2018 Feb 14
-finishDate: 2018 Feb 14
-added: 2018 Feb 14
+startDate: 2018-02-14
+finishDate: 2018-02-14
+added: 2018-02-14
 notes: false
 coverImage: reinvention-in-middle-america.webp
 library: https://share.libbyapp.com/title/
