@@ -1,6 +1,6 @@
 # Bookshelf: covers, genres, search, years and notes
 
-Date: 2026-12-21. Status: awaiting approval.
+Date: 2026-12-21. Status: approved 2026-12-21.
 
 Items marked **(my call)** are Claude's proposals that Kyle has not explicitly confirmed.
 
