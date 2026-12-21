@@ -10,7 +10,6 @@ import siteMeta from '../site-meta.config';
 
 let pageTitle = `${siteMeta.title} · Favorites`
 let description = 'My favorite books from the collection.';
-let permalink = new URL('/favorites/', Astro.site).href;
 
 // Get all favorite books, sorted by most recently added
 const favoriteBooks = (await getCollection('book'))
@@ -25,7 +24,7 @@ const favoriteBooks = (await getCollection('book'))
 <html lang="en">
 
 <head>
-    <BaseHead {pageTitle} {description} {permalink} />
+    <BaseHead {pageTitle} {description} />
 </head>
 
 <body>
