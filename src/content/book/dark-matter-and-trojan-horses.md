@@ -4,7 +4,7 @@ author: Dan Hill
 finishDate: 2018-06-07
 added: 2018-06-07
 notes: true
-coverImage: dark-matter-and-trojan-horses.webp
+coverImage: ../../assets/covers/dark-matter-and-trojan-horses.webp
 # library:
 # bookshelf:
 amazon: https://www.amazon.com/Dark-Matter-Trojan-Horses-Vocabulary/dp/0992914639

@@ -5,7 +5,7 @@ author: Rudyard Kipling
 finishDate: 2018-09-02
 added: 2018-09-02
 notes: false
-coverImage: the-jungle-book.webp
+coverImage: ../../assets/covers/the-jungle-book.webp
 library: https://share.libbyapp.com/title/432638
 bookshop: https://bookshop.org/books/the-jungle-book-official-edition/9781673300826
 amazon: https://www.amazon.com/Jungle-Book-Rudyard-Kipling/dp/1503332543

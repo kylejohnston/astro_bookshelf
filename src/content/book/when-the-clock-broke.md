@@ -5,7 +5,7 @@ startDate: 2024-06-26
 finishDate: 2024-07-07
 added: 2024-07-07
 notes: false
-coverImage: when-the-clock-broke.webp
+coverImage: ../../assets/covers/when-the-clock-broke.webp
 library: https://share.libbyapp.com/title/10146392
 bookshop: https://bookshop.org/book/9780374605445
 amazon: https://amazon.com/dp/0374605440

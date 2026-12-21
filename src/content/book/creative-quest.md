@@ -5,7 +5,7 @@ author: Questlove
 finishDate: 2018-05-23
 added: 2018-05-23
 notes: true
-coverImage: creative-quest.webp
+coverImage: ../../assets/covers/creative-quest.webp
 library: https://share.libbyapp.com/title/3535686
 bookshop: https://bookshop.org/books/creative-quest/9780062670571
 amazon: https://www.amazon.com/Creative-Quest-Questlove/dp/0062670557

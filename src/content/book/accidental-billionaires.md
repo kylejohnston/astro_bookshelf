@@ -5,7 +5,7 @@ author: Ben Mezrich
 finishDate: 2019-10-16
 added: 2019-10-16
 notes: false
-coverImage: the-accidental-billionaires.webp
+coverImage: ../../assets/covers/the-accidental-billionaires.webp
 library: https://share.libbyapp.com/title/220482
 bookshop: https://bookshop.org/books/the-accidental-billionaires-the-founding-of-facebook-a-tale-of-sex-money-genius-and-betrayal/9780307740984
 amazon: https://www.amazon.com/Accidental-Billionaires-Founding-Facebook-Betrayal/dp/0307740986

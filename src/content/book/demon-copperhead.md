@@ -5,7 +5,7 @@ startDate: 2025-09-07
 finishDate: 2025-09-21
 added: 2025-09-21
 notes: false
-coverImage: demon-copperhead.webp
+coverImage: ../../assets/covers/demon-copperhead.webp
 library: https://share.libbyapp.com/title/8723752
 bookshop: https://bookshop.org/book/9780063251984
 amazon: https://amazon.com/dp/8383570171

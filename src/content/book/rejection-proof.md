@@ -6,7 +6,7 @@ finishDate: 2025-08-13
 added: 2025-08-13
 notes: false
 favorite: true
-coverImage: rejection-proof.webp
+coverImage: ../../assets/covers/rejection-proof.webp
 library: https://share.libbyapp.com/title/2207306
 bookshop: https://bookshop.org/book/9780804141383
 amazon: https://amazon.com/dp/080414138X

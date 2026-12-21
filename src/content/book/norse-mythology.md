@@ -5,7 +5,7 @@ author: Neil Gaiman
 finishDate: 2018-12-15
 added: 2018-12-15
 notes: false
-coverImage: norse-mythology.webp
+coverImage: ../../assets/covers/norse-mythology.webp
 library: https://share.libbyapp.com/title/2833420
 bookshop: https://bookshop.org/books/norse-mythology-9781410499493/9780393356182
 amazon: https://www.amazon.com/Norse-Mythology-Neil-Gaiman/dp/039360909X

@@ -5,7 +5,7 @@ author: Ted Chiang
 finishDate: 2019-06-22
 added: 2019-06-22
 notes: true
-coverImage: exhalation.webp
+coverImage: ../../assets/covers/exhalation.webp
 library: https://share.libbyapp.com/title/4387263
 bookshop: https://bookshop.org/books/exhalation/9781101972083
 amazon: https://www.amazon.com/Exhalation-Stories-Ted-Chiang/dp/1101947888

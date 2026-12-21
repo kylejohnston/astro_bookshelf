@@ -5,7 +5,7 @@ author: Neal Asher
 finishDate: 2016-11-30
 added: 2016-11-30
 notes: false
-coverImage: dark-intelligence.webp
+coverImage: ../../assets/covers/dark-intelligence.webp
 library: https://share.libbyapp.com/title/
 bookshop: https://bookshop.org/books/dark-intelligence-transformation-book-one/9781597808446
 amazon: https://www.amazon.com/Dark-Intelligence-Transformation-Book-One/dp/159780844X

@@ -5,7 +5,7 @@ author: David Passiak
 finishDate: 2017-04-17
 added: 2017-04-17
 notes: false
-coverImage: empower.webp
+coverImage: ../../assets/covers/empower.webp
 # library:
 bookshop: https://bookshop.org/books/empower-how-to-co-create-the-future-9780989823326/9780989823326
 amazon: https://www.amazon.com/Empower-Co-Create-Future-David-Passiak/dp/0989823326

@@ -5,7 +5,7 @@ startDate: 2024-05-27
 finishDate: 2024-06-03
 added: 2024-06-03
 notes: true
-coverImage: lincoln-in-the-bardo.webp
+coverImage: ../../assets/covers/lincoln-in-the-bardo.webp
 library: https://share.libbyapp.com/title/2914958
 bookshop: https://bookshop.org/book/9780812985405
 amazon: https://amazon.com/dp/0812985400

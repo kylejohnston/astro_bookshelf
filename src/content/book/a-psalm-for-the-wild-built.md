@@ -6,7 +6,7 @@ finishDate: 2026-02-11
 added: 2026-02-11
 notes: false
 favorite: false
-coverImage: psalm-for-the-wild-built.webp
+coverImage: ../../assets/covers/psalm-for-the-wild-built.webp
 library: 'https://share.libbyapp.com/title/5704689'
 bookshop: 'https://bookshop.org/book/9781250236210'
 amazon: 'https://amazon.com/dp/1250236215'

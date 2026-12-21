@@ -4,7 +4,7 @@ author: Lindsay Ellis
 #startDate:
 finishDate: 2021-09-21
 added: 2021-09-21
-coverImage: axioms-end.webp
+coverImage: ../../assets/covers/axioms-end.webp
 library: https://share.libbyapp.com/title/5042640
 bookshop: https://bookshop.org/books/axiom-s-end-9781250798138/9781250798138
 amazon: https://www.amazon.com/Axioms-End-A-Novel/dp/B082VK6CLT/

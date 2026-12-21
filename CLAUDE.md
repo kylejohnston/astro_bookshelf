@@ -20,6 +20,7 @@ Cloudflare builds and deploys the site whenever a commit reaches `main` on GitHu
 This is a static Astro site listing books Kyle has read. Every page is generated from one content collection, `book`, with one Markdown file per book in `src/content/book/`. The schema is in `src/content.config.ts`. The file name is the URL slug.
 
 - **Book files:** the body starts with a description. Reading highlights follow under a `### Notes & Highlights` heading as blockquotes, and `notes: true` in the frontmatter turns on the notes badge. Dates are `YYYY-MM-DD`. Books sort by `reread`, falling back to `added`.
+- **Covers:** files live in `src/assets/covers/`, and `coverImage` is a path relative to the book file. Astro resizes them at build time, and a missing file fails the build.
 - **Shelf views:** `src/pages/[...page].astro` is the paginated home page, `list.astro` shows every book as text, and `favorites.astro` shows books with `favorite: true`.
 - **Clean URLs:** `build.format` is `file`, so pages are written as `name.html` and Cloudflare serves them as `/name`. `Astro.url` includes `.html` during a build.
 - **Search:** Pagefind indexes only elements inside `data-pagefind-body`, which is the article in `src/layouts/BookLayout.astro`.

@@ -6,7 +6,7 @@ finishDate: 2021-09-06
 added: 2021-09-06
 reread: 2026-06-20
 notes: true
-coverImage: what-i-talk-about-when-i-talk-about-running.webp
+coverImage: ../../assets/covers/what-i-talk-about-when-i-talk-about-running.webp
 library: https://share.libbyapp.com/title/148536
 bookshop: https://bookshop.org/books/what-i-talk-about-when-i-talk-about-running-a-memoir/9780307389831
 amazon: https://www.amazon.com/What-Talk-About-When-Running/dp/0307389839/

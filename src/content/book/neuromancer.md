@@ -4,7 +4,7 @@ author: William Gibson
 startDate: 2022-05-22
 finishDate: 2022-05-29
 added: 2022-05-29
-coverImage: neuromancer.webp
+coverImage: ../../assets/covers/neuromancer.webp
 library: https://share.libbyapp.com/title/612607
 bookshop: https://bookshop.org/books/neuromancer/9780441007462
 amazon: https://www.amazon.com/Neuromancer-William-Gibson/dp/0441007465/

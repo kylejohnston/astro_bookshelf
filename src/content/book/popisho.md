@@ -5,7 +5,7 @@ startDate: 2022-10-16
 finishDate: 2022-11-04
 added: 2022-10-16
 notes: true
-coverImage: popisho.webp
+coverImage: ../../assets/covers/popisho.webp
 library: https://share.libbyapp.com/title/5460586
 bookshop: https://bookshop.org/books/popisho-9781250829634/9780374602451
 amazon: https://www.amazon.com/Popisho-Novel-Leone-Ross/dp/037460245X

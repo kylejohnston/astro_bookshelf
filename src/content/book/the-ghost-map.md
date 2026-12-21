@@ -5,7 +5,7 @@ startDate: 2023-12-15
 finishDate: 2023-12-18
 added: 2023-12-18
 notes: false
-coverImage: the-ghost-map.webp
+coverImage: ../../assets/covers/the-ghost-map.webp
 library: https://share.libbyapp.com/title/204469
 bookshop: https://bookshop.org/book/9781594482694
 amazon: https://amazon.com/dp/1594482691

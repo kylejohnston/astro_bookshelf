@@ -5,7 +5,7 @@ startDate: 2023-04-07
 finishDate: 2023-05-14
 added: 2023-04-07
 notes: false
-coverImage: sparrow.webp
+coverImage: ../../assets/covers/sparrow.webp
 library: https://share.libbyapp.com/title/164466
 bookshop: https://bookshop.org/p/books/the-sparrow-mary-doria-russell/7472159
 amazon: https://www.amazon.com/Sparrow-Novel-Book-ebook/dp/B000SEIFGO

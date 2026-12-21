@@ -5,7 +5,7 @@ startDate: 2024-01-02
 finishDate: 2024-01-03
 added: 2024-01-03
 notes: true
-coverImage: the-machine-stops.webp
+coverImage: ../../assets/covers/the-machine-stops.webp
 # library: https://share.libbyapp.com/title/
 bookshop: https://bookshop.org/book/9781609420666
 amazon: https://amazon.com/dp/1434442047

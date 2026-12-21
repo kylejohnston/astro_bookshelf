@@ -5,7 +5,7 @@ author: James Baldwin
 finishDate: 2020-07-29
 added: 2020-07-29
 notes: false
-coverImage: the-fire-next-time.webp
+coverImage: ../../assets/covers/the-fire-next-time.webp
 library: https://share.libbyapp.com/title/1377488
 bookshop: https://bookshop.org/books/the-fire-next-time/9780679744726
 amazon: https://www.amazon.com/Fire-Next-Time-James-Baldwin/dp/067974472X

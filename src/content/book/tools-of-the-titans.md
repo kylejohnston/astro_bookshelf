@@ -6,7 +6,7 @@ finishDate: 2016-12-30
 added: 2016-12-30
 notes: false
 favorite: false
-coverImage: tools-of-the-titans.webp
+coverImage: ../../assets/covers/tools-of-the-titans.webp
 library: https://share.libbyapp.com/title/2841912
 bookshop: https://bookshop.org/book/9798507251766
 amazon: https://amazon.com/dp/1328683788

@@ -4,7 +4,7 @@ author: Kai Bird
 startDate: 2022-01-17
 finishDate: 2022-02-04
 added: 2022-02-04
-coverImage: outlier.webp
+coverImage: ../../assets/covers/outlier.webp
 library: https://share.libbyapp.com/title/5775731
 bookshop: https://bookshop.org/books/the-outlier-the-unfinished-presidency-of-jimmy-carter/9780451495235
 amazon: https://www.amazon.com/Outlier-Unfinished-Presidency-Jimmy-Carter/dp/0451495233

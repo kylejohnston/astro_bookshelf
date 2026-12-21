@@ -5,7 +5,7 @@ startDate: 2025-04-28
 finishDate: 2025-05-03
 added: 2025-05-03
 notes: false
-coverImage: employees.webp
+coverImage: ../../assets/covers/employees.webp
 library: https://share.libbyapp.com/title/7973273
 bookshop: https://bookshop.org/book/9780811234825
 amazon: https://amazon.com/dp/0811234827

@@ -4,7 +4,7 @@ author: Emily St. John Mandel
 #startDate:
 finishDate: 2021-09-12
 added: 2021-09-12
-coverImage: station-eleven.webp
+coverImage: ../../assets/covers/station-eleven.webp
 library: https://share.libbyapp.com/title/1638062
 bookshop: https://bookshop.org/books/station-eleven-9781594138829/9780804172448
 amazon: https://www.amazon.com/Station-Eleven-Emily-John-Mandel/dp/0804172447/

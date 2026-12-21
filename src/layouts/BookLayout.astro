@@ -1,4 +1,5 @@
 ---
+import { Image } from 'astro:assets';
 import BaseHead from '@components/BaseHead.astro'; // <head>
 import Footer from '@components/Footer.astro';
 import MainNav from '@components/MainNav.astro'; // logo, nav
@@ -7,7 +8,6 @@ import { formatDate } from '../lib/format';
 import siteMeta from '../site-meta.config';
 
 const { title, author, coverImage, added, reread, library, bookshop, amazon, other } = Astro.props;
-const bookCover = `/covers/${coverImage}`;
 const pageTitle = `${title} by ${author}`;
 const description = `${pageTitle}, from ${siteMeta.title}.`;
 const permalink = Astro.url.href;
@@ -38,13 +38,13 @@ const permalink = Astro.url.href;
           </section>
         </main>
         <div class="book-cover-col">
-            <img
-              src={bookCover}
+            <Image
+              src={coverImage}
               alt={pageTitle}
-              width="480"
-              height="960"
-              loading="lazy"
-              decoding="async"
+              width={480}
+              widths={[480, 960]}
+              sizes="(min-width: 1024px) 480px, 90vw"
+              loading="eager"
               class="book-cover lg:!sticky lg:top-8"
               />
         </div>

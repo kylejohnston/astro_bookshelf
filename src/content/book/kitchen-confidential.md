@@ -5,7 +5,7 @@ author: Anthony Bourdain
 finishDate: 2021-07-24
 added: 2021-07-24
 notes: true
-coverImage: kitchen-confidential.webp
+coverImage: ../../assets/covers/kitchen-confidential.webp
 library: https://share.libbyapp.com/title/456923
 bookshop: https://bookshop.org/books/kitchen-confidential-adventures-in-the-culinary-underbelly-9780060899226/9780060899226
 amazon: https://www.amazon.com/Kitchen-Confidential-Updated-Adventures-Underbelly/dp/0060899220/

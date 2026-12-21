@@ -5,7 +5,7 @@ startDate: 2025-04-07
 finishDate: 2025-04-08
 added: 2025-04-08
 notes: false
-coverImage: tusks-of-extinction.webp
+coverImage: ../../assets/covers/tusks-of-extinction.webp
 library: https://share.libbyapp.com/title/9768960
 bookshop: https://bookshop.org/book/9781250855527
 amazon: https://amazon.com/dp/1250855527

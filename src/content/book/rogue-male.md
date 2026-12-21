@@ -6,7 +6,7 @@ finishDate: 2026-05-05
 added: 2026-05-05
 notes: false
 favorite: false
-coverImage: rogue-male.webp
+coverImage: ../../assets/covers/rogue-male.webp
 library: https://share.libbyapp.com/title/489944
 bookshop: https://bookshop.org/book/9781590172438
 amazon: https://amazon.com/dp/1590172434

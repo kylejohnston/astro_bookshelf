@@ -5,7 +5,7 @@ startDate: 2025-01-26
 finishDate: 2025-02-01
 added: 2025-02-01
 notes: true
-coverImage: just-the-good-stuff.webp
+coverImage: ../../assets/covers/just-the-good-stuff.webp
 library: https://share.libbyapp.com/title/9991701
 bookshop: https://bookshop.org/book/9780593796375
 amazon: https://amazon.com/dp/0593796373

@@ -4,7 +4,7 @@ author: Colson Whitehead
 startDate: 2022-03-26
 finishDate: 2022-04-10
 added: 2022-04-10
-coverImage: zone-one.webp
+coverImage: ../../assets/covers/zone-one.webp
 library: https://share.libbyapp.com/title/567409
 bookshop: https://bookshop.org/books/zone-one/9780307455178
 amazon: https://www.amazon.com/Zone-One-Colson-Whitehead/dp/0307455173

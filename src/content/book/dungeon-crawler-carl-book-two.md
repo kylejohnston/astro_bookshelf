@@ -5,7 +5,7 @@ startDate: 2025-09-07
 finishDate: 2025-09-28
 added: 2025-09-28
 notes: false
-coverImage: dungeon-crawler-carl-book-two.webp
+coverImage: ../../assets/covers/dungeon-crawler-carl-book-two.webp
 library: https://share.libbyapp.com/title/12353916
 bookshop: https://bookshop.org/book/9780593820261
 amazon: https://amazon.com/dp/0593820266

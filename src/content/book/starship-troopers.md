@@ -5,7 +5,7 @@ startDate: 2025-04-13
 finishDate: 2025-04-26
 added: 2025-04-26
 notes: false
-coverImage: starship-troopers.webp
+coverImage: ../../assets/covers/starship-troopers.webp
 library: https://share.libbyapp.com/title/584713
 bookshop: https://bookshop.org/book/9780441014101
 amazon: https://amazon.com/dp/0441014100

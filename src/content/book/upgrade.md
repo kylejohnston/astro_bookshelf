@@ -5,7 +5,7 @@ startDate: 2025-06-28
 finishDate: 2025-06-29
 added: 2025-06-29
 notes: false
-coverImage: upgrade.webp
+coverImage: ../../assets/covers/upgrade.webp
 library: https://share.libbyapp.com/title/7458189
 bookshop: https://bookshop.org/book/9780593157527
 amazon: https://amazon.com/dp/0593157524

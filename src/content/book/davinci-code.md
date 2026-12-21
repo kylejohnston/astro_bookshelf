@@ -6,7 +6,7 @@ finishDate: 2025-12-27
 added: 2025-12-27
 notes: false
 favorite: false
-coverImage: davinci-code.webp
+coverImage: ../../assets/covers/davinci-code.webp
 library: https://share.libbyapp.com/title/26488
 bookshop: https://bookshop.org/book/9780307277671
 amazon: https://amazon.com/dp/0307277674

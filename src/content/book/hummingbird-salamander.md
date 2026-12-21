@@ -4,7 +4,7 @@ author: Jeff VanderMeer
 #startDate:
 finishDate: 2021-10-14
 added: 2021-10-14
-coverImage: hummingbird-salamander.webp
+coverImage: ../../assets/covers/hummingbird-salamander.webp
 library: https://share.libbyapp.com/title/5460515
 bookshop: https://bookshop.org/books/hummingbird-salamander-9781250829771/9781250829771
 amazon: https://www.amazon.com/Hummingbird-Salamander-Novel-Jeff-VanderMeer/dp/

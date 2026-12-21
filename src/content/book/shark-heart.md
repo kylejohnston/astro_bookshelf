@@ -6,7 +6,7 @@ finishDate: 2026-02-23
 added: 2026-02-23
 notes: true
 favorite: true
-coverImage: shark-heart.webp
+coverImage: ../../assets/covers/shark-heart.webp
 library: https://share.libbyapp.com/title/9313166
 bookshop: https://bookshop.org/book/9781668006504
 amazon: https://amazon.com/dp/1668006502

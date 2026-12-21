@@ -5,7 +5,7 @@ startDate: 2022-11-12
 finishDate: 2022-11-24
 added: 2022-11-12
 notes: true
-coverImage: the-women-could-fly.webp
+coverImage: ../../assets/covers/the-women-could-fly.webp
 library: https://share.libbyapp.com/title/7675536
 bookshop: https://bookshop.org/books/the-women-could-fly/9780063116993
 amazon: https://www.amazon.com/Women-Could-Fly-Novel/dp/0063116995

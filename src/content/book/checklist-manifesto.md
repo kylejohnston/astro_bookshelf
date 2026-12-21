@@ -5,7 +5,7 @@ startDate: 2011-03-05
 finishDate: 2011-03-05
 added: 2011-03-05
 notes: true
-coverImage: checklist-manifesto.webp
+coverImage: ../../assets/covers/checklist-manifesto.webp
 library: https://share.libbyapp.com/title/513995
 bookshop: https://bookshop.org/book/9780312430009
 amazon: https://amazon.com/dp/9780312430009

@@ -5,7 +5,7 @@ author: Yuval Noah Harari
 finishDate: 2016-12-14
 added: 2016-12-14
 notes: false
-coverImage: sapiens.webp
+coverImage: ../../assets/covers/sapiens.webp
 library: https://share.libbyapp.com/title/1553018
 bookshop: https://bookshop.org/books/sapiens-a-brief-history-of-humankind-9781467601573/9780062316110
 amazon: https://www.amazon.com/Sapiens-Humankind-Yuval-Noah-Harari/dp/0062316095

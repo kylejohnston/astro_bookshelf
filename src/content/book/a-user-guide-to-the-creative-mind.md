@@ -6,7 +6,7 @@ finishDate: 2016-04-14
 added: 2016-04-14
 notes: false
 favorite: false
-coverImage: a-user-guide-to-the-creative-mind.webp
+coverImage: ../../assets/covers/a-user-guide-to-the-creative-mind.webp
 # library: https://share.libbyapp.com/title/
 bookshop: https://bookshop.org/book/9781667189253
 amazon: https://amazon.com/dp/1471620980

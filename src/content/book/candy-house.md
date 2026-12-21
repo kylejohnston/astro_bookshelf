@@ -5,7 +5,7 @@ startDate: 2023-07-30
 finishDate: 2023-08-10
 added: 2023-08-10
 notes: false
-coverImage: candy-house.webp
+coverImage: ../../assets/covers/candy-house.webp
 library: https://share.libbyapp.com/title/6383171
 bookshop: https://bookshop.org/book/9781476716763
 amazon: https://amazon.com/dp/1476716765

@@ -5,7 +5,7 @@ author: Ken Kocienda
 finishDate: 2020-12-13
 added: 2020-12-13
 notes: true
-coverImage: creative-selection.webp
+coverImage: ../../assets/covers/creative-selection.webp
 # library:
 bookshop: https://bookshop.org/books/creative-selection-inside-apple-s-design-process-during-the-golden-age-of-steve-jobs/9781250203410
 amazon: https://www.amazon.com/Creative-Selection-Inside-Apples-Process/dp/1250194466

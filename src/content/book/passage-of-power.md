@@ -5,7 +5,7 @@ author: Robert A. Caro
 finishDate: 2019-04-15
 added: 2019-04-15
 notes: false
-coverImage: passage-of-power.webp
+coverImage: ../../assets/covers/passage-of-power.webp
 library: https://share.libbyapp.com/title/667356
 bookshop: https://bookshop.org/books/the-passage-of-power-the-years-of-lyndon-johnson-9780375713255/9780375713255
 amazon: https://www.amazon.com/Passage-Power-Years-Lyndon-Johnson/dp/0375713255

@@ -6,7 +6,7 @@ finishDate: 2026-05-17
 added: 2026-05-17
 notes: false
 favorite: false
-coverImage: daniels-running-formula.webp
+coverImage: ../../assets/covers/daniels-running-formula.webp
 library: https://share.libbyapp.com/title/5967499
 bookshop: https://bookshop.org/book/9781718203662
 amazon: https://amazon.com/dp/1718203667

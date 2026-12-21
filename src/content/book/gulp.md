@@ -5,7 +5,7 @@ author: Mary Roach
 finishDate: 2020-08-30
 added: 2020-08-30
 notes: false
-coverImage: gulp.webp
+coverImage: ../../assets/covers/gulp.webp
 library: https://share.libbyapp.com/title/2313226
 bookshop: https://bookshop.org/books/gulp-adventures-on-the-alimentary-canal-9780393348743/9780393348743
 amazon: https://www.amazon.com/Gulp-Adventures-Alimentary-Mary-Roach/dp/0393348741

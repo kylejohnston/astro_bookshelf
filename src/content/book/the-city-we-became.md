@@ -5,7 +5,7 @@ startDate: 2022-12-29
 finishDate: 2023-01-15
 added: 2022-12-29
 notes: false
-coverImage: the-city-we-became.webp
+coverImage: ../../assets/covers/the-city-we-became.webp
 library: https://share.libbyapp.com/title/4513535
 bookshop: https://bookshop.org/p/books/the-city-we-became-n-k-jemisin/113989?ean=9780316509886
 amazon: https://www.amazon.com/City-We-Became-N-Jemisin/dp/0316509841

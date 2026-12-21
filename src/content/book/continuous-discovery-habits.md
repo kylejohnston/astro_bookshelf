@@ -5,7 +5,7 @@ startDate: 2023-06-14
 finishDate: 2023-09-22
 added: 2023-07-01
 notes: false
-coverImage: continuous-discovery-habits.webp
+coverImage: ../../assets/covers/continuous-discovery-habits.webp
 library: https://share.libbyapp.com/title/6271426
 bookshop: https://bookshop.org/p/books/continuous-discovery-habits-discover-products-that-create-customer-value-and-business-value-teresa-torres/17004458
 amazon: https://www.amazon.com/Continuous-Discovery-Habits-Discover-Products/dp/1736633309

@@ -6,7 +6,7 @@ finishDate: 2026-01-22
 added: 2026-01-22
 notes: true
 favorite: false
-coverImage: courage-to-start.webp
+coverImage: ../../assets/covers/courage-to-start.webp
 # library: https://share.libbyapp.com/title/
 bookshop: https://bookshop.org/book/9780684854557 
 amazon: https://amazon.com/dp/0684854554

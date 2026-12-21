@@ -4,7 +4,7 @@ author: Anthony Bourdain
 #startDate:
 finishDate: 2021-11-29
 added: 2021-11-29
-coverImage: typhoid-mary.webp
+coverImage: ../../assets/covers/typhoid-mary.webp
 library: https://share.libbyapp.com/title/471788
 # bookshelf:
 amazon: https://www.amazon.com/Typhoid-Mary-Anthony-Bourdain/dp/0747566879/

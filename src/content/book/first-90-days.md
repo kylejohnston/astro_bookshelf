@@ -6,7 +6,7 @@ finishDate: 2016-11-01
 added: 2016-11-01
 notes: false
 favorite: false
-coverImage: first-90-days.webp
+coverImage: ../../assets/covers/first-90-days.webp
 # library: https://share.libbyapp.com/title/
 bookshop: https://bookshop.org/book/9781422188613
 amazon: https://amazon.com/dp/1591391105

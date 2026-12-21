@@ -5,7 +5,7 @@ startDate: 2023-06-03
 finishDate: 2023-07-04
 added: 2023-06-03
 notes: true
-coverImage: making-music.webp
+coverImage: ../../assets/covers/making-music.webp
 amazon: https://www.amazon.com/Making-Music-Strategies-Electronic-Producers-ebook/dp/B00WHXYZG8
 other: https://makingmusic.ableton.com/
 ---

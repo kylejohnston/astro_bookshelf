@@ -5,7 +5,7 @@ author: Andrew S. Grove
 finishDate: 2016-08-31
 added: 2016-08-31
 notes: false
-coverImage: high-output-management.webp
+coverImage: ../../assets/covers/high-output-management.webp
 library: https://share.libbyapp.com/title/2405293
 bookshop: https://bookshop.org/books/high-output-management/9780679762881
 amazon: https://www.amazon.com/High-Output-Management-Andrew-Grove/dp/0679762884

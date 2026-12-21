@@ -6,7 +6,7 @@ finishDate: 2025-11-02
 added: 2025-11-02
 notes: false
 favorite: false
-coverImage: dungeon-crawler-carl-book-three.webp
+coverImage: ../../assets/covers/dungeon-crawler-carl-book-three.webp
 # library: https://share.libbyapp.com/title/
 bookshop: https://bookshop.org/book/9780593820285
 amazon: https://amazon.com/dp/0593820282

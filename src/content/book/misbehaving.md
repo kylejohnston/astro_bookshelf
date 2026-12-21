@@ -5,7 +5,7 @@ author: Richard H. Thaler
 finishDate: 2018-01-03
 added: 2018-01-03
 notes: true
-coverImage: misbehaving.webp
+coverImage: ../../assets/covers/misbehaving.webp
 library: https://share.libbyapp.com/title/2310749
 bookshop: https://bookshop.org/books/misbehaving-the-making-of-behavioral-economics/9780393352795
 amazon: https://www.amazon.com/Misbehaving-Behavioral-Economics-Richard-Thaler/dp/039335279X

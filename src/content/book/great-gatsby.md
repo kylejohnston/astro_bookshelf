@@ -5,7 +5,7 @@ author: F. Scott Fitzgerald
 finishDate: 2013-09-01
 added: 2013-09-01
 notes: false
-coverImage: great-gatsby.webp
+coverImage: ../../assets/covers/great-gatsby.webp
 library: https://share.libbyapp.com/title/58115
 bookshop: https://bookshop.org/books/the-great-gatsby-9780008509491/9780743273565
 amazon: https://www.amazon.com/Great-Gatsby-Books/s?k=The+Great+Gatsby&rh=n%3A283155

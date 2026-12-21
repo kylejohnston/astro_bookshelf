@@ -5,7 +5,7 @@ startDate: 2018-02-14
 finishDate: 2018-02-14
 added: 2018-02-14
 notes: false
-coverImage: reinvention-in-middle-america.webp
+coverImage: ../../assets/covers/reinvention-in-middle-america.webp
 library: https://share.libbyapp.com/title/
 # bookshelf:
 # amazon:

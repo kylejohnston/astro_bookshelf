@@ -4,7 +4,7 @@ author: Emily St. John Mandel
 startDate: 2022-06-05
 finishDate: 2022-06-12
 added: 2022-06-12
-coverImage: sea-of-tranquility.webp
+coverImage: ../../assets/covers/sea-of-tranquility.webp
 library: https://share.libbyapp.com/title/6416295
 bookshop: https://bookshop.org/books/sea-of-tranquility-9780593552070/9780593321447
 amazon: https://www.amazon.com/Sea-Tranquility-Emily-John-Mandel/dp/0593321448/

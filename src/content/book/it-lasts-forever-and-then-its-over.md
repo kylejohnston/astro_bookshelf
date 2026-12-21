@@ -6,7 +6,7 @@ finishDate: 2026-09-06
 added: 2026-09-06
 notes: false
 favorite: false
-coverImage: it-lasts-forever-and-then-its-over.webp
+coverImage: ../../assets/covers/it-lasts-forever-and-then-its-over.webp
 library: https://share.libbyapp.com/title/10216705
 bookshop: https://bookshop.org/book/9780811237857
 amazon: https://amazon.com/dp/0811237850

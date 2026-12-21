@@ -6,7 +6,7 @@ finishDate: 2026-04-19
 added: 2026-04-19
 notes: true
 favorite: true
-coverImage: wedding-people.webp
+coverImage: ../../assets/covers/wedding-people.webp
 library: https://share.libbyapp.com/title/10141759
 bookshop: https://bookshop.org/book/9781250899576
 amazon: https://amazon.com/dp/1250899575

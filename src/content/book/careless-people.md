@@ -5,7 +5,7 @@ startDate: 2025-07-26
 finishDate: 2025-08-02
 added: 2025-08-02
 notes: false
-coverImage: careless-people.webp
+coverImage: ../../assets/covers/careless-people.webp
 library: https://share.libbyapp.com/title/11693967
 bookshop: https://bookshop.org/book/9781250391230
 amazon: https://amazon.com/dp/1250391237

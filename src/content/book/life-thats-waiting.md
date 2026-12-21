@@ -6,7 +6,7 @@ finishDate: 2026-06-09
 added: 2026-06-09
 notes: true
 favorite: false
-coverImage: life-thats-waiting.webp
+coverImage: ../../assets/covers/life-thats-waiting.webp
 library: https://share.libbyapp.com/title/11747628
 # bookshop: https://bookshop.org/book/
 amazon: https://amazon.com/dp/1965820018

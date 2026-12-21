@@ -5,7 +5,7 @@ startDate: 2023-12-04
 finishDate: 2023-12-15
 added: 2023-12-15
 notes: false
-coverImage: three-body-problem.webp
+coverImage: ../../assets/covers/three-body-problem.webp
 library: https://share.libbyapp.com/title/1582288
 bookshop: https://bookshop.org/book/9780765382030
 amazon: https://amazon.com/dp/0765382032

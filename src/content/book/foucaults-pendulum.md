@@ -5,7 +5,7 @@ startDate: 2022-11-25
 finishDate: 2022-12-13
 added: 2022-11-25
 notes: false
-coverImage: foucaults-pendulum.webp
+coverImage: ../../assets/covers/foucaults-pendulum.webp
 library: https://share.libbyapp.com/title/573552
 bookshop: https://bookshop.org/p/books/foucault-s-pendulum-umberto-eco/6669265
 amazon: https://www.amazon.com/Foucaults-Pendulum-Umberto-Eco/dp/015603297X

@@ -5,7 +5,7 @@ author: Randall Munroe
 finishDate: 2020-07-21
 added: 2020-07-21
 notes: false
-coverImage: how-to.webp
+coverImage: ../../assets/covers/how-to.webp
 library: https://share.libbyapp.com/title/4562535
 bookshop: https://bookshop.org/books/how-to-absurd-scientific-advice-for-common-real-world-problems/9780525537090
 amazon: https://www.amazon.com/How-Absurd-Scientific-Real-World-Problems/dp/0525537090

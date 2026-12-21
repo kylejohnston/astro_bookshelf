@@ -5,7 +5,7 @@ author: Jeff VanderMeer
 finishDate: 2020-02-15
 added: 2020-02-15
 notes: false
-coverImage: annihilation.webp
+coverImage: ../../assets/covers/annihilation.webp
 library: https://share.libbyapp.com/title/1377954
 bookshop: https://bookshop.org/books/annihilation-9780374104092/9780374104092
 amazon: https://www.amazon.com/Annihilation-Novel-Southern-Reach-Trilogy/dp/0374104093

@@ -6,7 +6,7 @@ finishDate: 2014-12-01
 added: 2014-12-01
 notes: false
 favorite: false
-coverImage: levitan-pitch.webp
+coverImage: ../../assets/covers/levitan-pitch.webp
 # library: https://share.libbyapp.com/title/
 bookshop: https://bookshop.org/book/9780988311923
 amazon: https://amazon.com/dp/0988311925

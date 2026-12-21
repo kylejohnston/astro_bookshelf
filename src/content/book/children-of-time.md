@@ -5,7 +5,7 @@ startDate: 2024-01-04
 finishDate: 2024-01-14
 added: 2024-01-14
 notes: false
-coverImage: children-of-time.webp
+coverImage: ../../assets/covers/children-of-time.webp
 library: https://share.libbyapp.com/title/4056736
 bookshop: https://bookshop.org/book/9780316452502
 amazon: https://amazon.com/dp/0316452505

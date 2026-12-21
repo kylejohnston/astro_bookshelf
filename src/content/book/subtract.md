@@ -5,7 +5,7 @@ startDate: 2025-09-26
 finishDate: 2025-10-03
 added: 2025-10-03
 notes: false
-coverImage: subtract.webp
+coverImage: ../../assets/covers/subtract.webp
 library: https://share.libbyapp.com/title/5650956
 bookshop: https://bookshop.org/book/9781250249876
 amazon: https://amazon.com/dp/1250249872

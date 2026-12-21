@@ -5,7 +5,7 @@ startDate: 2024-10-13
 finishDate: 2024-10-15
 added: 2024-10-15
 notes: true
-coverImage: almost-everything.webp
+coverImage: ../../assets/covers/almost-everything.webp
 library: https://share.libbyapp.com/title/3878136
 bookshop: https://bookshop.org/book/9780525537441
 amazon: https://amazon.com/dp/1786898535

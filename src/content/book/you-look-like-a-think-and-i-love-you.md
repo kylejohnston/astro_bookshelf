@@ -5,7 +5,7 @@ startDate: 2025-03-27
 finishDate: 2025-03-31
 added: 2025-03-31
 notes: true
-coverImage: you-look-like-a-think-and-i-love-you.webp
+coverImage: ../../assets/covers/you-look-like-a-think-and-i-love-you.webp
 library: https://share.libbyapp.com/title/4876129
 bookshop: https://bookshop.org/book/9780316525220
 amazon: https://amazon.com/dp/0316525227

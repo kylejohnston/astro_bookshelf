@@ -5,7 +5,7 @@ startDate: 2025-08-30
 finishDate: 2025-08-31
 added: 2025-08-31
 notes: false
-coverImage: boys-from-brazil.webp
+coverImage: ../../assets/covers/boys-from-brazil.webp
 library: https://share.libbyapp.com/title/569235
 bookshop: https://bookshop.org/book/9798212642583
 amazon: https://www.amazon.com/dp/1605981303

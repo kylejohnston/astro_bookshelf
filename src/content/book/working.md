@@ -5,7 +5,7 @@ author: Robert A. Caro
 finishDate: 2019-07-27
 added: 2019-07-27
 notes: false
-coverImage: working.webp
+coverImage: ../../assets/covers/working.webp
 library: https://share.libbyapp.com/title/4455194
 bookshop: https://bookshop.org/books/working-9780593081914/9780593081914
 amazon: https://www.amazon.com/Working-Robert-Caro/dp/0525656340

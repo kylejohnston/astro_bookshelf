@@ -6,7 +6,7 @@ finishDate: 2013-06-01
 added: 2013-06-01
 notes: false
 favorite: false
-coverImage: damn-good-advice.webp
+coverImage: ../../assets/covers/damn-good-advice.webp
 # library: https://share.libbyapp.com/title/
 bookshop: https://bookshop.org/book/9780714865126
 amazon: https://amazon.com/dp/0714865125

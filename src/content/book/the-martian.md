@@ -5,7 +5,7 @@ author: Andy Weir
 finishDate: 2015-12-26
 added: 2015-12-26
 notes: false
-coverImage: the-martian.webp
+coverImage: ../../assets/covers/the-martian.webp
 library: https://share.libbyapp.com/title/1381708
 bookshop: https://bookshop.org/books/the-martian/9780553418026
 amazon: https://www.amazon.com/Martian-Novel-Andy-Weir/dp/0804139024

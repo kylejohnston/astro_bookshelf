@@ -4,7 +4,7 @@ author: John Scalzi
 startDate: 2022-07-19
 finishDate: 2022-07-30
 added: 2022-07-30
-coverImage: old-mans-war.webp
+coverImage: ../../assets/covers/old-mans-war.webp
 library: https://share.libbyapp.com/title/512970
 bookshop: https://bookshop.org/books/old-man-s-war/9780765348272
 amazon: https://www.amazon.com/Old-Mans-War-John-Scalzi/dp/0765348276/

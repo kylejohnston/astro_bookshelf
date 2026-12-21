@@ -6,7 +6,7 @@ finishDate: 2026-10-02
 added: 2026-10-02
 notes: false
 favorite: false
-coverImage: buried-giant.webp
+coverImage: ../../assets/covers/buried-giant.webp
 library: https://share.libbyapp.com/title/1942679
 bookshop: https://bookshop.org/book/9780307455796
 amazon: https://amazon.com/dp/0307455793

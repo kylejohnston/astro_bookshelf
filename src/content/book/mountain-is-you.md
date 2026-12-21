@@ -6,7 +6,7 @@ finishDate: 2026-05-17
 added: 2026-05-17
 notes: true
 favorite: false
-coverImage: mountain-is-you.webp
+coverImage: ../../assets/covers/mountain-is-you.webp
 library: https://share.libbyapp.com/title/9450223
 # bookshop: https://bookshop.org/book/9781949759228
 amazon: https://amazon.com/dp/1949759229

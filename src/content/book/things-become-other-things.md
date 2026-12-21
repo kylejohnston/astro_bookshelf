@@ -6,7 +6,7 @@ finishDate: 2025-12-07
 added: 2025-12-07
 notes: true
 favorite: false
-coverImage: things-become-other-things.webp
+coverImage: ../../assets/covers/things-become-other-things.webp
 library: https://share.libbyapp.com/title/11078191
 bookshop: https://bookshop.org/book/9780593732540
 amazon: https://amazon.com/dp/0593732545

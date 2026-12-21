@@ -5,7 +5,7 @@ author: Teressa Iezzi
 finishDate: 2015-04-15
 added: 2015-04-15
 notes: false
-coverImage: idea-writers.webp
+coverImage: ../../assets/covers/idea-writers.webp
 # library: 
 # bookshelf:
 amazon: https://www.amazon.com/Idea-Writers-Copywriting-Media-Marketing/dp/0230613888

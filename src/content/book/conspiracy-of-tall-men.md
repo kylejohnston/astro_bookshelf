@@ -6,7 +6,7 @@ finishDate: 2026-01-01
 added: 2026-01-01
 notes: false
 favorite: false
-coverImage: conspiracy-of-tall-men.webp
+coverImage: ../../assets/covers/conspiracy-of-tall-men.webp
 library: https://share.libbyapp.com/title/3400803
 bookshop: https://bookshop.org/book/9781538746509
 amazon: https://amazon.com/dp/1538746506

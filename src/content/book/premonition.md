@@ -5,7 +5,7 @@ startDate: 2022-04-18
 finishDate: 2022-04-29
 added: 2022-04-29
 notes: true
-coverImage: the-premonition.webp
+coverImage: ../../assets/covers/the-premonition.webp
 library: https://share.libbyapp.com/title/6045559
 bookshop: https://bookshop.org/books/the-premonition-a-pandemic-story-9781713631897/9780393881554
 amazon: https://www.amazon.com/Premonition-Pandemic-Story-Michael-Lewis/dp/0393881555

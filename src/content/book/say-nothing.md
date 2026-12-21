@@ -5,7 +5,7 @@ author: Patrick Radden Keefe
 finishDate: 2020-05-31
 added: 2020-05-31
 notes: false
-coverImage: say-nothing.webp
+coverImage: ../../assets/covers/say-nothing.webp
 library: https://share.libbyapp.com/title/4229326
 bookshop: https://bookshop.org/books/say-nothing-a-true-story-of-murder-and-memory-in-northern-ireland/9780307279286
 amazon: https://www.amazon.com/Say-Nothing-Murder-Northern-Ireland-ebook/dp/B07CWGBK5K

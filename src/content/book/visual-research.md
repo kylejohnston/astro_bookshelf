@@ -5,7 +5,7 @@ startDate: 2023-06-30
 finishDate: 2023-07-04
 added: 2023-07-04
 notes: false
-coverImage: visual-research.webp
+coverImage: ../../assets/covers/visual-research.webp
 # library:
 # bookshop: 
 amazon: https://www.amazon.com/Visual-Research-Introduction-Methodologies-Graphic/dp/2884790497

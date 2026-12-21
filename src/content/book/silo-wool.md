@@ -5,7 +5,7 @@ startDate: 2024-08-07
 finishDate: 2024-09-02
 added: 2024-09-02
 notes: false
-coverImage: silo-wool.webp
+coverImage: ../../assets/covers/silo-wool.webp
 library: https://share.libbyapp.com/title/5507204
 bookshop: https://bookshop.org/book/9780358447849
 amazon: https://amazon.com/dp/0358447844

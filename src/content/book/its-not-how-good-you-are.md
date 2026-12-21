@@ -6,7 +6,7 @@ finishDate: 2016-06-01
 added: 2016-06-01
 notes: false
 favorite: false
-coverImage: its-not-how-good-you-are.webp
+coverImage: ../../assets/covers/its-not-how-good-you-are.webp
 # library: https://share.libbyapp.com/title/
 bookshop: https://bookshop.org/book/9780714843377
 amazon: https://amazon.com/dp/0714843377

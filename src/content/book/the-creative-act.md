@@ -6,7 +6,7 @@ finishDate: 2023-02-25
 added: 2023-01-30
 notes: true
 favorite: true
-coverImage: the-creative-act.webp
+coverImage: ../../assets/covers/the-creative-act.webp
 # library:
 bookshop: https://bookshop.org/p/books/the-creative-act-a-way-of-being-rick-rubin/18543579
 amazon: https://www.amazon.com/Creative-Act-Way-Being/dp/0593652886

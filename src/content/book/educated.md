@@ -5,7 +5,7 @@ author: Tara Westover
 finishDate: 2020-04-27
 added: 2020-04-27
 notes: false
-coverImage: educated.webp
+coverImage: ../../assets/covers/educated.webp
 library: https://share.libbyapp.com/title/3441378
 bookshop: https://bookshop.org/books/educated-a-memoir-9781987146127/9780399590504
 amazon: https://www.amazon.com/Educated-Memoir-Tara-Westover/dp/0399590501

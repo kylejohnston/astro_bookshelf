@@ -6,7 +6,7 @@ finishDate: 2026-08-26
 added: 2026-08-24
 notes: false
 favorite: false
-coverImage: transcription.webp
+coverImage: ../../assets/covers/transcription.webp
 library: https://share.libbyapp.com/title/11842686
 bookshop: https://bookshop.org/book/9780374618599
 amazon: https://amazon.com/dp/0374618593

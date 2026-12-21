@@ -6,7 +6,7 @@ finishDate: 2026-07-25
 added: 2026-07-25
 notes: false
 favorite: false
-coverImage: children-of-ruin.webp
+coverImage: ../../assets/covers/children-of-ruin.webp
 library: https://share.libbyapp.com/title/4280221
 bookshop: https://bookshop.org/book/9780316452540
 amazon: https://amazon.com/dp/031645253X

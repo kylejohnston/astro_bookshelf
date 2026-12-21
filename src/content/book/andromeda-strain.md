@@ -5,7 +5,7 @@ author: Michael Crichton
 finishDate: 2019-09-25
 added: 2019-09-25
 notes: false
-coverImage: the-andromeda-strain.webp
+coverImage: ../../assets/covers/the-andromeda-strain.webp
 library: https://share.libbyapp.com/title/871134
 bookshop: https://bookshop.org/books/the-andromeda-strain-9781101974490/9781101974490
 amazon: https://www.amazon.com/Andromeda-Strain-Michael-Crichton/dp/1101974494

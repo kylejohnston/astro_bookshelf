@@ -6,7 +6,7 @@ finishDate: 2026-10-04
 added: 2026-10-04
 notes: false
 favorite: false
-coverImage: helen-of-nowhere.webp
+coverImage: ../../assets/covers/helen-of-nowhere.webp
 library: https://share.libbyapp.com/title/12185549
 bookshop: https://bookshop.org/book/9781566897631
 amazon: https://amazon.com/dp/1566897351

@@ -5,7 +5,7 @@ startDate: 2015-05-28
 finishDate: 2015-05-28
 added: 2015-05-28
 notes: true
-coverImage: creativity-inc.webp
+coverImage: ../../assets/covers/creativity-inc.webp
 library: https://share.libbyapp.com/title/1429683
 bookshop: https://bookshop.org/book/9780593594643
 amazon: https://amazon.com/dp/0593594649

@@ -5,7 +5,7 @@ startDate: 2025-09-28
 finishDate: 2025-10-05
 added: 2025-10-05
 notes: false
-coverImage: disclosure.webp
+coverImage: ../../assets/covers/disclosure.webp
 library: https://share.libbyapp.com/title/5417
 bookshop: https://bookshop.org/book/9780345539007
 amazon: https://amazon.com/dp/0099544113

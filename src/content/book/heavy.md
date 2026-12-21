@@ -5,7 +5,7 @@ author: Kiese Laymon
 finishDate: 2019-09-01
 added: 2019-09-01
 notes: false
-coverImage: heavy.webp
+coverImage: ../../assets/covers/heavy.webp
 library: https://share.libbyapp.com/title/2621219
 bookshop: https://bookshop.org/books/heavy-an-american-memoir/9781501125669
 amazon: https://www.amazon.com/Heavy-American-Memoir-Kiese-Laymon/dp/1501125656

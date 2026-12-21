@@ -6,7 +6,7 @@ finishDate: 2026-12-19
 added: 2026-12-19
 notes: false
 favorite: false
-coverImage: i-who-have-never-known-men.webp
+coverImage: ../../assets/covers/i-who-have-never-known-men.webp
 library: https://share.libbyapp.com/title/8731531
 bookshop: https://bookshop.org/book9781945492600
 amazon: https://amazon.com/dp/1945492600

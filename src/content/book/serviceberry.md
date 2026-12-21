@@ -6,7 +6,7 @@ finishDate: 2026-06-20
 added: 2026-06-20
 notes: false
 favorite: false
-coverImage: serviceberry.webp
+coverImage: ../../assets/covers/serviceberry.webp
 library: https://share.libbyapp.com/title/10516500
 bookshop: https://bookshop.org/book/9781668072240
 amazon: https://amazon.com/dp/1668072246

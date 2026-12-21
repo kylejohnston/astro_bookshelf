@@ -5,7 +5,7 @@ author: Robert Penn Warren
 finishDate: 2018-07-24
 added: 2018-07-24
 notes: false
-coverImage: all-the-kings-men.webp
+coverImage: ../../assets/covers/all-the-kings-men.webp
 library: https://share.libbyapp.com/title/1546050
 bookshop: https://bookshop.org/books/all-the-king-s-men/9780156004800
 amazon: https://www.amazon.com/All-Kings-Robert-Penn-Warren/dp/B000SZCNAW

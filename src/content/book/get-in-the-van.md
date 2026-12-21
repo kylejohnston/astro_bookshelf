@@ -5,7 +5,7 @@ startDate: 2025-01-30
 finishDate: 2025-05-25
 added: 2025-05-25
 notes: false
-coverImage: get-in-the-van.webp
+coverImage: ../../assets/covers/get-in-the-van.webp
 # library: https://share.libbyapp.com/title/
 bookshop: https://bookshop.org/book/9781880985823
 # amazon: https://amazon.com/dp/9781880985823

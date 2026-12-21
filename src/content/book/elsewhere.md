@@ -6,7 +6,7 @@ finishDate: 2025-04-28
 added: 2025-04-28
 notes: false
 favorite: true
-coverImage: elsewhere.webp
+coverImage: ../../assets/covers/elsewhere.webp
 library: https://share.libbyapp.com/title/588622
 bookshop: https://bookshop.org/book/9780312367466
 amazon: https://amazon.com/dp/0312367465

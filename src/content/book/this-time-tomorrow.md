@@ -5,7 +5,7 @@ startDate: 2023-02-26
 finishDate: 2023-03-17
 added: 2023-03-18
 notes: false
-coverImage: this-time-tomorrow.webp
+coverImage: ../../assets/covers/this-time-tomorrow.webp
 library: https://share.libbyapp.com/title/7002694
 bookshop: https://bookshop.org/p/books/this-time-tomorrow-emma-straub/17736339
 amazon: https://www.amazon.com/This-Time-Tomorrow-Emma-Straub/dp/052553900X

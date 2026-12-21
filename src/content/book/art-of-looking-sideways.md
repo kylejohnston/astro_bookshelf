@@ -5,7 +5,7 @@ author: Alan Fletcher
 finishDate: 2015-07-26
 added: 2015-07-26
 notes: false
-coverImage: art-of-looking-sideways.webp
+coverImage: ../../assets/covers/art-of-looking-sideways.webp
 # library:
 bookshop: https://bookshop.org/books/the-art-of-looking-sideways/9780714834498
 amazon: https://www.amazon.com/Art-Looking-Sideways-Alan-Fletcher/dp/0714834491

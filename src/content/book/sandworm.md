@@ -5,7 +5,7 @@ startDate: 2024-10-16
 finishDate: 2024-10-29
 added: 2024-10-29
 notes: false
-coverImage: sandworm.webp
+coverImage: ../../assets/covers/sandworm.webp
 library: https://share.libbyapp.com/title/4715580
 bookshop: https://bookshop.org/book/9780525564638
 amazon: https://amazon.com/dp/0525564632

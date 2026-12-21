@@ -6,7 +6,7 @@ finishDate: 2025-01-25
 added: 2025-01-25
 notes: true
 favorite: true
-coverImage: meditations-for-mortals.webp
+coverImage: ../../assets/covers/meditations-for-mortals.webp
 library: https://share.libbyapp.com/title/10392817
 bookshop: https://bookshop.org/book/9780374611996
 amazon: https://amazon.com/dp/0374611998

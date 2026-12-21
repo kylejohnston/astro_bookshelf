@@ -5,7 +5,7 @@ startDate: 2007-03-14
 finishDate: 2007-03-14
 added: 2007-03-14
 notes: false
-coverImage: analog-in-digital-out.webp
+coverImage: ../../assets/covers/analog-in-digital-out.webp
 # library: https://share.libbyapp.com/title/
 # bookshop: https://bookshop.org/book/9780321429162
 amazon: https://amazon.com/dp/0321429168

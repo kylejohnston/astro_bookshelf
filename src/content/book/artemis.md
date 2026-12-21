@@ -5,7 +5,7 @@ author: Andy Weir
 finishDate: 2019-03-03
 added: 2019-03-03
 notes: false
-coverImage: artemis.webp
+coverImage: ../../assets/covers/artemis.webp
 library: https://share.libbyapp.com/title/3280473
 bookshop: https://bookshop.org/books/artemis-9780525532101/9780553448146
 amazon: https://www.amazon.com/Artemis-Novel-Andy-Weir/dp/0553448145

@@ -5,7 +5,7 @@ startDate: 2024-09-28
 finishDate: 2024-10-04
 added: 2024-10-04
 notes: true
-coverImage: silo-dust.webp
+coverImage: ../../assets/covers/silo-dust.webp
 library: https://share.libbyapp.com/title/5507202
 bookshop: https://bookshop.org/book/9780544838260
 amazon: https://amazon.com/dp/0544838262

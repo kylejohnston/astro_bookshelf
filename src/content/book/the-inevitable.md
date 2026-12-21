@@ -5,7 +5,7 @@ author: Kevin Kelly
 finishDate: 2018-07-09
 added: 2018-07-09
 notes: false
-coverImage: the-inevitable.webp
+coverImage: ../../assets/covers/the-inevitable.webp
 library: https://share.libbyapp.com/title/2462271
 bookshop: https://bookshop.org/books/the-inevitable-understanding-the-12-technological-forces-that-will-shape-our-future/9780143110378
 amazon: https://www.amazon.com/Inevitable-Understanding-Technological-Forces-Future/dp/0143110373

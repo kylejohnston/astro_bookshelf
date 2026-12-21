@@ -6,7 +6,7 @@ finishDate: 2024-01-02
 added: 2024-01-02
 notes: true
 favorite: true
-coverImage: alchemy.webp
+coverImage: ../../assets/covers/alchemy.webp
 library: https://share.libbyapp.com/title/3280529
 bookshop: https://bookshop.org/book/9780062388421
 amazon: https://amazon.com/dp/0753556529

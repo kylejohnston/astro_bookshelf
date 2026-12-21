@@ -5,7 +5,7 @@ startDate: 2025-05-26
 finishDate: 2025-05-26
 added: 2025-05-26
 notes: false
-coverImage: wisdom-project.webp
+coverImage: ../../assets/covers/wisdom-project.webp
 # library: https://share.libbyapp.com/title/
 # bookshop: https://bookshop.org/book/[13-digit ISBN]
 # amazon: https://amazon.com/dp/[10-digit ISBN]

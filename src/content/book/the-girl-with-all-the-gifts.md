@@ -5,7 +5,7 @@ startDate: 2023-12-19
 finishDate: 2023-12-25
 added: 2023-12-25
 notes: false
-coverImage: the-girl-with-all-the-gifts.webp
+coverImage: ../../assets/covers/the-girl-with-all-the-gifts.webp
 library: https://share.libbyapp.com/title/1305581
 bookshop: https://bookshop.org/book/9780316334754
 amazon: https://amazon.com/dp/0316334758

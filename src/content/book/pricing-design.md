@@ -5,7 +5,7 @@ author: Daniel Mall
 finishDate: 2016-05-15
 added: 2016-05-15
 notes: false
-coverImage: pricing-design.webp
+coverImage: ../../assets/covers/pricing-design.webp
 # library:
 # bookshelf:
 # amazon:

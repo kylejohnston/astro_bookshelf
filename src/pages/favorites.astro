@@ -41,7 +41,7 @@ const favoriteBooks = (await getCollection('book'))
         {favoriteBooks.length > 0 ? (
         <section aria-label="Favorite Books" id="view-container"
             class="px-4 py-4 gap-4 grid grid-cols-2 items-end md:grid-cols-4 md:px-8 md:py-8 md:gap-8;">
-            {favoriteBooks.map((book) => <BookShelf post={book} />)}
+            {favoriteBooks.map((book, i) => <BookShelf post={book} eager={i < 4} />)}
         </section>
         ) : (
         <section class="px-4 py-8 text-center md:px-8 md:py-16">

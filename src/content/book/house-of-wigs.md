@@ -6,7 +6,7 @@ finishDate: 2015-12-20
 added: 2015-12-20
 notes: false
 favorite: false
-coverImage: house-of-wigs.webp
+coverImage: ../../assets/covers/house-of-wigs.webp
 # library: https://share.libbyapp.com/title/
 # bookshop: https://bookshop.org/book/
 amazon: https://amazon.com/dp/B018PXIICU

@@ -5,7 +5,7 @@ startDate: 2024-09-04
 finishDate: 2024-09-27
 added: 2024-09-27
 notes: false
-coverImage: silo-shift.webp
+coverImage: ../../assets/covers/silo-shift.webp
 library: https://share.libbyapp.com/title/5507203
 bookshop: https://bookshop.org/book/9780544839649
 amazon: https://amazon.com/dp/0544839641

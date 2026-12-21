@@ -7,7 +7,7 @@ import path from 'node:path';
 import matter from 'gray-matter';
 
 const CONTENT_DIR = path.join(process.cwd(), 'src/content/book');
-export const COVERS_DIR = path.join(process.cwd(), 'public/covers');
+export const COVERS_DIR = path.join(process.cwd(), 'src/assets/covers');
 
 export interface BookFrontmatter {
   title: string;
@@ -118,7 +118,7 @@ export function serializeFrontmatter(fm: BookFrontmatter, withPlaceholders = fal
     `added: ${normalizeDate(fm.added as string | Date)}`,
     `notes: ${fm.notes ?? false}`,
     `favorite: ${fm.favorite ?? false}`,
-    `coverImage: ${fm.coverImage}`,
+    `coverImage: ../../assets/covers/${fm.coverImage}`,
     `library: ${library}`,
     `bookshop: ${bookshop}`,
     `amazon: ${amazon}`,

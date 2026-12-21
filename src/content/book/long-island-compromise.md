@@ -5,7 +5,7 @@ startDate: 2025-02-23
 finishDate: 2025-03-13
 added: 2025-03-13
 notes: false
-coverImage: long-island-compromise.webp
+coverImage: ../../assets/covers/long-island-compromise.webp
 library: https://share.libbyapp.com/title/5727482
 bookshop: https://bookshop.org/book/9780593133491
 amazon: https://amazon.com/dp/0593133498

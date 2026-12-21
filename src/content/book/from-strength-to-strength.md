@@ -5,7 +5,7 @@ startDate: 2024-07-08
 finishDate: 2024-07-21
 added: 2024-07-21
 notes: false
-coverImage: from-strength-to-strength.webp
+coverImage: ../../assets/covers/from-strength-to-strength.webp
 library: https://share.libbyapp.com/title/6070377
 bookshop: https://bookshop.org/book/9780593191484
 amazon: https://amazon.com/dp/059319148X

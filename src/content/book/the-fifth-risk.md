@@ -5,7 +5,7 @@ author: Michael Lewis
 finishDate: 2019-07-26
 added: 2019-07-26
 notes: false
-coverImage: the-fifth-risk.webp
+coverImage: ../../assets/covers/the-fifth-risk.webp
 library: https://share.libbyapp.com/title/4188453
 bookshop: https://bookshop.org/books/the-fifth-risk-undoing-democracy/9780393357455
 amazon: https://www.amazon.com/Fifth-Risk-Undoing-Democracy/dp/0393357457
