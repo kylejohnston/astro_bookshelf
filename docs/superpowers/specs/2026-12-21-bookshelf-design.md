@@ -30,7 +30,7 @@ The site holds 298 books read since 2007. Kyle mostly searches it to find a book
 
 ## Constraints
 
-- Static Astro site on Cloudflare Workers static assets, deployed with Wrangler.
+- Static Astro site on Cloudflare Workers static assets. Cloudflare builds and deploys it when a commit reaches `main` on GitHub, and this work does not change that. Each pull request therefore goes live when it is merged.
 - Initial JavaScript stays under 100 KB, and the search index under 25 KB gzipped. A prototype index with genres and image URLs measured 18.4 KB.
 - Semantic HTML, full keyboard support and visible focus.
 
