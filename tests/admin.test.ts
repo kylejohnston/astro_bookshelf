@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import matter from 'gray-matter';
-import { serializeFrontmatter } from '../scripts/lib/books.js';
+import { coverExists, serializeFrontmatter } from '../scripts/lib/books.js';
 import { formatDate } from '../scripts/lib/utils.js';
 
 process.env.TZ = 'America/Chicago';
@@ -25,4 +25,9 @@ test('cover file names become paths into src/assets', () => {
     title: 'T', author: 'A', coverImage: 'x.webp', added: '2026-12-21',
   })}---\n`);
   assert.equal(data.coverImage, '../../assets/covers/x.webp');
+});
+
+test('a cover saved with different letter case counts as missing', () => {
+  assert.equal(coverExists('1q84.webp'), true);
+  assert.equal(coverExists('1Q84.webp'), false);
 });

@@ -79,6 +79,14 @@ export function getExistingAuthors(): string[] {
 }
 
 /**
+ * Check if a cover file exists, matching case exactly. macOS ignores case but
+ * Cloudflare's Linux build doesn't, so existsSync would miss a failing deploy.
+ */
+export function coverExists(file: string): boolean {
+  return fs.readdirSync(COVERS_DIR).includes(file);
+}
+
+/**
  * Check if a slug already exists
  */
 export function slugExists(slug: string): boolean {
