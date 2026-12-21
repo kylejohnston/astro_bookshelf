@@ -37,18 +37,19 @@ const pageTitle = `${siteMeta.title} · ${page.currentPage === 1 ? 'Home' : `Pag
 <body>
     <MainNav />
     <main class="content">
-		<div class="grid grid-cols-4 justify-center items-start px-4 pt-4 text-lg text-gray-700 md:px-8 md:pt-8 md:justify-between;">
+        <h1 class="sr-only">{siteMeta.title}{page.currentPage > 1 && `, page ${page.currentPage}`}</h1>
+		<div class="grid grid-cols-4 justify-center items-start px-4 pt-4 text-lg text-gray-700 md:px-8 md:pt-8 md:justify-between">
 			<Search className="pagefind-ui col-span-3" />
 			<ViewToggle view="grid" />
         </div>
 
         <section aria-label="Bookshelf" id="view-container"
-            class="px-4 py-4 gap-4 grid grid-cols-2 items-end md:grid-cols-4 md:px-8 md:py-8 md:gap-8;">
+            class="px-4 py-4 gap-4 grid grid-cols-2 items-end md:grid-cols-4 md:px-8 md:py-8 md:gap-8">
             {page.data.map((book, i) => <BookShelf post={book} eager={i < 4} />)}
         </section>
 
         <div
-            class="flex justify-center items-center font-headline uppercase px-4 pb-4 text-lg text-gray-700 md:px-8 md:pb-8 md:justify-between md:text-2xl;">
+            class="flex justify-center items-center font-headline uppercase px-4 pb-4 text-lg text-gray-700 md:px-8 md:pb-8 md:justify-between md:text-2xl">
             <div class="flex gap-4 items-center">
                 {page.url.prev ?
                 <a href={page.url.prev} aria-label="Previous page">

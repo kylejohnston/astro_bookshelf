@@ -22,13 +22,14 @@ const image = new URL(social.src, Astro.site).href;
 
 	<body>
 		<MainNav /> <!-- logo, nav -->
+    <main>
     <article class="book-details" data-pagefind-body>
       <header>
         <h1 class="title">{title}</h1>
         <h2 class="author"><span>by </span> {author}</h2>
       </header>
       <div class="book-content">
-        <main>
+        <div class="book-text">
           <section>
             <div class="reading-time">
               { added && <div><h3 class="h4">Added:</h3><p>{formatDate(added)}</p></div> }
@@ -38,7 +39,7 @@ const image = new URL(social.src, Astro.site).href;
             <slot />
             <BuyBook {library} {bookshop} {amazon} {other} />
           </section>
-        </main>
+        </div>
         <div class="book-cover-col">
             <Image
               src={coverImage}
@@ -52,6 +53,7 @@ const image = new URL(social.src, Astro.site).href;
         </div>
       </div>
     </article>
+    </main>
     <Footer />
 	</body>
 </html>
