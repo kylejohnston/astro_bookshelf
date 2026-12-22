@@ -136,6 +136,11 @@ export function searchBooks(books: IndexEntry[], state: SearchState): IndexEntry
     .map(({ book }) => book);
 }
 
+/** The number of results, named after the favorites and notes filters: "8 favorites with notes" */
+export function countLabel(n: number, { fav, notes }: SearchState): string {
+  return `${n || 'No'} ${fav ? 'favorite' : 'book'}${n === 1 ? '' : 's'}${notes ? ' with notes' : ''}`;
+}
+
 /** Whether every word of the query starts a word of the text */
 export function hasWordStart(text: string, query: string): boolean {
   const words = normalize(text).split(' ');

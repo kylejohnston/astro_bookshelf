@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
-  hasWordStart, isActive, parseState, searchBooks, stateToParams, type IndexEntry, type SearchState,
+  countLabel, hasWordStart, isActive, parseState, searchBooks, stateToParams, type IndexEntry, type SearchState,
 } from '../src/lib/search.js';
 
 const book = (title: string, author: string, extra: Partial<IndexEntry> = {}): IndexEntry => ({
@@ -90,4 +90,15 @@ test('text matches must start a word', () => {
   assert.equal(hasWordStart('as I moved', 'asimov'), false);
   assert.equal(hasWordStart('LE CARRÉ wrote it', 'carre wro'), true);
   assert.equal(hasWordStart('only carre here', 'carre wro'), false);
+});
+
+test('the count names the favorites and notes filters', () => {
+  const label = (n: number, state: Partial<SearchState> = {}) => countLabel(n, { ...none, ...state });
+  assert.equal(label(2), '2 books');
+  assert.equal(label(16, { fav: true }), '16 favorites');
+  assert.equal(label(85, { notes: true }), '85 books with notes');
+  assert.equal(label(8, { fav: true, notes: true }), '8 favorites with notes');
+  assert.equal(label(1), '1 book');
+  assert.equal(label(1, { fav: true, notes: true }), '1 favorite with notes');
+  assert.equal(label(0, { notes: true }), 'No books with notes');
 });
