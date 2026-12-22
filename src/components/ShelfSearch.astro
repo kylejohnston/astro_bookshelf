@@ -56,7 +56,7 @@ const years = [...new Set(dates.map(date => date.getUTCFullYear()))].sort((a, b)
 	input::placeholder { color: var(--mid); opacity: 1; }
 	input::-webkit-search-cancel-button { display: none; } /* the clear button replaces it */
 
-	button { position: absolute; top: 0; right: 0; width: 40px; height: 40px; padding: 8px; color: var(--mid); cursor: pointer; border-radius: 12px; }
+	button { position: absolute; inset: 0 4px 0 auto; margin: auto; width: 36px; height: 36px; padding: 8px; color: var(--mid); cursor: pointer; border-radius: 12px; }
 	button:hover { color: var(--dark); }
 
 	/* Stays rendered while empty, so screen readers announce the first result */
@@ -64,7 +64,7 @@ const years = [...new Set(dates.map(date => date.getUTCFullYear()))].sort((a, b)
 	/* Room for the count as soon as a search starts, so nothing jumps when it arrives */
 	p:has(+ .filters:not([hidden])) { margin-top: 0.75rem; min-height: 1.5rem; }
 
-	.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 0.5rem; font-size: 0.875rem; }
+	.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 0.75rem; font-size: 0.875rem; }
 	.filters span { margin-right: 0.25rem; }
 	select {
 		appearance: none;
