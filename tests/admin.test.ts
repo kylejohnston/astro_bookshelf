@@ -10,19 +10,20 @@ test('formatDate uses the local day in the evening', () => {
   assert.equal(formatDate(new Date('2026-12-22T03:00:00Z')), '2026-12-21');
 });
 
-test('titles and authors survive a YAML round trip', () => {
+test('titles, authors and genres survive a YAML round trip', () => {
   const title = 'The "Big" One: C:\\new';
   const author = 'Voss, Chris: with "Tahl" Raz';
   const { data } = matter(`---\n${serializeFrontmatter({
-    title, author, coverImage: 'x.webp', added: '2026-12-21',
+    title, author, genres: ['Science fiction', 'Business'], coverImage: 'x.webp', added: '2026-12-21',
   })}---\n`);
   assert.equal(data.title, title);
   assert.equal(data.author, author);
+  assert.deepEqual(data.genres, ['Science fiction', 'Business']);
 });
 
 test('cover file names become paths into src/assets', () => {
   const { data } = matter(`---\n${serializeFrontmatter({
-    title: 'T', author: 'A', coverImage: 'x.webp', added: '2026-12-21',
+    title: 'T', author: 'A', genres: ['Business'], coverImage: 'x.webp', added: '2026-12-21',
   })}---\n`);
   assert.equal(data.coverImage, '../../assets/covers/x.webp');
 });
