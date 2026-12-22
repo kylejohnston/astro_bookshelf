@@ -28,7 +28,7 @@
     padding: 8px;
     outline: 1px solid hsla(24, 7%, 87%, 0.5);
     outline-offset: -1px;
-    border-radius: 6px;
+    border-radius: 8px;
     transition: background-color 200ms ease-in-out, outline-color 200ms ease-in-out, box-shadow 200ms ease-in-out;
 }
     .icon-link[data-active], .icon-link:has(:checked) {
