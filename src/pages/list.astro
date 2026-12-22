@@ -2,7 +2,6 @@
 // Homepage - display a paginated list of books 
 import BaseHead from '@components/BaseHead.astro';
 import Footer from '@components/Footer.astro';
-import ViewToggle from '@components/ViewToggle.astro';
 import MainNav from '@components/MainNav.astro'; // logo, nav
 import ShelfSearch from '@components/ShelfSearch.astro';
 import ShelfResults from '@components/ShelfResults.astro';
@@ -27,9 +26,8 @@ const books = await booksByRecency();
 	<main class="content">
 		<h1 class="sr-only">All books</h1>
 		<!-- search -->
-		<div class="grid grid-cols-4 justify-center items-start px-4 pt-4 text-lg text-gray-700 md:px-8 md:pt-8 md:justify-between">
+		<div class="px-4 pt-4 text-lg text-gray-700 md:px-8 md:pt-8">
 			<ShelfSearch view="list" />
-			<ViewToggle view="list" />
 		</div>
 		
 		<!-- books (list view) -->

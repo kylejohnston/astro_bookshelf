@@ -15,15 +15,11 @@ const textResults = find('[data-text-results]');
 const textList = find('[data-text-list]');
 const textTemplate = find<HTMLTemplateElement>('template[data-text-result]');
 const count = find('[data-count]');
-const share = find<HTMLButtonElement>('[data-share]');
 const clear = find<HTMLButtonElement>('[data-clear]');
-const linkField = find<HTMLInputElement>('[data-link-field]');
+const filters = find('[data-filters]');
 const viewLinks = document.querySelectorAll<HTMLAnchorElement>('[data-view-link]');
 
 const field = (name: string) => form.elements.namedItem(name) as HTMLInputElement;
-const useShareSheet = 'share' in navigator && matchMedia('(pointer: coarse)').matches;
-const shareLabel = useShareSheet ? 'Share' : 'Copy link';
-share.textContent = shareLabel;
 
 function readControls(): SearchState {
   return {
@@ -122,11 +118,11 @@ async function update() {
   const params = stateToParams(state);
 
   viewLinks.forEach(link => { link.search = params; });
-  clear.hidden = !active;
-  linkField.hidden = true;
+  // Hiding the control in use would lose the keyboard's place
+  if (!active && filters.contains(document.activeElement)) field('q').focus();
+  clear.hidden = filters.hidden = !active;
   if (!active) {
     showResults(false);
-    share.hidden = true;
     count.textContent = '';
     return;
   }
@@ -137,7 +133,6 @@ async function update() {
     const books = searchBooks(index, state);
     renderBooks(books, results, resultTemplate);
     showResults(true);
-    share.hidden = books.length === 0;
 
     if (normalize(state.q)) {
       // Wait for a pause in typing, so the count isn't announced for every letter
@@ -166,7 +161,6 @@ async function update() {
       element.innerHTML = found[i].excerpt; // the site's own text, escaped by Pagefind
     });
     textResults.hidden = found.length === 0;
-    share.hidden = books.length + found.length === 0;
     count.textContent =
       books.length && found.length ? `${plural(books.length)}, ${found.length} more inside the text` :
       found.length ? `${plural(found.length)}, found inside the text` :
@@ -174,7 +168,6 @@ async function update() {
   } catch {
     if (turn !== latest) return;
     showResults(false);
-    share.hidden = true;
     count.textContent = 'Search isn’t available right now. You can still browse the shelf.';
   }
 }
@@ -189,7 +182,6 @@ function saveUrl(method: 'pushState' | 'replaceState') {
 form.addEventListener('focusin', () => { loadIndex().catch(() => {}); }, { once: true });
 form.addEventListener('submit', event => event.preventDefault());
 form.addEventListener('input', event => {
-  if (event.target === linkField) return;
   saveUrl(event.target === field('q') ? 'replaceState' : 'pushState');
   update();
 });
@@ -199,29 +191,6 @@ clear.addEventListener('click', () => {
   saveUrl('pushState');
   update();
   field('q').focus();
-});
-
-share.addEventListener('click', async () => {
-  // Always the first page, so clearing the search there shows the whole shelf
-  const link = new URL(form.dataset.home!, location.origin);
-  link.search = stateToParams(readControls());
-
-  if (useShareSheet) {
-    try {
-      return await navigator.share({ url: link.href });
-    } catch (error) {
-      if ((error as Error).name === 'AbortError') return; // the sheet was closed
-    }
-  }
-  try {
-    await navigator.clipboard.writeText(link.href);
-    share.textContent = 'Link copied';
-    setTimeout(() => { share.textContent = shareLabel; }, 2000);
-  } catch {
-    linkField.value = link.href;
-    linkField.hidden = false;
-    linkField.select();
-  }
 });
 
 function restore() {

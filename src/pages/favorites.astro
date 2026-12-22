@@ -34,7 +34,7 @@ const favoriteBooks = (await getCollection('book'))
 			<div class="col-span-3">
         <h1 class="mb-2">Favorites</h1>
 			</div>
-			<ViewToggle view="favorites" />
+			<div class="col-start-4 pl-4 py-1.5"><ViewToggle view="favorites" /></div>
         </div>
 
         {favoriteBooks.length > 0 ? (

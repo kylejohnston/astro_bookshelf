@@ -31,7 +31,7 @@
     border-radius: 6px;
     transition: background-color 200ms ease-in-out, outline-color 200ms ease-in-out, box-shadow 200ms ease-in-out;
 }
-    .icon-link[data-active] {
+    .icon-link[data-active], .icon-link:has(:checked) {
         background: #fff;
         outline: 1px solid hsla(24, 7%, 87%, 1);
     }
@@ -41,7 +41,7 @@
         box-shadow: 0 10px 12px -5px rgba(0, 0, 0, 0.1), 
                     0 5px 5px -5px rgba(0, 0, 0, 0.04);
     }
-    .icon-link:focus-visible {
+    .icon-link:focus-visible, .icon-link:has(:focus-visible) {
         outline: 2px solid var(--color);
         outline-offset: 2px;
     }
