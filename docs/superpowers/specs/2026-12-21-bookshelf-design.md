@@ -111,7 +111,7 @@ Run `/init` first, because the project has no `CLAUDE.md`.
   - Nonfiction: Biography & memoir, History & politics, True crime, Science & nature, Technology, Psychology & self-help, Business, Design & creativity
 - Backfill: Claude proposes genres for every book from its title, author, description and Open Library subjects. Kyle reviews one table and can change the list itself at that point. Nothing is written to the book files before that review.
 - New books: `npm run add` takes the ISBN from the Bookshop or Amazon link, or asks for it. It looks up Open Library with a short timeout and preselects suggested genres. If the lookup fails, the same picker appears with nothing selected.
-- Book pages show their genres, each linking to the shelf filtered by that genre.
+- Book pages show their genres as text, between the notes and "Get a copy". They become links in section 3.
 
 ### 3. Search and sharing
 
@@ -129,6 +129,7 @@ Run `/init` first, because the project has no `CLAUDE.md`.
 - Clearing everything restores the original page and its pagination.
 - State lives in the URL: `?q=`, `genre`, `year`, `fav`, `notes`. Opening such a URL shows the same results. Typing replaces the history entry; choosing a filter adds one, so Back works.
 - **Copy link** copies the current URL and confirms it in text. On devices that support it, it opens the native share sheet instead **(my call)**.
+- Genres on book pages link to the shelf filtered by that genre.
 - The result count is announced to screen readers. No results shows a message and a button to clear the filters.
 
 **Matching**
