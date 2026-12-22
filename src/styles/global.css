@@ -35,18 +35,18 @@
 /* View toggles (ViewToggle.astro). Rings use outline, not border, so no state changes the icon's size. */
 .icon-link {
     padding: 8px;
-    outline: 1px solid hsla(24, 7%, 87%, 0.5);
+    outline: 1px solid hsla(24, 8%, 88%, 0.5);
     outline-offset: -1px;
     border-radius: 8px;
     transition: background-color 200ms ease-in-out, outline-color 200ms ease-in-out, box-shadow 200ms ease-in-out;
 }
     .icon-link[data-active], .icon-link:has(:checked) {
         background: #fff;
-        outline: 1px solid hsla(24, 7%, 87%, 1);
+        outline: 1px solid hsla(39.5, 2.48%, 77.26%, 1);
     }
     .icon-link:hover {
         background: #fff;
-        outline: 1px solid hsla(24, 7%, 87%, 1);
+        outline: 1px solid hsla(39.5, 2.48%, 77.26%, 1);
         box-shadow: 0 10px 12px -5px rgba(0, 0, 0, 0.1), 
                     0 5px 5px -5px rgba(0, 0, 0, 0.04);
     }
