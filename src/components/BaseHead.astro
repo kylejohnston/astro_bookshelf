@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import headlineFont from '../assets/fonts/roboto-flex-condensed.woff2?url';
 import { canonicalUrl } from '../lib/urls';
 
 export interface Props {
@@ -50,6 +51,7 @@ const canonical = canonicalUrl(Astro.url.pathname, Astro.site!);
 <link rel="me" href="https://mastodon.online/@kylejohnston">
 
 <!-- Fonts -->
+<link rel="preload" href={headlineFont} as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wdth,wght@8..144,36,550&family=Roboto+Mono&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap">

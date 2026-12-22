@@ -1,11 +1,20 @@
 @import "tailwindcss";
 
+/* Roboto Flex with its width fixed at 36%, so headlines can't fall back to full width.
+   Weights 400 to 550. Google's version leaves the width to the browser. */
+@font-face {
+    font-family: "Roboto Flex Condensed";
+    src: url("../assets/fonts/roboto-flex-condensed.woff2") format("woff2");
+    font-weight: 550;
+    font-display: swap;
+}
+
 @theme {
     --color-black: #262321;
     --color-white: #FDFBF7;
     --primary: #FF5500;
     --bright: #DDFF00;
-    --font-headline: "Roboto Flex", "Arial", "sans-serif";
+    --font-headline: "Roboto Flex Condensed", "Arial", "sans-serif";
     --font-mono: "Roboto Mono", "monospace";
 }
 
