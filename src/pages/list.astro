@@ -1,11 +1,11 @@
 ---
 // Homepage - display a paginated list of books 
-import { getCollection } from 'astro:content';
 import BaseHead from '@components/BaseHead.astro';
 import Footer from '@components/Footer.astro';
-import ViewToggle from '@components/ViewToggle.astro';
 import MainNav from '@components/MainNav.astro'; // logo, nav
-import Search from "astro-pagefind/components/Search.astro";
+import ShelfSearch from '@components/ShelfSearch.astro';
+import ShelfResults from '@components/ShelfResults.astro';
+import { booksByRecency } from '../lib/books';
 import { formatDate } from '../lib/format';
 import { bookPath } from '../lib/urls';
 import siteMeta from '../site-meta.config';
@@ -13,11 +13,7 @@ import siteMeta from '../site-meta.config';
 let pageTitle = `${siteMeta.title} · List`
 let description = siteMeta.description;
 
-const books = (await getCollection('book')).sort((a, b) => {
-	const dateA = new Date(a.data.reread ?? a.data.added);
-	const dateB = new Date(b.data.reread ?? b.data.added);
-	return dateB.valueOf() - dateA.valueOf();
-});
+const books = await booksByRecency();
 ---
 
 <html lang="en">
@@ -30,13 +26,13 @@ const books = (await getCollection('book')).sort((a, b) => {
 	<main class="content">
 		<h1 class="sr-only">All books</h1>
 		<!-- search -->
-		<div class="grid grid-cols-4 justify-center items-start px-4 pt-4 text-lg text-gray-700 md:px-8 md:pt-8 md:justify-between">
-			<Search className="pagefind-ui col-span-3" />
-			<ViewToggle view="list" />
+		<div class="px-4 pt-4 text-lg text-gray-700 md:px-8 md:pt-8">
+			<ShelfSearch view="list" />
 		</div>
 		
 		<!-- books (list view) -->
-		<section aria-label="Bookshelf" id="view-container" class="px-4 py-4 md:px-8 md:py-8">
+		<ShelfResults view="list" />
+		<section aria-label="Bookshelf" data-shelf id="view-container" class="px-4 py-4 md:px-8 md:py-8">
 			<!-- <ul class="list-none! m-0!"> -->
 			{books.map(book => (
 				<p>
@@ -57,12 +53,3 @@ const books = (await getCollection('book')).sort((a, b) => {
 	<Footer />
 </body>
 </html>
-
-<style>
-    :root {
-        --pagefind-ui-scale: 0.75;
-        --pagefind-ui-border: #12121244;
-        --pagefind-ui-border-radius: 12px;
-        --pagefind-ui-font: var(--font-mono);
-    }
-</style>

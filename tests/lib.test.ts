@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { plainDescription } from '../src/lib/description.js';
+import { GENRES, genreSlug } from '../src/lib/genres.js';
 import { bookPath, canonicalUrl } from '../src/lib/urls.js';
 
 const site = new URL('https://books.kyleio.com/');
@@ -22,4 +23,10 @@ test('descriptions are short plain text', () => {
   assert.ok(long.length <= 160 && long.endsWith('…') && !long.includes('wor…'));
   assert.equal(plainDescription('### Notes & Highlights\n> Quote', 'F'), 'F');
   assert.equal(plainDescription('', 'F'), 'F');
+});
+
+test('genres have short, distinct names for URLs', () => {
+  assert.equal(genreSlug('History & politics'), 'history-politics');
+  assert.equal(genreSlug('Psychology & self-help'), 'psychology-self-help');
+  assert.equal(new Set(GENRES.map(genreSlug)).size, GENRES.length);
 });

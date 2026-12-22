@@ -1,25 +1,20 @@
 ---
 // Homepage - display a paginated list of books
 import type { GetStaticPaths, InferGetStaticPropsType } from 'astro';
-import { getCollection } from 'astro:content';
 import BaseHead from '@components/BaseHead.astro';
 import Footer from '@components/Footer.astro';
-import ViewToggle from '@components/ViewToggle.astro';
 import MainNav from '@components/MainNav.astro'; // logo, nav
 import BookShelf from '@components/BookShelf.astro';
-import Search from "astro-pagefind/components/Search.astro";
+import ShelfSearch from '@components/ShelfSearch.astro';
+import ShelfResults from '@components/ShelfResults.astro';
+import { booksByRecency } from '../lib/books';
 import siteMeta from '../site-meta.config';
 
 let description = siteMeta.description;
 
 // 1. Generate a new path for every collection entry
 export const getStaticPaths = (async ({ paginate }) => {
-    const books = (await getCollection('book')).sort((a, b) => {
-        const dateA = new Date(a.data.reread ?? a.data.added);
-        const dateB = new Date(b.data.reread ?? b.data.added);
-        return dateB.valueOf() - dateA.valueOf();
-    });
-    return paginate(books, { pageSize: 24 });
+    return paginate(await booksByRecency(), { pageSize: 24 });
 }) satisfies GetStaticPaths;
 
 // 2. When it's time to render, you can get the entry directly from the prop
@@ -38,11 +33,12 @@ const pageTitle = `${siteMeta.title} · ${page.currentPage === 1 ? 'Home' : `Pag
     <MainNav />
     <main class="content">
         <h1 class="sr-only">{siteMeta.title}{page.currentPage > 1 && `, page ${page.currentPage}`}</h1>
-		<div class="grid grid-cols-4 justify-center items-start px-4 pt-4 text-lg text-gray-700 md:px-8 md:pt-8 md:justify-between">
-			<Search className="pagefind-ui col-span-3" />
-			<ViewToggle view="grid" />
+		<div class="px-4 pt-4 text-lg text-gray-700 md:px-8 md:pt-8">
+			<ShelfSearch view="grid" />
         </div>
 
+        <ShelfResults view="grid" />
+        <div data-shelf>
         <section aria-label="Bookshelf" id="view-container"
             class="px-4 py-4 gap-4 grid grid-cols-2 items-end md:grid-cols-4 md:px-8 md:py-8 md:gap-8">
             {page.data.map((book, i) => <BookShelf post={book} eager={i < 4} />)}
@@ -80,17 +76,9 @@ const pageTitle = `${siteMeta.title} · ${page.currentPage === 1 ? 'Home' : `Pag
                 }
             </div>
         </div>
+        </div>
     </main>
     <Footer />
 </body>
 
 </html>
-
-<style>
-    :root {
-        --pagefind-ui-scale: 0.75;
-        --pagefind-ui-border: #12121244;
-        --pagefind-ui-border-radius: 12px;
-        --pagefind-ui-font: var(--font-mono);
-    }
-</style>

@@ -7,7 +7,7 @@ A personal reading list built with [Astro](https://astro.build) — a curated co
 ## Features
 
 - 🔍 **Fast Search** — Powered by [Pagefind](https://pagefind.app/) for instant book lookup
-- 👀 **Views** — Grid view (default), list view, and favorites 
+- 👀 **Views** — Grid view (default) and list view, with filters for favorites and notes 
 - 📱 **Responsive Design**
 - 📖 **Reading Notes** — Some books include my notes and highlights
 - 🔗 **Smart Links** — Direct links to Libby, Bookshop.org, and Amazon

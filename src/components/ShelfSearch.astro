@@ -1,0 +1,92 @@
+---
+// Search box and filters for the shelf. src/scripts/shelf-search.ts makes them work.
+import { booksByRecency } from '../lib/books';
+import ViewToggle from './ViewToggle.astro';
+import { GENRES, genreSlug } from '../lib/genres';
+
+interface Props { view: 'grid' | 'list' }
+const { view } = Astro.props;
+
+const dates = (await booksByRecency()).flatMap(({ data }) => [data.finishDate ?? data.added, data.reread ?? []].flat());
+const years = [...new Set(dates.map(date => date.getUTCFullYear()))].sort((a, b) => b - a);
+---
+
+<noscript><style is:inline>[data-needs-js] { display: none !important; }</style></noscript>
+
+<form role="search" autocomplete="off" data-shelf-search>
+	<div class="row">
+		<div class="search" data-needs-js>
+			<input type="search" name="q" aria-label="Search books" placeholder="Search titles, authors, notes…" />
+			<button type="button" aria-label="Clear search and filters" title="Clear search and filters" data-clear hidden>
+				<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z" /></svg>
+			</button>
+		</div>
+		<ViewToggle {view} />
+	</div>
+	<p role="status" data-count></p>
+	<div class="filters" id="shelf-filters" role="group" aria-labelledby="filter-label" data-filters hidden>
+		<span id="filter-label">Filter by</span>
+		<select name="genre" aria-label="Genre">
+			<option value="">Any genre</option>
+			{GENRES.map(genre => <option value={genreSlug(genre)}>{genre}</option>)}
+		</select>
+		<select name="year" aria-label="Year read">
+			<option value="">Any year</option>
+			{years.map(year => <option value={String(year)}>{year}</option>)}
+		</select>
+	</div>
+</form>
+
+<script>
+	import '../scripts/shelf-search';
+</script>
+
+<style>
+	form { font-family: var(--font-mono); }
+	.row { display: flex; gap: 0.75rem; align-items: center; justify-content: flex-end; }
+	.search { position: relative; flex: 1; min-width: 0; }
+
+	input, select {
+		border: 1px solid #12121244;
+		background-color: #ffffff80;
+		color: var(--dark);
+	}
+	/* 16px stops iOS zooming in when the field is focused */
+	input { width: 100%; height: 40px; padding: 0 2.5rem 0 0.75rem; font-size: 1rem; border-radius: 12px; text-overflow: ellipsis; }
+	input::placeholder { color: var(--mid); opacity: 1; }
+	input::-webkit-search-cancel-button { display: none; } /* the clear button replaces it */
+
+	button { position: absolute; inset: 0 4px 0 auto; margin: auto; width: 36px; height: 36px; padding: 8px; color: var(--mid); cursor: pointer; border-radius: 12px; }
+	button:hover { color: var(--dark); }
+
+	/* Stays rendered while empty, so screen readers announce the first result */
+	p { margin: 0; font-size: 1rem !important; line-height: 1.5rem !important; }
+	/* Room for the count as soon as a search starts, so nothing jumps when it arrives */
+	form[data-active] p { margin-top: 0.75rem; min-height: 1.5rem; }
+
+	.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 0.75rem; font-size: 0.875rem; }
+	.filters span { margin-right: 0.25rem; }
+	select {
+		appearance: none;
+		max-width: 100%;
+		height: 2rem;
+		padding: 0 2rem 0 0.75rem;
+		border-radius: 6px;
+		cursor: pointer;
+		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23262321' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+		background-repeat: no-repeat;
+		background-position: right 0.5rem center;
+		background-size: 1rem;
+	}
+	select:hover { background-color: #fff; }
+	select:has(:checked:not([value=''])) { background-color: #fff; border-color: var(--dark); }
+
+	@media (max-width: 767px) {
+		.row { gap: 0.5rem; }
+		.filters { flex-wrap: nowrap; }
+		.filters span { flex: none; }
+		select { flex: 1 1 0; min-width: 0; text-overflow: ellipsis; }
+	}
+
+	:is(input, select, button):focus-visible { outline: 2px solid var(--color); outline-offset: 2px; }
+</style>

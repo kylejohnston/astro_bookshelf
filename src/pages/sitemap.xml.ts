@@ -4,7 +4,7 @@ import { bookPath, canonicalUrl } from '../lib/urls';
 
 export const GET: APIRoute = async ({ site }) => {
   const books = await getCollection('book');
-  const paths = ['/', '/list', '/favorites', '/about', ...books.map((book) => bookPath(book.id))];
+  const paths = ['/', '/list', '/about', ...books.map((book) => bookPath(book.id))];
   const urls = paths.map((path) => `<url><loc>${canonicalUrl(path, site!)}</loc></url>`);
 
   return new Response(
