@@ -25,8 +25,8 @@ export async function fetchSubjects(isbn: string, timeoutMs = 3000): Promise<str
     const url = `https://openlibrary.org/api/books?bibkeys=${key}&jscmd=data&format=json`;
     const response = await fetch(url, { signal: AbortSignal.timeout(timeoutMs) });
     if (!response.ok) return [];
-    const data = await response.json();
-    return (data[key]?.subjects ?? []).map((subject: { name: string }) => subject.name);
+    const data = await response.json() as Record<string, { subjects?: { name: string }[] }>;
+    return (data[key]?.subjects ?? []).map(subject => subject.name);
   } catch {
     return [];
   }
