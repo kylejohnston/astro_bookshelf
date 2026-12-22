@@ -1,6 +1,7 @@
 ---
 title: "Disrupted: My Misadventure in the Start-Up Bubble"
 author: Dan Lyons
+genres: ["Biography & memoir", "Business"]
 # startDate:
 finishDate: 2019-07-31
 added: 2019-07-31

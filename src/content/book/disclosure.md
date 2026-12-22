@@ -1,6 +1,7 @@
 ---
 title: "Disclosure"
-author: Michael Chrichton
+author: Michael Crichton
+genres: ["Mystery & thriller"]
 startDate: 2025-09-28
 finishDate: 2025-10-05
 added: 2025-10-05

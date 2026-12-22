@@ -1,6 +1,7 @@
 ---
 title: "Shoe Dog"
 author: Phil Knight
+genres: ["Biography & memoir", "Business"]
 #startDate:
 finishDate: 2021-11-28
 added: 2021-11-28

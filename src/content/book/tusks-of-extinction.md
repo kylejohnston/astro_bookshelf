@@ -1,6 +1,7 @@
 ---
 title: "The Tusks of Extinction"
 author: Ray Nayler
+genres: ["Science fiction"]
 startDate: 2025-04-07
 finishDate: 2025-04-08
 added: 2025-04-08

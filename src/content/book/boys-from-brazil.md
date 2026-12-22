@@ -1,6 +1,7 @@
 ---
 title: "The Boys from Brazil"
 author: Ira Levin
+genres: ["Mystery & thriller", "Science fiction"]
 startDate: 2025-08-30
 finishDate: 2025-08-31
 added: 2025-08-31

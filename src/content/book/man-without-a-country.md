@@ -1,6 +1,7 @@
 ---
 title: "A Man Without A Country"
 author: Kurt Vonnegut
+genres: ["Biography & memoir", "History & politics"]
 startDate: 2026-08-14
 finishDate: 2026-08-15
 added: 2026-08-15

@@ -1,6 +1,7 @@
 ---
 title: "The Big Leap"
 author: Gay Hendricks, PhD
+genres: ["Psychology & self-help"]
 startDate: 2023-07-05
 finishDate: 2023-07-17
 added: 2023-07-17

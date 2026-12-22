@@ -1,6 +1,7 @@
 ---
 title: "Daniels' Running Formula"
 author: Jack Daniels, PhD
+genres: ["Psychology & self-help"]
 startDate: 2026-05-11
 finishDate: 2026-05-17
 added: 2026-05-17

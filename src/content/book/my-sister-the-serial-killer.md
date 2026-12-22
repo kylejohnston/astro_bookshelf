@@ -1,6 +1,7 @@
 ---
 title: "My Sister, The Serial Killer"
 author: Oyinkan Braithwaite
+genres: ["Mystery & thriller", "Literary & general fiction"]
 # startDate:
 finishDate: 2020-01-25
 added: 2020-01-25

@@ -1,6 +1,7 @@
 ---
 title: "The Invention of Nature: Alexander Von Humboldt's New World"
 author: Andrea Wulf
+genres: ["Biography & memoir", "Science & nature"]
 startDate: 2022-08-04
 finishDate: 2022-08-24
 added: 2022-08-24

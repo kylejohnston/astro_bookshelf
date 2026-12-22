@@ -1,6 +1,7 @@
 ---
 title: "Interstellar"
 author: Greg Keyes
+genres: ["Science fiction"]
 #startDate:
 finishDate: 2021-11-20
 added: 2021-11-20

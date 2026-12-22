@@ -1,6 +1,7 @@
 ---
 title: "Empower: How to Co-Create the Future"
 author: David Passiak
+genres: ["Business"]
 #startDate:
 finishDate: 2017-04-17
 added: 2017-04-17

@@ -1,6 +1,7 @@
 ---
 title: "The Graveyard Book"
 author: Neil Gaiman
+genres: ["Fantasy & horror"]
 #startDate:
 finishDate: 2018-08-26
 added: 2018-08-26

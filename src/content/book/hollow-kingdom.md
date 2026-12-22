@@ -1,6 +1,7 @@
 ---
 title: "Hollow Kingdom"
 author: Kira Jane Buxton
+genres: ["Fantasy & horror", "Science fiction"]
 # startDate:
 finishDate: 2020-05-09
 added: 2020-05-09

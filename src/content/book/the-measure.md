@@ -1,6 +1,7 @@
 ---
 title: "The Measure"
 author: Nikki Erlick
+genres: ["Literary & general fiction", "Fantasy & horror"]
 startDate: 2023-05-30
 finishDate: 2023-07-30
 added: 2023-07-30

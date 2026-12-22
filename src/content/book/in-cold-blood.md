@@ -1,6 +1,7 @@
 ---
 title: "In Cold Blood"
 author: Truman Capote
+genres: ["True crime"]
 startDate: 2024-04-28
 finishDate: 2024-05-09
 added: 2024-05-09

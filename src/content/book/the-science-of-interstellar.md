@@ -1,6 +1,7 @@
 ---
 title: "The Science of Interstellar"
 author: Kip Thorne
+genres: ["Science & nature"]
 # startDate:
 finishDate: 2018-09-25
 added: 2018-09-25

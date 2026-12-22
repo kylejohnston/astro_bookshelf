@@ -1,6 +1,7 @@
 ---
 title: Once Upon a Time in Hollywood
 author: Quentin Tarantino
+genres: ["Literary & general fiction"]
 startDate: 2022-01-08
 finishDate: 2022-01-17
 added: 2022-01-17

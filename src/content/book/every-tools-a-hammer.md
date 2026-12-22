@@ -1,6 +1,7 @@
 ---
 title: "Every Tool's a Hammer: Life Is What You Make It"
 author: Adam Savage
+genres: ["Design & creativity", "Biography & memoir"]
 startDate: 2022-02-22
 finishDate: 2022-03-01
 added: 2022-03-01

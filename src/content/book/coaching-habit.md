@@ -1,6 +1,7 @@
 ---
 title: "The Coaching Habit"
 author: Michael Bungay Stanier
+genres: ["Business"]
 startDate: 2025-08-30
 finishDate: 2025-08-30
 added: 2025-08-30

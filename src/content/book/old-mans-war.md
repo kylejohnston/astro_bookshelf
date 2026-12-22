@@ -1,6 +1,7 @@
 ---
 title: "Old Man's War"
 author: John Scalzi
+genres: ["Science fiction"]
 startDate: 2022-07-19
 finishDate: 2022-07-30
 added: 2022-07-30

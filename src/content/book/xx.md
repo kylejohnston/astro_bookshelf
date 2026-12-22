@@ -1,6 +1,7 @@
 ---
 title: "XX"
 author: Rian Hughes
+genres: ["Science fiction"]
 startDate: 2022-12-15
 finishDate: 2022-01-29
 added: 2022-12-15

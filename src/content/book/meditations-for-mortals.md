@@ -1,6 +1,7 @@
 ---
 title: "Meditations for Mortals"
 author: Oliver Burkeman
+genres: ["Psychology & self-help"]
 startDate: 2025-01-05
 finishDate: 2025-01-25
 added: 2025-01-25

@@ -1,6 +1,7 @@
 ---
 title: "Cryptonomicon"
 author: Neal Stephenson
+genres: ["Science fiction", "Literary & general fiction"]
 #startDate:
 finishDate: 2021-06-23
 added: 2021-06-23

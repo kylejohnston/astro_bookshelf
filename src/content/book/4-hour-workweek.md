@@ -1,6 +1,7 @@
 ---
 title: "The 4-Hour Workweek"
 author: Timothy Ferriss
+genres: ["Business", "Psychology & self-help"]
 startDate: 2015-11-01
 finishDate: 2015-11-01
 added: 2015-11-01

@@ -1,6 +1,7 @@
 ---
 title: "Dark Money"
 author: Jane Meyer
+genres: ["History & politics"]
 #startDate:
 finishDate: 2021-12-26
 added: 2021-12-26

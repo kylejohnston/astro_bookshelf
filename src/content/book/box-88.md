@@ -1,6 +1,7 @@
 ---
 title: "Box 88"
 author: Charles Cumming
+genres: ["Mystery & thriller"]
 startDate: 2026-10-05
 finishDate: 2026-10-17
 added: 2026-10-17

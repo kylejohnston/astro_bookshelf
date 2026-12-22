@@ -1,6 +1,7 @@
 ---
 title: "Kaiju Preservation Society"
 author: John Scalzi
+genres: ["Science fiction"]
 startDate: 2022-05-08
 finishDate: 2022-05-14
 added: 2022-05-14

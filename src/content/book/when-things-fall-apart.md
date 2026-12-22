@@ -1,6 +1,7 @@
 ---
 title: "When Things Fall Apart. Heart Advice for Difficult Times"
 author: Pema Chödrön
+genres: ["Psychology & self-help"]
 #startDate:
 finishDate: 2021-03-27
 added: 2021-03-27

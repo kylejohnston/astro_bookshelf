@@ -1,6 +1,7 @@
 ---
 title: "Lincoln in the Bardo"
 author: George Saunders
+genres: ["Literary & general fiction", "Fantasy & horror"]
 startDate: 2024-05-27
 finishDate: 2024-06-03
 added: 2024-06-03

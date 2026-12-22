@@ -19,7 +19,9 @@ import {
   slugExists,
   type BookFrontmatter,
 } from './lib/books.js';
+import { fetchSubjects, isbnFrom, suggestGenres } from './lib/open-library.js';
 import { generateSlug, today } from './lib/utils.js';
+import { GENRES, type Genre } from '../src/lib/genres.js';
 
 // Editor command
 const EDITOR = 'code';
@@ -166,10 +168,13 @@ async function handleCreate() {
     }
   }
 
+  const genres = await pickGenres(isbnFrom(bookshop ?? '') ?? isbnFrom(amazon ?? ''));
+
   // Create the book
   const frontmatter: BookFrontmatter = {
     title,
     author,
+    genres,
     coverImage: coverImage || `${slug}.webp`,
     startDate: today(),
     added: today(),
@@ -195,6 +200,53 @@ async function handleCreate() {
 
   if (!p.isCancel(openEditor) && openEditor) {
     execSync(`${EDITOR} "${filepath}"`);
+  }
+}
+
+/**
+ * Choose one or two genres, starting from Open Library's suggestions
+ */
+async function pickGenres(isbn: string | undefined): Promise<Genre[]> {
+  if (!isbn) {
+    const typed = await p.text({
+      message: 'ISBN (optional, for genre suggestions):',
+      placeholder: 'Leave empty to skip',
+      validate: (value) => {
+        if (value && !isbnFrom(value)) return 'Enter a 10 or 13-digit ISBN, or leave it empty';
+      },
+    });
+
+    if (p.isCancel(typed)) {
+      p.cancel('Operation cancelled.');
+      process.exit(0);
+    }
+    isbn = isbnFrom(typed ?? '');
+  }
+
+  let genres: Genre[] = [];
+  if (isbn) {
+    const spinner = p.spinner();
+    spinner.start('Looking up genres');
+    genres = suggestGenres(await fetchSubjects(isbn));
+    spinner.stop(genres.length ? `Suggested: ${genres.join(', ')}` : 'No genre suggestions found');
+  }
+
+  while (true) {
+    const selected = await p.multiselect<Genre>({
+      message: 'Genres (one or two):',
+      options: GENRES.map((genre) => ({ value: genre, label: genre })),
+      initialValues: genres,
+      required: true,
+    });
+
+    if (p.isCancel(selected)) {
+      p.cancel('Operation cancelled.');
+      process.exit(0);
+    }
+
+    genres = selected;
+    if (genres.length <= 2) return genres;
+    p.log.warn('Choose one or two genres.');
   }
 }
 

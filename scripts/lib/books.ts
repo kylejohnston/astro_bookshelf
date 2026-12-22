@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
+import type { Genre } from '../../src/lib/genres.js';
 
 const CONTENT_DIR = path.join(process.cwd(), 'src/content/book');
 export const COVERS_DIR = path.join(process.cwd(), 'src/assets/covers');
@@ -12,6 +13,7 @@ export const COVERS_DIR = path.join(process.cwd(), 'src/assets/covers');
 export interface BookFrontmatter {
   title: string;
   author: string;
+  genres: Genre[];
   coverImage: string;
   added: string;
   startDate?: string;
@@ -121,6 +123,7 @@ export function serializeFrontmatter(fm: BookFrontmatter, withPlaceholders = fal
   return [
     `title: ${JSON.stringify(fm.title)}`,
     `author: ${JSON.stringify(fm.author)}`,
+    `genres: ${JSON.stringify(fm.genres)}`,
     `startDate: ${startDate}`,
     `finishDate: ${finishDate}`,
     `added: ${normalizeDate(fm.added as string | Date)}`,

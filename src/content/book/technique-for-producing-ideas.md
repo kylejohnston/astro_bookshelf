@@ -1,6 +1,7 @@
 ---
 title: "A Technique for Producing Ideas"
 author: James Webb Young
+genres: ["Design & creativity", "Business"]
 #startDate:
 finishDate: 2016-02-27
 added: 2016-02-27

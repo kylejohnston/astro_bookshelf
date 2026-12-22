@@ -1,6 +1,7 @@
 ---
 title: "The Serviceberry"
 author: Robin Wall Kimmerer
+genres: ["Science & nature"]
 startDate: 2026-06-11
 finishDate: 2026-06-20
 added: 2026-06-20

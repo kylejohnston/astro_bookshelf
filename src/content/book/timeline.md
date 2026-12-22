@@ -1,6 +1,7 @@
 ---
 title: "Timeline"
 author: Michael Crichton
+genres: ["Science fiction", "Mystery & thriller"]
 startDate: 2026-03-08
 finishDate: 2026-03-22
 added: 2026-03-22

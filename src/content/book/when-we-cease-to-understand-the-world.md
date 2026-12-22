@@ -1,6 +1,7 @@
 ---
 title: "When We Cease to Understand the World"
 author: Benjamin Labatut
+genres: ["Literary & general fiction", "Science & nature"]
 startDate: 2024-04-01
 finishDate: 2024-04-07
 added: 2024-04-07

@@ -1,6 +1,7 @@
 ---
 title: "The Four Agreements: A Practical Guide to Personal Freedom"
 author: Miguel Ruiz
+genres: ["Psychology & self-help"]
 startDate: 2016-02-01
 finishDate: 2016-02-01
 added: 2016-02-01

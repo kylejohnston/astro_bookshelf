@@ -1,6 +1,7 @@
 ---
 title: "Shortest Way Home"
 author: Pete Buttigieg
+genres: ["Biography & memoir", "History & politics"]
 # startDate:
 finishDate: 2019-07-13
 added: 2019-07-13

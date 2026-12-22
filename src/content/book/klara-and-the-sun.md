@@ -1,6 +1,7 @@
 ---
 title: "Klara and the Sun"
 author: Kazuo Ishiguro
+genres: ["Literary & general fiction", "Science fiction"]
 #startDate:
 finishDate: 2021-05-13
 added: 2021-05-13

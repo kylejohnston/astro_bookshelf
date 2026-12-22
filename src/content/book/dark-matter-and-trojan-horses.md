@@ -1,6 +1,7 @@
 ---
 title: "Dark Matter and Trojan Horses: A Strategic Design Vocabulary"
 author: Dan Hill
+genres: ["Design & creativity"]
 finishDate: 2018-06-07
 added: 2018-06-07
 notes: true

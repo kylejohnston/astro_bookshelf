@@ -1,6 +1,7 @@
 ---
 title: "The Topeka School"
 author: Ben Lerner
+genres: ["Literary & general fiction"]
 # startDate:
 finishDate: 2020-06-13
 added: 2020-06-13

@@ -1,6 +1,7 @@
 ---
 title: "Incognito, The Secret Lives of the Brain"
 author: David Eagleman
+genres: ["Science & nature", "Psychology & self-help"]
 #startDate:
 finishDate: 2021-11-12
 added: 2021-11-12

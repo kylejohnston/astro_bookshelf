@@ -1,6 +1,7 @@
 ---
 title: "Analog In, Digital Out"
 author: Brendan Dawes
+genres: ["Design & creativity"]
 startDate: 2007-03-14
 finishDate: 2007-03-14
 added: 2007-03-14

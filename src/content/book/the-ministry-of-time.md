@@ -1,6 +1,7 @@
 ---
 title: "The Ministry of Time"
 author: Kaliane Bradley
+genres: ["Science fiction", "Literary & general fiction"]
 startDate: 2026-01-23
 finishDate: 2026-02-02
 added: 2026-02-02

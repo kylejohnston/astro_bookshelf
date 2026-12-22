@@ -1,6 +1,7 @@
 ---
 title: "Starship Troopers"
 author: Robert A. Heinlein
+genres: ["Science fiction"]
 startDate: 2025-04-13
 finishDate: 2025-04-26
 added: 2025-04-26

@@ -1,6 +1,7 @@
 ---
 title: "Long Island Compromise"
 author: Taffy Brodesser-Akner
+genres: ["Literary & general fiction"]
 startDate: 2025-02-23
 finishDate: 2025-03-13
 added: 2025-03-13

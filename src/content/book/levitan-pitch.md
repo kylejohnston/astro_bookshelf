@@ -1,6 +1,7 @@
 ---
 title: "The Levitan Pitch. Buy This Book. Win More Pitches."
 author: Peter Levitan
+genres: ["Business"]
 startDate: 2014-12-01
 finishDate: 2014-12-01
 added: 2014-12-01

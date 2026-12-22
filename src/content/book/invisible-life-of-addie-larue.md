@@ -1,6 +1,7 @@
 ---
 title: "The Invisible Life of Addie LaRue"
 author: V.E. Schwab
+genres: ["Fantasy & horror"]
 #startDate:
 finishDate: 2021-08-28
 added: 2021-08-28

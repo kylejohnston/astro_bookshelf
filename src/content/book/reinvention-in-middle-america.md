@@ -1,6 +1,7 @@
 ---
 title: "Reinvention In Middle America — Innovation From the Interior"
 author: Sparks & Honey
+genres: ["Business"]
 startDate: 2018-02-14
 finishDate: 2018-02-14
 added: 2018-02-14

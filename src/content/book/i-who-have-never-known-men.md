@@ -1,6 +1,7 @@
 ---
 title: "I Who Have Never Known Men"
 author: Jacqueline Harpman
+genres: ["Science fiction", "Literary & general fiction"]
 startDate: 2026-12-13
 finishDate: 2026-12-19
 added: 2026-12-19

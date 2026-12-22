@@ -1,6 +1,7 @@
 ---
 title: "Stolen Focus"
 author: Johann Hari
+genres: ["Psychology & self-help"]
 startDate: 2022-04-10
 finishDate: 2022-04-18
 added: 2022-04-18

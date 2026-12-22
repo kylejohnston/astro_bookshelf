@@ -1,6 +1,7 @@
 ---
 title: "Super Sad True Love Story"
 author: Gary Shteyngart
+genres: ["Literary & general fiction", "Science fiction"]
 # startDate:
 finishDate: 2020-07-07
 added: 2020-07-07

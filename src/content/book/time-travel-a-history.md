@@ -1,6 +1,7 @@
 ---
 title: "Time Travel: A History"
 author: James Gleick
+genres: ["Science & nature", "History & politics"]
 # startDate:
 finishDate: 2018-09-21
 added: 2018-09-21

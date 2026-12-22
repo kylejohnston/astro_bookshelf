@@ -1,6 +1,7 @@
 ---
 title: "The Spy and the Traitor"
 author: Ben Macintyre
+genres: ["History & politics", "Biography & memoir"]
 startDate: 2026-02-24
 finishDate: 2026-03-08
 added: 2026-03-08

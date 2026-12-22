@@ -1,6 +1,7 @@
 ---
 title: "The Martian"
 author: Andy Weir
+genres: ["Science fiction"]
 #startDate:
 finishDate: 2015-12-26
 added: 2015-12-26

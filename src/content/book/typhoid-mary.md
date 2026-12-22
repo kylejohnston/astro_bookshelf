@@ -1,6 +1,7 @@
 ---
 title: "Typhoid Mary"
 author: Anthony Bourdain
+genres: ["History & politics", "Biography & memoir"]
 #startDate:
 finishDate: 2021-11-29
 added: 2021-11-29

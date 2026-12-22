@@ -1,6 +1,7 @@
 ---
 title: "Rogue Male"
 author: Geoffrey Household
+genres: ["Mystery & thriller"]
 startDate: 2026-04-10
 finishDate: 2026-05-05
 added: 2026-05-05

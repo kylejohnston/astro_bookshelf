@@ -1,6 +1,7 @@
 ---
 title: "Dark Places"
 author: Gillian Flynn
+genres: ["Mystery & thriller"]
 # startDate:
 finishDate: 2018-10-09
 added: 2018-10-09

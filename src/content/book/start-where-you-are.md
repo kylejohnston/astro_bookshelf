@@ -1,6 +1,7 @@
 ---
 title: "Start Where You Are"
 author: Pema Chödrön
+genres: ["Psychology & self-help"]
 # startDate:
 finishDate: 2020-09-20
 added: 2020-09-20

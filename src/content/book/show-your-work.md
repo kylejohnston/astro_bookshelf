@@ -1,6 +1,7 @@
 ---
 title: "Show Your Work!"
 author: Austin Kleon
+genres: ["Design & creativity"]
 startDate: 2014-03-16
 finishDate: 2014-03-16
 added: 2014-03-16

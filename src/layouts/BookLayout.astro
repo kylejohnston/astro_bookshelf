@@ -8,7 +8,7 @@ import { plainDescription } from '../lib/description';
 import { formatDate } from '../lib/format';
 import siteMeta from '../site-meta.config';
 
-const { body, title, author, coverImage, added, reread, library, bookshop, amazon, other } = Astro.props;
+const { body, title, author, genres, coverImage, added, reread, library, bookshop, amazon, other } = Astro.props;
 const pageTitle = `${title} by ${author}`;
 const description = plainDescription(body, `${pageTitle}, from ${siteMeta.title}.`);
 const social = await getImage({ src: coverImage, width: 600, format: 'jpeg' });
@@ -37,6 +37,8 @@ const image = new URL(social.src, Astro.site).href;
             </div>
             <h3>Book Description</h3>
             <slot />
+            <h3 class="mt-8">Genre</h3>
+            <p>{genres.join(', ')}</p>
             <BuyBook {library} {bookshop} {amazon} {other} />
           </section>
         </div>

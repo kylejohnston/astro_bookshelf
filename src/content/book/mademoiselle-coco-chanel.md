@@ -1,6 +1,7 @@
 ---
 title: "Mademoiselle, Coco Chanel and the Pulse of History"
 author: Rhonda Garelick
+genres: ["Biography & memoir", "Design & creativity"]
 # startDate:
 finishDate: 2019-07-22
 added: 2019-07-22

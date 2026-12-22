@@ -1,6 +1,7 @@
 ---
 title: "Sandworm: A New Era of Cyberwar and the Hunt for the Kremlin's Most Dangerous Hackers"
 author: Andy Greenberg
+genres: ["Technology", "True crime"]
 startDate: 2024-10-16
 finishDate: 2024-10-29
 added: 2024-10-29

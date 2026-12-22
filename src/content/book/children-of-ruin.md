@@ -1,6 +1,7 @@
 ---
 title: "Children of Ruin"
 author: Adrian Tchaikovsky
+genres: ["Science fiction"]
 startDate: 2026-06-28
 finishDate: 2026-07-25
 added: 2026-07-25

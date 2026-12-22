@@ -1,6 +1,7 @@
 ---
 title: "High Output Management"
 author: Andrew S. Grove
+genres: ["Business"]
 #startDate:
 finishDate: 2016-08-31
 added: 2016-08-31

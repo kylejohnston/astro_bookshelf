@@ -1,6 +1,7 @@
 ---
 title: "Visual Research: An Introduction to Research Methodologies in Graphic Design"
 author: Ian Noble, Russell Bestley
+genres: ["Design & creativity"]
 startDate: 2023-06-30
 finishDate: 2023-07-04
 added: 2023-07-04

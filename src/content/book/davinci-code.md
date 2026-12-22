@@ -1,6 +1,7 @@
 ---
 title: "The Da Vinci Code"
 author: Dan Brown
+genres: ["Mystery & thriller"]
 startDate: 2025-12-21
 finishDate: 2025-12-27
 added: 2025-12-27

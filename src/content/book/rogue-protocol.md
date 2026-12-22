@@ -1,6 +1,7 @@
 ---
 title: "Rogue Protocol: The Murderbot Diaries"
 author: Martha Wells
+genres: ["Science fiction"]
 startDate: 2025-11-22
 finishDate: 2025-11-22
 added: 2025-11-22

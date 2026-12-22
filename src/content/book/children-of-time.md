@@ -1,6 +1,7 @@
 ---
 title: "Children of Time"
 author: Adrian Tchaikovsky
+genres: ["Science fiction"]
 startDate: 2024-01-04
 finishDate: 2024-01-14
 added: 2024-01-14

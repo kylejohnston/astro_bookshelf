@@ -1,6 +1,7 @@
 ---
 title: "It's Not How Good You Are, It's How Good You Want To Be"
 author: Paul Arden
+genres: ["Design & creativity", "Psychology & self-help"]
 startDate: 2016-06-01
 finishDate: 2016-06-01
 added: 2016-06-01

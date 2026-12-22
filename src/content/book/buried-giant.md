@@ -1,6 +1,7 @@
 ---
 title: "The Buried Giant"
 author: Kazuo Ishiguro
+genres: ["Literary & general fiction", "Fantasy & horror"]
 startDate: 2026-09-25
 finishDate: 2026-10-02
 added: 2026-10-02

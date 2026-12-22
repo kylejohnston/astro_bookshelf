@@ -1,6 +1,7 @@
 ---
 title: "Annihilation"
 author: Jeff VanderMeer
+genres: ["Science fiction", "Fantasy & horror"]
 #startDate:
 finishDate: 2020-02-15
 added: 2020-02-15

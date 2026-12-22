@@ -1,6 +1,7 @@
 ---
 title: "Nothing to See Here"
 author: Kevin Wilson
+genres: ["Literary & general fiction"]
 # startDate:
 finishDate: 2020-03-19
 added: 2020-03-19

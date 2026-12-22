@@ -1,6 +1,7 @@
 ---
 title: "Greenlights"
 author: Matthew McConaughey
+genres: ["Biography & memoir"]
 #startDate:
 finishDate: 2021-04-11
 added: 2021-04-11

@@ -1,6 +1,7 @@
 ---
 title: "Storyworthy"
 author: Matthew Dicks
+genres: ["Design & creativity"]
 startDate: 2025-10-10
 finishDate: 2025-10-12
 added: 2025-10-12

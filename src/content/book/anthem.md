@@ -1,6 +1,7 @@
 ---
 title: "Anthem"
 author: Noah Hawley
+genres: ["Literary & general fiction", "Mystery & thriller"]
 startDate: 2022-04-30
 finishDate: 2022-05-08
 added: 2022-05-08

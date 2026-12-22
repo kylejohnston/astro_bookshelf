@@ -1,6 +1,7 @@
 ---
 title: "Agency: Starting a Creative Firm in the Age of Digital Marketing"
 author: Rick Webb
+genres: ["Business", "Design & creativity"]
 startDate: 2015-01-08
 finishDate: 2015-01-08
 added: 2015-01-08

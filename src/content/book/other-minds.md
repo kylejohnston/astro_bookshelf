@@ -1,6 +1,7 @@
 ---
 title: "Other Minds"
 author: Peter Godfrey-Smith
+genres: ["Science & nature"]
 startDate: 2022-12-24
 finishDate: 2022-12-31
 added: 2022-12-24

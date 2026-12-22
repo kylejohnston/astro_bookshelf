@@ -1,6 +1,7 @@
 ---
 title: "Range: Why Generalists Triumph in a Specialized World"
 author: David Epstein
+genres: ["Psychology & self-help"]
 #startDate:
 finishDate: 2021-02-21
 added: 2021-02-21

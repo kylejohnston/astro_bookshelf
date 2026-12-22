@@ -1,6 +1,7 @@
 ---
 title: "The Fifth Risk: Undoing Democracy"
 author: Michael Lewis
+genres: ["History & politics"]
 # startDate:
 finishDate: 2019-07-26
 added: 2019-07-26

@@ -1,6 +1,7 @@
 ---
 title: "Making Music: 74 Creative Strategies for Electronic Music Producers"
 author: Dennis DeSantis
+genres: ["Design & creativity"]
 startDate: 2023-06-03
 finishDate: 2023-07-04
 added: 2023-06-03

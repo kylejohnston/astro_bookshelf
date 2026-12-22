@@ -1,6 +1,7 @@
 ---
 title: "The Dawn of Everything: A New History of Humanity"
 author: David Graeber and David Wengrow
+genres: ["History & politics"]
 startDate: 2022-02-03
 finishDate: 2022-02-22
 added: 2022-02-22

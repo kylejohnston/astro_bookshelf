@@ -1,6 +1,7 @@
 ---
 title: "Uncanny Valley. A Memoir"
 author: Anna Wiener
+genres: ["Biography & memoir", "Business"]
 startDate: 2022-10-09
 finishDate: 2022-10-14
 added: 2022-10-09

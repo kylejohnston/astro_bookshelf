@@ -1,6 +1,7 @@
 ---
 title: "The House of Wigs"
 author: Joshua Allen
+genres: ["Literary & general fiction"]
 startDate: 2015-12-20
 finishDate: 2015-12-20
 added: 2015-12-20

@@ -1,6 +1,7 @@
 ---
 title: "Picture This: How Pictures Work"
 author: Molly Bang
+genres: ["Design & creativity"]
 # startDate:
 finishDate: 2018-07-14
 added: 2018-07-14

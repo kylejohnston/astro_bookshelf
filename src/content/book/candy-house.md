@@ -1,6 +1,7 @@
 ---
 title: "The Candy House: A Novel"
 author: Jennifer Egan
+genres: ["Literary & general fiction", "Science fiction"]
 startDate: 2023-07-30
 finishDate: 2023-08-10
 added: 2023-08-10

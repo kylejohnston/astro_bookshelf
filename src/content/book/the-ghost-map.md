@@ -1,6 +1,7 @@
 ---
 title: "The Ghost Map"
 author: Steven Johnson
+genres: ["History & politics", "Science & nature"]
 startDate: 2023-12-15
 finishDate: 2023-12-18
 added: 2023-12-18

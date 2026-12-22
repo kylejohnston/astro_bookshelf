@@ -1,6 +1,7 @@
 ---
 title: "The Outlier: The Unfinished Presidency of Jimmy Carter"
 author: Kai Bird
+genres: ["Biography & memoir", "History & politics"]
 startDate: 2022-01-17
 finishDate: 2022-02-04
 added: 2022-02-04

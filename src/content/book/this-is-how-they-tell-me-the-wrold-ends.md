@@ -1,6 +1,7 @@
 ---
 title: "This is How They Tell Me the World Ends"
-author: Nicole Perloth
+author: Nicole Perlroth
+genres: ["Technology", "History & politics"]
 #startDate:
 finishDate: 2021-09-04
 added: 2021-09-04

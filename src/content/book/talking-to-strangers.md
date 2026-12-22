@@ -1,6 +1,7 @@
 ---
 title: "Talking to Strangers"
 author: Malcolm Gladwell
+genres: ["Psychology & self-help"]
 # startDate:
 finishDate: 2020-10-06
 added: 2020-10-06

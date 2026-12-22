@@ -1,6 +1,7 @@
 ---
 title: "Snowden's Box: Trust in the Age of Surveillance"
 author: Jessica Bruder and Dale Maharidge
+genres: ["History & politics", "Technology"]
 startDate: 2025-04-12
 finishDate: 2025-04-13
 added: 2025-04-13

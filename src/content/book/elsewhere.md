@@ -1,6 +1,7 @@
 ---
 title: "Elsewhere"
 author: Gabrielle Zevin
+genres: ["Fantasy & horror", "Literary & general fiction"]
 startDate: 2025-04-26
 finishDate: 2025-04-28
 added: 2025-04-28

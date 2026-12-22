@@ -1,6 +1,7 @@
 ---
 title: "The Good Father"
 author: Noah Hawley
+genres: ["Literary & general fiction", "Mystery & thriller"]
 startDate: 2022-06-26
 finishDate: 2022-07-12
 added: 2022-07-12

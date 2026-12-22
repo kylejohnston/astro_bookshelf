@@ -1,6 +1,7 @@
 ---
 title: "What I Talk About When I Talk About Running"
 author: Haruki Murakami
+genres: ["Biography & memoir"]
 #startDate:
 finishDate: 2021-09-06
 added: 2021-09-06

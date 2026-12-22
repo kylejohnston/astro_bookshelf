@@ -1,6 +1,7 @@
 ---
 title: "Building a Second Brain"
 author: Tiago Forte
+genres: ["Psychology & self-help"]
 startDate: 2024-02-11
 finishDate: 2024-02-18
 added: 2024-02-18

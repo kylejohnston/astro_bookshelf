@@ -1,6 +1,7 @@
 ---
 title: "Working"
 author: Robert A. Caro
+genres: ["Biography & memoir"]
 # startDate:
 finishDate: 2019-07-27
 added: 2019-07-27

@@ -1,6 +1,7 @@
 ---
 title: "Popisho"
 author: Leone Ross
+genres: ["Fantasy & horror", "Literary & general fiction"]
 startDate: 2022-10-16
 finishDate: 2022-11-04
 added: 2022-10-16

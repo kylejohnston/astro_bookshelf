@@ -1,6 +1,7 @@
 ---
 title: "Hatching Twitter: A True Story of Money, Power, Friendship, and Betrayal"
 author: Nick Bilton
+genres: ["Business"]
 #startDate:
 finishDate: 2016-11-12
 added: 2016-11-12

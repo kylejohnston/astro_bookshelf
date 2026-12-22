@@ -1,6 +1,7 @@
 ---
 title: "Ten Arguments for Deleting Your Social Media Accounts Right Now"
 author: Jaron Lanier
+genres: ["Technology", "Psychology & self-help"]
 # startDate:
 finishDate: 2020-10-17
 added: 2020-10-17

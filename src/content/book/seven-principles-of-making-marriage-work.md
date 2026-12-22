@@ -1,6 +1,7 @@
 ---
 title: "The Seven Principles of Making Marriage Work"
 author: John M. Gottman
+genres: ["Psychology & self-help"]
 #startDate:
 finishDate: 2021-08-09
 added: 2021-08-09

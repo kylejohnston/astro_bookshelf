@@ -1,6 +1,7 @@
 ---
 title: The Ministry for the Future
 author: Kim Stanley Robinson
+genres: ["Science fiction"]
 startDate: 2021-12-24
 finishDate: 2022-01-05
 added: 2022-01-05

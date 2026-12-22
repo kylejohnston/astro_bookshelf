@@ -1,6 +1,7 @@
 ---
 title: "A Conspiracy of Tall Men"
 author: Noah Hawley
+genres: ["Mystery & thriller"]
 startDate: 2026-01-01
 finishDate: 2026-01-01
 added: 2026-01-01

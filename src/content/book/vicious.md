@@ -1,6 +1,7 @@
 ---
 title: "Vicious"
 author: V.E. Schwab
+genres: ["Fantasy & horror"]
 #startDate:
 finishDate: 2021-12-08
 added: 2021-12-08

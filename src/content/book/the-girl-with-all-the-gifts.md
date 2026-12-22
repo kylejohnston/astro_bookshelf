@@ -1,6 +1,7 @@
 ---
 title: "The Girl with All the Gifts"
 author: M.R. Carey
+genres: ["Fantasy & horror", "Science fiction"]
 startDate: 2023-12-19
 finishDate: 2023-12-25
 added: 2023-12-25

@@ -1,6 +1,7 @@
 ---
 title: "Tokyo Vice"
 author: Jake Adelstein
+genres: ["Biography & memoir", "True crime"]
 startDate: 2022-08-25
 finishDate: 2022-09-10
 added: 2022-09-10

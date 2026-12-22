@@ -1,6 +1,7 @@
 ---
 title: "A Grief Observed"
 author: C.S. Lewis
+genres: ["Biography & memoir", "Psychology & self-help"]
 # startDate:
 finishDate: 2020-09-26
 added: 2020-09-26

@@ -1,6 +1,7 @@
 ---
 title: "Draplin Design Co.: Pretty Much Everything"
 author: Aaron James Draplin
+genres: ["Design & creativity"]
 startDate: 2016-05-30
 finishDate: 2016-05-30
 added: 2016-05-30
