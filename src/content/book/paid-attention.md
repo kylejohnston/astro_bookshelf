@@ -5,7 +5,7 @@ author: Faris Yakob
 finishDate: 2015-09-07
 added: 2015-09-07
 notes: true
-coverImage: paid-attention.webp
+coverImage: ../../assets/covers/paid-attention.webp
 # library: 
 bookshop: https://bookshop.org/books/paid-attention-innovative-advertising-for-a-digital-world-9781398602526/9781398602502
 amazon: https://www.amazon.com/Paid-Attention-Innovative-Advertising-Digital/dp/0749473606

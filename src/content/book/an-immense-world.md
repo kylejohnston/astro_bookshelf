@@ -5,7 +5,7 @@ startDate: 2023-09-04
 finishDate: 2023-10-22
 added: 2023-10-22
 notes: true
-coverImage: an-immense-world.webp
+coverImage: ../../assets/covers/an-immense-world.webp
 library: https://share.libbyapp.com/title/7344335
 bookshop: https://bookshop.org/book/9780593133231
 amazon: https://amazon.com/dp/0593133250

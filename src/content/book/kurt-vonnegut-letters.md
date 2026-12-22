@@ -6,7 +6,7 @@ finishDate: 2026-08-13
 added: 2026-08-13
 notes: true
 favorite: false
-coverImage: kurt-vonnegut-letters.webp
+coverImage: ../../assets/covers/kurt-vonnegut-letters.webp
 library: https://share.libbyapp.com/title/888268
 bookshop: https://bookshop.org/book/9780385343763
 amazon: https://amazon.com/dp/0385343752

@@ -5,7 +5,7 @@ startDate: 2025-05-04
 finishDate: 2025-05-07
 added: 2025-05-07
 notes: false
-coverImage: all-systems-red.webp
+coverImage: ../../assets/covers/all-systems-red.webp
 library: https://share.libbyapp.com/title/3783062
 bookshop: https://bookshop.org/book/9780765397539
 amazon: https://amazon.com/dp/0765397536

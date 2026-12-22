@@ -5,7 +5,7 @@ author: Dan Lyons
 finishDate: 2019-07-31
 added: 2019-07-31
 notes: false
-coverImage: disrupted.webp
+coverImage: ../../assets/covers/disrupted.webp
 library: https://share.libbyapp.com/title/2335575
 bookshop: https://bookshop.org/books/disrupted-my-misadventure-in-the-start-up-bubble/9780316306096
 amazon: https://www.amazon.com/Disrupted-Dan-Lyons/dp/0316306096

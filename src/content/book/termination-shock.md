@@ -5,7 +5,7 @@ startDate: 2024-07-08
 finishDate: 2024-08-06
 added: 2024-08-06
 notes: false
-coverImage: termination-shock.webp
+coverImage: ../../assets/covers/termination-shock.webp
 library: https://share.libbyapp.com/title/6071337
 bookshop: https://bookshop.org/book/9780063028067
 amazon: https://amazon.com/dp/0063028069

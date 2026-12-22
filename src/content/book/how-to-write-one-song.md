@@ -5,7 +5,7 @@ startDate: 2023-10-22
 finishDate: 2023-10-29
 added: 2023-10-29
 notes: true
-coverImage: how-to-write-one-song.webp
+coverImage: ../../assets/covers/how-to-write-one-song.webp
 library: https://share.libbyapp.com/title/5606636
 bookshop: https://bookshop.org/book/9780593183526
 amazon: https://amazon.com/dp/0571369391

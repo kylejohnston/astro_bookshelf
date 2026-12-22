@@ -6,7 +6,7 @@ finishDate: 2022-01-29
 added: 2022-12-15
 notes: false
 favorite: true
-coverImage: xx.webp
+coverImage: ../../assets/covers/xx.webp
 # library: 
 bookshop: https://bookshop.org/p/books/xx-rian-hughes/17329179?ean=9781419750694
 amazon: https://www.amazon.com/XX-Rian-Hughes/dp/1419750690

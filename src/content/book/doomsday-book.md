@@ -5,7 +5,7 @@ startDate: 2025-08-14
 finishDate: 2025-08-27
 added: 2025-08-27
 notes: false
-coverImage: doomsday-book.webp
+coverImage: ../../assets/covers/doomsday-book.webp
 library: https://share.libbyapp.com/title/507643
 bookshop: https://bookshop.org/book/9780593724330
 amazon: https://amazon.com/dp/059372433X

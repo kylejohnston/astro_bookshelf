@@ -5,7 +5,7 @@ author: Kurt Vonnegut
 finishDate: 2016-05-06
 added: 2016-05-06
 notes: false
-coverImage: slaughterhouse-five.webp
+coverImage: ../../assets/covers/slaughterhouse-five.webp
 library: https://share.libbyapp.com/title/260840
 bookshop: https://bookshop.org/books/slaughterhouse-five-a-novel-50th-anniversary-edition/9780385312080
 amazon: https://www.amazon.com/Slaughterhouse-Five-Novel-Modern-Library-Novels/dp/0385333846

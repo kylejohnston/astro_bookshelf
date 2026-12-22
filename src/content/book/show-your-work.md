@@ -6,7 +6,7 @@ finishDate: 2014-03-16
 added: 2014-03-16
 notes: false
 favorite: false
-coverImage: show-your-work.webp
+coverImage: ../../assets/covers/show-your-work.webp
 library: https://share.libbyapp.com/title/1555257
 bookshop: https://bookshop.org/book/9780761178972
 amazon: https://amazon.com/dp/076117897X

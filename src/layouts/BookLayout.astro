@@ -1,32 +1,35 @@
 ---
+import { Image, getImage } from 'astro:assets';
 import BaseHead from '@components/BaseHead.astro'; // <head>
 import Footer from '@components/Footer.astro';
 import MainNav from '@components/MainNav.astro'; // logo, nav
 import BuyBook from '@components/BuyBook.astro';
+import { plainDescription } from '../lib/description';
 import { formatDate } from '../lib/format';
 import siteMeta from '../site-meta.config';
 
-const { title, author, coverImage, added, reread, library, bookshop, amazon, other } = Astro.props;
-const bookCover = `/covers/${coverImage}`;
+const { body, title, author, coverImage, added, reread, library, bookshop, amazon, other } = Astro.props;
 const pageTitle = `${title} by ${author}`;
-const description = `${pageTitle}, from ${siteMeta.title}.`;
-const permalink = Astro.url.href;
+const description = plainDescription(body, `${pageTitle}, from ${siteMeta.title}.`);
+const social = await getImage({ src: coverImage, width: 600, format: 'jpeg' });
+const image = new URL(social.src, Astro.site).href;
 ---
 
 <html lang="en">
 	<head>
-		<BaseHead {pageTitle} {description} {permalink} />
+		<BaseHead {pageTitle} {description} {image} card="summary" />
 	</head>
 
 	<body>
 		<MainNav /> <!-- logo, nav -->
+    <main>
     <article class="book-details" data-pagefind-body>
       <header>
         <h1 class="title">{title}</h1>
         <h2 class="author"><span>by </span> {author}</h2>
       </header>
       <div class="book-content">
-        <main>
+        <div class="book-text">
           <section>
             <div class="reading-time">
               { added && <div><h3 class="h4">Added:</h3><p>{formatDate(added)}</p></div> }
@@ -36,20 +39,21 @@ const permalink = Astro.url.href;
             <slot />
             <BuyBook {library} {bookshop} {amazon} {other} />
           </section>
-        </main>
+        </div>
         <div class="book-cover-col">
-            <img
-              src={bookCover}
+            <Image
+              src={coverImage}
               alt={pageTitle}
-              width="480"
-              height="960"
-              loading="lazy"
-              decoding="async"
+              width={480}
+              widths={[480, 960]}
+              sizes="(min-width: 1024px) 480px, 90vw"
+              loading="eager"
               class="book-cover lg:!sticky lg:top-8"
               />
         </div>
       </div>
     </article>
+    </main>
     <Footer />
 	</body>
 </html>

@@ -1,0 +1,23 @@
+---
+import BaseHead from '@components/BaseHead.astro';
+import Footer from '@components/Footer.astro';
+import MainNav from '@components/MainNav.astro'; // logo, nav
+import siteMeta from '../site-meta.config';
+
+const pageTitle = `Page not found · ${siteMeta.title}`;
+---
+
+<html lang="en">
+	<head>
+		<BaseHead {pageTitle} description={siteMeta.description} noindex />
+	</head>
+
+	<body>
+		<MainNav />
+		<main class="content px-4 py-6 md:p-8">
+			<h1 class="mb-8">Page not found</h1>
+			<p>There’s no book at this address. Try <a href="/">the bookshelf</a> or <a href="/list">the full list</a>.</p>
+		</main>
+		<Footer />
+	</body>
+</html>

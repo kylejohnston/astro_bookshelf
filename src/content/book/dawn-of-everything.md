@@ -1,10 +1,10 @@
 ---
 title: "The Dawn of Everything: A New History of Humanity"
 author: David Graeber and David Wengrow
-startDate: 2022 Feb 03
-finishDate: 2022 Feb 22
-added: 2022 Feb 22
-coverImage: dawn-of-everything.webp
+startDate: 2022-02-03
+finishDate: 2022-02-22
+added: 2022-02-22
+coverImage: ../../assets/covers/dawn-of-everything.webp
 library: https://share.libbyapp.com/title/5982188
 bookshop: https://bookshop.org/books/the-dawn-of-everything-a-new-history-of-humanity/9780374157357
 amazon: https://www.amazon.com/Dawn-Everything-New-History-Humanity/dp/0374157359

@@ -5,14 +5,13 @@ import BaseHead from '@components/BaseHead.astro';
 import Footer from '@components/Footer.astro';
 import ViewToggle from '@components/ViewToggle.astro';
 import MainNav from '@components/MainNav.astro'; // logo, nav
-import BookShelf from '@components/BookShelf.astro';
 import Search from "astro-pagefind/components/Search.astro";
 import { formatDate } from '../lib/format';
+import { bookPath } from '../lib/urls';
 import siteMeta from '../site-meta.config';
 
 let pageTitle = `${siteMeta.title} · List`
 let description = siteMeta.description;
-let permalink = new URL('/list', Astro.site).href;
 
 const books = (await getCollection('book')).sort((a, b) => {
 	const dateA = new Date(a.data.reread ?? a.data.added);
@@ -23,31 +22,32 @@ const books = (await getCollection('book')).sort((a, b) => {
 
 <html lang="en">
 <head>
-	<BaseHead {pageTitle} {description} {permalink} />
+	<BaseHead {pageTitle} {description} />
 </head>
 
 <body>
 	<MainNav /> <!-- logo, nav -->
 	<main class="content">
+		<h1 class="sr-only">All books</h1>
 		<!-- search -->
-		<div class="grid grid-cols-4 justify-center items-start px-4 pt-4 text-lg text-gray-700 md:px-8 md:pt-8 md:justify-between;">
+		<div class="grid grid-cols-4 justify-center items-start px-4 pt-4 text-lg text-gray-700 md:px-8 md:pt-8 md:justify-between">
 			<Search className="pagefind-ui col-span-3" />
 			<ViewToggle view="list" />
 		</div>
 		
 		<!-- books (list view) -->
-		<section aria-label="Bookshelf" id="view-container" class="px-4 py-4 md:px-8 md:py-8;">
+		<section aria-label="Bookshelf" id="view-container" class="px-4 py-4 md:px-8 md:py-8">
 			<!-- <ul class="list-none! m-0!"> -->
 			{books.map(book => (
 				<p>
-					<a class="font-normal" href={"/book/" + book.id.replace(/\.md$/, '') + "/"}>
+					<a class="font-normal" href={bookPath(book.id)}>
 						{book.data.title}
 					</a><br>
 					<span class="text-base font-normal">{book.data.author}</span> &centerdot;{" "}
 					<span class="text-base! text-gray-500">
 						{book.data.reread ? `Reread ${formatDate(book.data.reread)}` : `Added ${formatDate(book.data.added)}`}
 						{book.data.favorite ? <span> &centerdot; ♥︎</span> : '' }
-						{book.data.notes ? <span> &centerdot; <a href={"/book/" + book.id.replace(/\.md$/, '') + "/"}>Notes</a></span> : '' }
+						{book.data.notes ? <span> &centerdot; <a href={bookPath(book.id)}>Notes</a></span> : '' }
 					</span>
 				</p>
 			))}

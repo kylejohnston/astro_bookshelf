@@ -6,7 +6,7 @@ finishDate: 2016-06-01
 added: 2016-06-01
 notes: false
 favorite: false
-coverImage: dark-value.webp
+coverImage: ../../assets/covers/dark-value.webp
 # library: https://share.libbyapp.com/title/
 # bookshop: https://bookshop.org/book/[ISBN]
 amazon: https://amazon.com/dp/B01F6BBIVW

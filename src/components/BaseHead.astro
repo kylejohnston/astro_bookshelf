@@ -1,13 +1,22 @@
 ---
 import '../styles/global.css';
+import { canonicalUrl } from '../lib/urls';
 
 export interface Props {
 	pageTitle: string;
 	description: string;
-	permalink: string;
+	image?: string; // absolute URL
+	card?: 'summary' | 'summary_large_image';
+	noindex?: boolean;
 }
-const { pageTitle, description, permalink } = Astro.props;
-const socialImage = new URL('/social.png?v=1', Astro.site).href;
+const {
+	pageTitle,
+	description,
+	image = new URL('/social.png?v=1', Astro.site).href,
+	card = 'summary_large_image',
+	noindex = false,
+} = Astro.props;
+const canonical = canonicalUrl(Astro.url.pathname, Astro.site!);
 ---
 
 <!-- Global Metadata -->
@@ -22,22 +31,23 @@ const socialImage = new URL('/social.png?v=1', Astro.site).href;
 <title>{pageTitle}</title>
 <meta name="title" content={pageTitle} />
 <meta name="description" content={description} />
+{noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
 
 <!-- Open Graph / Facebook -->
 <meta property="og:type" content="website" />
-<meta property="og:url" content={permalink} />
+<meta property="og:url" content={canonical} />
 <meta property="og:title" content={pageTitle} />
 <meta property="og:description" content={description} />
-<meta property="og:image" content={socialImage} />
+<meta property="og:image" content={image} />
 
 <!-- Twitter -->
-<meta property="twitter:card" content="summary_large_image" />
-<meta property="twitter:url" content={permalink} />
+<meta property="twitter:card" content={card} />
+<meta property="twitter:url" content={canonical} />
 <meta property="twitter:title" content={pageTitle} />
 <meta property="twitter:description" content={description} />
-<meta property="twitter:image" content={socialImage} />
+<meta property="twitter:image" content={image} />
 
-<a rel="me" style="display:none;" href="https://mastodon.online/@kylejohnston">Mastodon</a>
+<link rel="me" href="https://mastodon.online/@kylejohnston">
 
 <!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">

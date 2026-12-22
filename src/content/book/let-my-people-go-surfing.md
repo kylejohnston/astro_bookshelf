@@ -5,7 +5,7 @@ startDate: 2010-10-31
 finishDate: 2010-10-31
 added: 2010-10-31
 notes: true
-coverImage: let-my-people-go-surfing.webp
+coverImage: ../../assets/covers/let-my-people-go-surfing.webp
 library: https://share.libbyapp.com/title/2552494
 bookshop: https://bookshop.org/book/9780143109679
 amazon: https://amazon.com/dp/0143109677

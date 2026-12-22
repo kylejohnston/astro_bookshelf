@@ -5,7 +5,7 @@ startDate: 2025-06-11
 finishDate: 2025-06-27
 added: 2025-06-27
 notes: false
-coverImage: infinity-gate.webp
+coverImage: ../../assets/covers/infinity-gate.webp
 library: https://share.libbyapp.com/title/9041044
 bookshop: https://bookshop.org/book/9780316504386
 amazon: https://amazon.com/dp/0316504386

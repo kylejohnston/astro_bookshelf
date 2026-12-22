@@ -5,7 +5,7 @@ startDate: 2024-04-14
 finishDate: 2024-04-27
 added: 2024-04-27
 notes: false
-coverImage: fiasco.webp
+coverImage: ../../assets/covers/fiasco.webp
 # library: https://share.libbyapp.com/title/
 bookshop: https://bookshop.org/book/9780140278798
 amazon: https://amazon.com/dp/0140278796

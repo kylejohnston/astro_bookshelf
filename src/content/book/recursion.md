@@ -5,7 +5,7 @@ startDate: 2024-10-05
 finishDate: 2024-10-12
 added: 2024-10-12
 notes: false
-coverImage: recursion.webp
+coverImage: ../../assets/covers/recursion.webp
 library: https://share.libbyapp.com/title/4483738
 bookshop: https://bookshop.org/book/9781524759797
 amazon: https://amazon.com/dp/1524759791

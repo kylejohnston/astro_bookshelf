@@ -5,7 +5,7 @@ startDate: 2025-07-10
 finishDate: 2025-07-19
 added: 2025-07-19
 notes: true
-coverImage: creative-intelligence.webp
+coverImage: ../../assets/covers/creative-intelligence.webp
 # library: https://share.libbyapp.com/title/
 # bookshop: https://bookshop.org/book/[13-digit ISBN]
 # amazon: https://amazon.com/dp/[10-digit ISBN]

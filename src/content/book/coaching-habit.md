@@ -5,7 +5,7 @@ startDate: 2025-08-30
 finishDate: 2025-08-30
 added: 2025-08-30
 notes: true
-coverImage: coaching-habit.webp
+coverImage: ../../assets/covers/coaching-habit.webp
 # library: https://share.libbyapp.com/title/
 bookshop: https://bookshop.org/book/9780978440749
 amazon: https://amazon.com/dp/0978440749

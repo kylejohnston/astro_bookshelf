@@ -5,7 +5,7 @@ author: Jaron Lanier
 finishDate: 2020-10-17
 added: 2020-10-17
 notes: false
-coverImage: ten-arguments.webp
+coverImage: ../../assets/covers/ten-arguments.webp
 library: https://share.libbyapp.com/title/3779021
 bookshop: https://bookshop.org/books/ten-arguments-for-deleting-your-social-media-accounts-right-now/9781250239082
 amazon: https://www.amazon.com/Arguments-Deleting-Social-Media-Accounts/dp/125019668X

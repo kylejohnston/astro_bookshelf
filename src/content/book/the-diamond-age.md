@@ -5,7 +5,7 @@ startDate: 2024-06-08
 finishDate: 2024-06-29
 added: 2024-06-29
 notes: false
-coverImage: the-diamond-age.webp
+coverImage: ../../assets/covers/the-diamond-age.webp
 library: https://share.libbyapp.com/title/36903
 bookshop: https://bookshop.org/book/9780553380965
 amazon: https://amazon.com/dp/0553380966

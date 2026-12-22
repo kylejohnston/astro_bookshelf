@@ -5,7 +5,7 @@ startDate: 2023-05-30
 finishDate: 2023-07-30
 added: 2023-07-30
 notes: true
-coverImage: the-measure.webp
+coverImage: ../../assets/covers/the-measure.webp
 library: https://share.libbyapp.com/title/6526264
 bookshop: https://bookshop.org/p/books/the-measure-nikki-erlick/19045139
 amazon: https://www.amazon.com/Measure-Novel-Nikki-Erlick-ebook/dp/B09DGFDD3T

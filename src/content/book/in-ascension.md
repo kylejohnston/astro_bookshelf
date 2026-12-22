@@ -5,7 +5,7 @@ startDate: 2024-09-12
 finishDate: 2024-09-22
 added: 2024-09-22
 notes: true
-coverImage: in-ascension.webp
+coverImage: ../../assets/covers/in-ascension.webp
 library: https://share.libbyapp.com/title/10250822
 bookshop: https://bookshop.org/book/9780802163462
 amazon: https://amazon.com/dp/0802163467

@@ -5,7 +5,7 @@ startDate: 2024-12-24
 finishDate: 2024-12-29
 added: 2024-12-29
 notes: false
-coverImage: distrust-that-particular-flavor.webp
+coverImage: ../../assets/covers/distrust-that-particular-flavor.webp
 library: https://share.libbyapp.com/title/630815
 bookshop: https://bookshop.org/book/9780425252994
 amazon: https://amazon.com/dp/039915843X

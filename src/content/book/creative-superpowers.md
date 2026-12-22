@@ -2,10 +2,10 @@
 title: "Creative Superpowers: Equip Yourself for the Age of Creativity"
 author: Laura Jordan Bambach, Mark Earls, Danielle Fiandaca, Scott Morriso
 # startDate:
-finishDate: 2019 Feb 02
-added: 2019 Feb 02
+finishDate: 2019-02-02
+added: 2019-02-02
 notes: true
-coverImage: creative-superpowers.webp
+coverImage: ../../assets/covers/creative-superpowers.webp
 # library:
 bookshop: https://bookshop.org/books/creative-superpowers-equip-yourself-for-the-age-of-creativity/9781783525522
 amazon: https://www.amazon.com/Creative-Superpowers-Equip-Yourself-Creativity-ebook/dp/B0771X4LHC

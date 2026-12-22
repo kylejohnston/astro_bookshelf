@@ -6,7 +6,7 @@ finishDate: 2016-02-01
 added: 2016-02-01
 notes: false
 favorite: false
-coverImage: four-agreements.webp
+coverImage: ../../assets/covers/four-agreements.webp
 library: https://share.libbyapp.com/title/3992586
 bookshop: https://bookshop.org/book/9781878424310
 amazon: https://amazon.com/dp/1934408654

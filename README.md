@@ -20,7 +20,7 @@ A personal reading list built with [Astro](https://astro.build) — a curated co
 - **Styling**: [Tailwind CSS](https://tailwindcss.com) — Utility-first CSS framework
 - **Search**: [Pagefind](https://pagefind.app/) — Static search library
 - **Content**: Markdown with frontmatter using Astro's Content Collections
-- **Deployment**: [Cloudflare Pages](https://pages.cloudflare.com/) via Wrangler
+- **Deployment**: [Cloudflare Workers](https://workers.cloudflare.com/) static assets
 
 ## License
 

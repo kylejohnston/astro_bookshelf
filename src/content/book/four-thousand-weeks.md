@@ -5,7 +5,7 @@ startDate: 2022-10-09
 finishDate: 2022-10-15
 added: 2022-10-09
 notes: true
-coverImage: four-thousand-weeks.webp
+coverImage: ../../assets/covers/four-thousand-weeks.webp
 library: https://share.libbyapp.com/title/5665147
 bookshop: https://bookshop.org/books/four-thousand-weeks-time-management-for-mortals-9781250849359/9780374159122
 amazon: https://www.amazon.com/Four-Thousand-Weeks-Management-Mortals/dp/0374159122

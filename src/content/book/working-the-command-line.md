@@ -6,7 +6,7 @@ finishDate: 2016-12-31
 added: 2016-12-31
 notes: false
 favorite: false
-coverImage: working-the-command-line.webp
+coverImage: ../../assets/covers/working-the-command-line.webp
 # library: https://share.libbyapp.com/title/
 bookshop: https://bookshop.org/book/9781962491013
 amazon: https://amazon.com/dp/1937557480

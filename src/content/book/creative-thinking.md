@@ -5,7 +5,7 @@ startDate: 2023-11-10
 finishDate: 2023-11-19
 added: 2023-11-19
 notes: false
-coverImage: creative-thinking.webp
+coverImage: ../../assets/covers/creative-thinking.webp
 # library: https://share.libbyapp.com/title/
 # bookshop: https://bookshop.org/book/9798477736355
 amazon: https://amazon.com/dp/B09GCSHXBL

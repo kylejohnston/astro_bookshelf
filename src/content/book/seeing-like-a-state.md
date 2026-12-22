@@ -5,7 +5,7 @@ startDate: 2024-05-09
 finishDate: 2024-05-27
 added: 2024-05-27
 notes: true
-coverImage: seeing-like-a-state.webp
+coverImage: ../../assets/covers/seeing-like-a-state.webp
 library: https://share.libbyapp.com/title/5329621
 bookshop: https://bookshop.org/book/9780300246759
 amazon: https://amazon.com/dp/0300246757

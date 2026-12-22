@@ -1,11 +1,11 @@
 ---
 title: "Building a Second Brain"
 author: Tiago Forte
-startDate: 2024 Feb 11
-finishDate: 2024 Feb 18
-added: 2024 Feb 18
+startDate: 2024-02-11
+finishDate: 2024-02-18
+added: 2024-02-18
 notes: true
-coverImage: building-a-second-brain.webp
+coverImage: ../../assets/covers/building-a-second-brain.webp
 library: https://share.libbyapp.com/title/7767642
 bookshop: https://bookshop.org/book/9781982167387
 amazon: https://amazon.com/dp/1800812213

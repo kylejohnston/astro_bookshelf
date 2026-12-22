@@ -6,7 +6,7 @@ finishDate: 2026-02-02
 added: 2026-02-02
 notes: false
 favorite: false
-coverImage: ministry-of-time.webp
+coverImage: ../../assets/covers/ministry-of-time.webp
 library: https://share.libbyapp.com/title/10217112
 bookshop: https://bookshop.org/book/9781668045152
 amazon: https://amazon.com/dp/B0CL5FT5C3

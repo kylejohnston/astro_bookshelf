@@ -5,7 +5,7 @@ startDate: 2025-05-17
 finishDate: 2025-05-19
 added: 2025-05-19
 notes: false
-coverImage: artificial-condition.webp
+coverImage: ../../assets/covers/artificial-condition.webp
 library: https://share.libbyapp.com/title/3954857
 bookshop: https://bookshop.org/book/9781250389831
 amazon: https://amazon.com/dp/1250389836

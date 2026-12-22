@@ -5,7 +5,7 @@ startDate: 2016-05-30
 finishDate: 2016-05-30
 added: 2016-05-30
 notes: false
-coverImage: pretty-much-everything.webp
+coverImage: ../../assets/covers/pretty-much-everything.webp
 # library: https://share.libbyapp.com/title/
 bookshop: https://bookshop.org/book/9781419720178
 amazon: https://amazon.com/dp/9781419720178

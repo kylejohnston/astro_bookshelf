@@ -6,7 +6,7 @@ finishDate: 2025-11-28
 added: 2025-11-28
 notes: false
 favorite: false
-coverImage: this-is-how-you-lose-the-time-war.webp
+coverImage: ../../assets/covers/this-is-how-you-lose-the-time-war.webp
 library: https://share.libbyapp.com/title/4501234
 bookshop: https://bookshop.org/book/9781668204160
 amazon: https://amazon.com/dp/1668204169

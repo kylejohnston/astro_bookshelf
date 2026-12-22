@@ -6,7 +6,7 @@ finishDate: 2016-09-01
 added: 2016-09-01
 notes: false
 favorite: false
-coverImage: business-model-generation.webp
+coverImage: ../../assets/covers/business-model-generation.webp
 library: https://share.libbyapp.com/title/661319
 bookshop: https://bookshop.org/book/9780470876411
 amazon: https://amazon.com/dp/0470876417

@@ -5,7 +5,7 @@ startDate: 2024-04-28
 finishDate: 2024-05-09
 added: 2024-05-09
 notes: false
-coverImage: in-cold-blood.webp
+coverImage: ../../assets/covers/in-cold-blood.webp
 library: https://share.libbyapp.com/title/5545
 bookshop: https://bookshop.org/book/9780679745587
 amazon: https://amazon.com/dp/0679745580

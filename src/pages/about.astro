@@ -7,12 +7,11 @@ import siteMeta from '../site-meta.config';
 
 let pageTitle = `About · ${siteMeta.title}`;
 let description = siteMeta.description;
-let permalink = new URL('/about', Astro.site).href;
 ---
 
 <html lang="en">
 	<head>
-		<BaseHead {pageTitle} {description} {permalink} />
+		<BaseHead {pageTitle} {description} />
 	</head>
 
 	<body>

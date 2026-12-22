@@ -10,7 +10,6 @@ import siteMeta from '../site-meta.config';
 
 let pageTitle = `${siteMeta.title} · Favorites`
 let description = 'My favorite books from the collection.';
-let permalink = new URL('/favorites/', Astro.site).href;
 
 // Get all favorite books, sorted by most recently added
 const favoriteBooks = (await getCollection('book'))
@@ -25,13 +24,13 @@ const favoriteBooks = (await getCollection('book'))
 <html lang="en">
 
 <head>
-    <BaseHead {pageTitle} {description} {permalink} />
+    <BaseHead {pageTitle} {description} />
 </head>
 
 <body>
     <MainNav />
     <main class="content">
-		<div class="grid grid-cols-4 justify-center items-start px-4 pt-4 text-lg text-gray-700 md:px-8 md:pt-8 md:justify-between;">
+		<div class="grid grid-cols-4 justify-center items-start px-4 pt-4 text-lg text-gray-700 md:px-8 md:pt-8 md:justify-between">
 			<div class="col-span-3">
         <h1 class="mb-2">Favorites</h1>
 			</div>
@@ -40,8 +39,8 @@ const favoriteBooks = (await getCollection('book'))
 
         {favoriteBooks.length > 0 ? (
         <section aria-label="Favorite Books" id="view-container"
-            class="px-4 py-4 gap-4 grid grid-cols-2 items-end md:grid-cols-4 md:px-8 md:py-8 md:gap-8;">
-            {favoriteBooks.map((book) => <BookShelf post={book} />)}
+            class="px-4 py-4 gap-4 grid grid-cols-2 items-end md:grid-cols-4 md:px-8 md:py-8 md:gap-8">
+            {favoriteBooks.map((book, i) => <BookShelf post={book} eager={i < 4} />)}
         </section>
         ) : (
         <section class="px-4 py-8 text-center md:px-8 md:py-16">

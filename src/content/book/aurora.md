@@ -6,7 +6,7 @@ finishDate: 2025-10-22
 added: 2025-10-22
 notes: true
 favorite: false
-coverImage: aurora.webp
+coverImage: ../../assets/covers/aurora.webp
 library: https://share.libbyapp.com/title/1944595
 bookshop: https://bookshop.org/book/9780316378741
 amazon: https://amazon.com/dp/0316526991

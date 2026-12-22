@@ -6,7 +6,7 @@ finishDate: 2021-03-13
 added: 2021-03-13
 reread: 2026-05-31
 notes: true
-coverImage: inspired.webp
+coverImage: ../../assets/covers/inspired.webp
 library: https://share.libbyapp.com/title/3310525
 bookshop: https://bookshop.org/books/inspired-how-to-create-tech-products-customers-love/9781119387503
 amazon: https://www.amazon.com/Inspired-Marty-Cagan-audiobook/dp/B07BDQVC45/

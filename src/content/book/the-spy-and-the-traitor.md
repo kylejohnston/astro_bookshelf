@@ -6,7 +6,7 @@ finishDate: 2026-03-08
 added: 2026-03-08
 notes: false
 favorite: false
-coverImage: the-spy-and-the-traitor.webp
+coverImage: ../../assets/covers/the-spy-and-the-traitor.webp
 library: https://share.libbyapp.com/title/3913440
 bookshop: https://bookshop.org/book/9781101904213
 amazon: https://amazon.com/dp/1101904216

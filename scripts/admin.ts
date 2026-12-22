@@ -10,8 +10,11 @@
 
 import * as p from '@clack/prompts';
 import { execSync } from 'node:child_process';
+import path from 'node:path';
 import {
   getAllBooks,
+  COVERS_DIR,
+  coverExists,
   createBook,
   slugExists,
   type BookFrontmatter,
@@ -179,6 +182,10 @@ async function handleCreate() {
   const filepath = createBook(slug, frontmatter);
 
   p.log.success(`Created: ${filepath}`);
+
+  if (!coverExists(frontmatter.coverImage)) {
+    p.log.warn(`Cover not found. The site won't build until you add it here, with the same upper and lower case:\n${path.join(COVERS_DIR, frontmatter.coverImage)}`);
+  }
 
   // Offer to open in editor
   const openEditor = await p.confirm({

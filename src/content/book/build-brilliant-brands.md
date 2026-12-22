@@ -4,7 +4,7 @@ author: Facebook EMEA Client Council
 finishDate: 2020-10-27
 added: 2020-10-27
 notes: true
-coverImage: build-brilliant-brands.webp
+coverImage: ../../assets/covers/build-brilliant-brands.webp
 # library: 
 # bookshelf:
 # amazon:

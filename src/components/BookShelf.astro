@@ -1,27 +1,37 @@
 ---
 // renders the book cover on the homepage / index.astro
 import type { CollectionEntry } from 'astro:content';
-import { Image } from 'astro:assets'; //test
+import { Image } from 'astro:assets';
+import { bookPath } from '../lib/urls';
 interface Props {
 	post: CollectionEntry<'book'>;
+	eager?: boolean; // for covers visible on page load
 }
 
-const { post } = Astro.props;
+const { post, eager = false } = Astro.props;
 const altContent = post.data.title + " by " + post.data.author;
-const bookCover  = "/covers/" + post.data.coverImage;
 const rotations  = ['2deg', '1deg', '-1deg', '-2deg'];
 const hash = post.id.split('').reduce((acc, c) => acc + c.charCodeAt(0), 0);
 const hoverRotate = rotations[hash % rotations.length];
 ---
 
 <article class="post-preview searchable grid items-end">
-	<a href={"/book/" + post.id.replace(/\.md$/, '') + "/"}>
-		{post.data.coverImage && <img src={bookCover} alt={altContent} width="480" height="100%" class="book-cover" style={`--hover-rotate: ${hoverRotate}`} decoding="async" /> }
+	<a href={bookPath(post.id)}>
+		<Image
+			src={post.data.coverImage}
+			alt={altContent}
+			width={480}
+			widths={[240, 480, 720]}
+			sizes="(min-width: 768px) 22vw, 45vw"
+			loading={eager ? 'eager' : 'lazy'}
+			class="book-cover"
+			style={`--hover-rotate: ${hoverRotate}`}
+		/>
 	</a>
 		<p class="font-mono text-sm! text-center mt-3 text-gray-600">
-            {post.data.favorite && post.data.notes ? <span><a href={"/book/" + post.id.replace(/\.md$/, '') + "/"}>♥︎ &centerdot; 📝 Notes</a></span> :
-             post.data.favorite ? <span><a href={"/book/" + post.id.replace(/\.md$/, '') + "/"}>♥︎</a></span> :
-             post.data.notes ? <span><a href={"/book/" + post.id.replace(/\.md$/, '') + "/"}>📝 Notes</a></span> : <span>&nbsp;</span> }
+            {post.data.favorite && post.data.notes ? <span><a href={bookPath(post.id)}>♥︎ &centerdot; 📝 Notes</a></span> :
+             post.data.favorite ? <span><a href={bookPath(post.id)}>♥︎</a></span> :
+             post.data.notes ? <span><a href={bookPath(post.id)}>📝 Notes</a></span> : <span>&nbsp;</span> }
 		</p>
 	<div class="hidden">{altContent}</div>
 </article>

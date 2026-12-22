@@ -6,7 +6,7 @@ finishDate: 2026-10-17
 added: 2026-10-17
 notes: false
 favorite: false
-coverImage: box-88.webp
+coverImage: ../../assets/covers/box-88.webp
 library: https://share.libbyapp.com/title/6382461
 bookshop: https://bookshop.org/book/9781613162736
 amazon: https://amazon.com/dp/1613162731

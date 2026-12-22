@@ -5,7 +5,7 @@ startDate: 2025-05-04
 finishDate: 2025-05-16
 added: 2025-05-16
 notes: false
-coverImage: the-rook.webp
+coverImage: ../../assets/covers/the-rook.webp
 library: https://share.libbyapp.com/title/542144
 bookshop: https://bookshop.org/book/9780316098809
 amazon: https://amazon.com/dp/0316098809

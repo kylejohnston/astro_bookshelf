@@ -41,6 +41,10 @@
         box-shadow: 0 10px 12px -5px rgba(0, 0, 0, 0.1), 
                     0 5px 5px -5px rgba(0, 0, 0, 0.04);
     }
+    .icon-link:focus-visible {
+        outline: 2px solid var(--color);
+        outline-offset: 2px;
+    }
 /* Match the search input to the 40px view toggles (24px icon + 8px padding). */
 .pagefind-ui { --pf-input-height: 40px; }
 body { @apply bg-gradient-to-b from-[#FDFBF7] to-[#F8F3E7] flex flex-col font-sans text-black md:flex-row; }
@@ -89,7 +93,6 @@ nav a { @apply md:relative md:right-0.5; }
 .logo-wide { width: 65px; height: 24px; @apply mr-2 md:hidden; }
 .col-span-3 { grid-column: 1 / span 3; }
 .pagefind-ui { margin-top: 6px; }
-.pf-searchbox, .pagefind-searchbox { background: blue; }
 
 /* CONTENT */
 main.content { @apply w-full; }
@@ -108,7 +111,7 @@ main a:hover, main a:active { @apply underline underline-offset-8; }
     z-index: 1;
     transition: transform 128ms ease-in-out, z-index 0s 128ms;
 }
-    main .book-cover:hover {
+    .post-preview .book-cover:hover {
         transform: scale(1.1) rotate(var(--hover-rotate, -2deg));
         z-index: 10;
         transition: transform 256ms ease-in-out, z-index 0s;
@@ -118,7 +121,7 @@ main a:hover, main a:active { @apply underline underline-offset-8; }
 .book-content { @apply lg:flex gap-8 lg:gap-16 grid; }
     .book-content section { @apply mb-8; }
     .book-content h3 { @apply mt-8; }
-    .book-content main { @apply max-w-2xl; }
+    .book-content .book-text { @apply max-w-2xl; }
     .book-content .book-cover-col {
         @apply
         px-8

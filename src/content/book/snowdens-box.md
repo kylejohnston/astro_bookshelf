@@ -5,7 +5,7 @@ startDate: 2025-04-12
 finishDate: 2025-04-13
 added: 2025-04-13
 notes: false
-coverImage: snowdens-box.webp
+coverImage: ../../assets/covers/snowdens-box.webp
 library: https://share.libbyapp.com/title/5043301
 bookshop: https://bookshop.org/book/9781788733434
 amazon: https://amazon.com/dp/1788733436

@@ -5,7 +5,7 @@ author: Cormac McCarthy
 finishDate: 2020-03-07
 added: 2020-03-07
 notes: false
-coverImage: blood-meridian.webp
+coverImage: ../../assets/covers/blood-meridian.webp
 library: https://share.libbyapp.com/title/392199
 bookshop: https://bookshop.org/books/blood-meridian-or-the-evening-redness-in-the-west/9780679728757
 amazon: https://www.amazon.com/Blood-Meridian-Evening-Redness-West/dp/0679728759

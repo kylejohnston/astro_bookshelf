@@ -5,7 +5,7 @@ author: Neil Gaiman
 finishDate: 2018-08-26
 added: 2018-08-26
 notes: false
-coverImage: the-graveyard-book.webp
+coverImage: ../../assets/covers/the-graveyard-book.webp
 library: https://share.libbyapp.com/title/171106
 bookshop: https://bookshop.org/a/397/9780063089686
 amazon: https://www.amazon.com/Graveyard-Book-Neil-Gaiman/dp/0060530944

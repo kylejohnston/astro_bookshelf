@@ -6,7 +6,7 @@ finishDate: 2026-08-23
 added: 2026-08-23
 notes: false
 favorite: false
-coverImage: secret-of-secrets.webp
+coverImage: ../../assets/covers/secret-of-secrets.webp
 library: https://share.libbyapp.com/title/11568557
 bookshop: https://bookshop.org/book/9780385546898
 amazon: https://amazon.com/dp/0385546890

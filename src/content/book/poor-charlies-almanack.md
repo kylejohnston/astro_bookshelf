@@ -5,7 +5,7 @@ startDate: 2024-03-15
 finishDate: 2024-03-31
 added: 2024-03-31
 notes: true
-coverImage: poor-charlies-almanack.webp
+coverImage: ../../assets/covers/poor-charlies-almanack.webp
 library: https://share.libbyapp.com/title/10262525
 bookshop: https://bookshop.org/book/9781953953230
 amazon: https://amazon.com/dp/B0C5TCGPPS

@@ -5,7 +5,7 @@ author: And Co.
 finishDate: 2018-01-05
 added: 2018-01-05
 notes: false
-coverImage: hacking-independence.webp
+coverImage: ../../assets/covers/hacking-independence.webp
 # library: 
 # bookshelf:
 amazon: https://www.amazon.com/Hacking-Independence-Freelance-Growth-Right/dp/1975923243

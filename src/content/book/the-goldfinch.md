@@ -5,7 +5,7 @@ author: Donna Tartt
 finishDate: 2020-01-04
 added: 2020-01-04
 notes: false
-coverImage: the-goldfinch.webp
+coverImage: ../../assets/covers/the-goldfinch.webp
 library: https://share.libbyapp.com/title/1223597
 bookshop: https://bookshop.org/books/the-goldfinch-a-novel-pulitzer-prize-for-fiction-9780316055444/9780316055444
 amazon: https://www.amazon.com/Goldfinch-Novel-Pulitzer-Prize-Fiction/dp/0316055441

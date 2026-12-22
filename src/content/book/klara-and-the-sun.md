@@ -5,7 +5,7 @@ author: Kazuo Ishiguro
 finishDate: 2021-05-13
 added: 2021-05-13
 favorite: true
-coverImage: klara-and-the-sun.webp
+coverImage: ../../assets/covers/klara-and-the-sun.webp
 library: https://share.libbyapp.com/title/5558820
 bookshop: https://bookshop.org/books/klara-and-the-sun-9780593396568/9780593311295
 amazon: https://www.amazon.com/Klara-Sun-novel-Vintage-International/dp/0593311299/

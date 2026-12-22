@@ -5,7 +5,7 @@ author: C.S. Lewis
 finishDate: 2020-09-26
 added: 2020-09-26
 notes: false
-coverImage: a-grief-observed.webp
+coverImage: ../../assets/covers/a-grief-observed.webp
 library: https://share.libbyapp.com/title/247582
 bookshop: https://bookshop.org/books/a-grief-observed-9780060652388/9780060652388
 amazon: https://www.amazon.com/Grief-Observed-C-S-Lewis/dp/0060652381

@@ -6,7 +6,7 @@ finishDate: 2016-03-01
 added: 2016-03-01
 notes: false
 favorite: false
-coverImage: brain-surfing.webp
+coverImage: ../../assets/covers/brain-surfing.webp
 library: https://share.libbyapp.com/title/2471837
 bookshop: https://bookshop.org/book/9780996854603
 amazon: https://amazon.com/dp/0996854606

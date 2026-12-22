@@ -4,7 +4,7 @@ author: Carl Bernstein & Bob Woodward
 startDate: 2022-06-05
 finishDate: 2022-06-24
 added: 2022-06-24
-coverImage: all-the-presidents-men.webp
+coverImage: ../../assets/covers/all-the-presidents-men.webp
 library: https://share.libbyapp.com/title/284664
 bookshop: https://bookshop.org/books/all-the-president-s-men/9781476770512
 amazon: https://www.amazon.com/All-Presidents-Men-Bob-Woodward/dp/1476770514/

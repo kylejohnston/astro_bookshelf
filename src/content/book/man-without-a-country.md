@@ -6,7 +6,7 @@ finishDate: 2026-08-15
 added: 2026-08-15
 notes: true
 favorite: false
-coverImage: man-without-a-country.webp
+coverImage: ../../assets/covers/man-without-a-country.webp
 library: https://share.libbyapp.com/title/586877
 bookshop: https://bookshop.org/book/9780812977363
 amazon: https://amazon.com/dp/081297736X

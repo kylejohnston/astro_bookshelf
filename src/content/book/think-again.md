@@ -5,7 +5,7 @@ author: Adam Grant
 finishDate: 2021-11-12
 added: 2021-11-12
 notes: true
-coverImage: think-again.webp
+coverImage: ../../assets/covers/think-again.webp
 library: https://share.libbyapp.com/title/5704292
 bookshop: https://bookshop.org/books/think-again-the-power-of-knowing-what-you-don-t-know-9781984878106/9781984878106
 amazon: https://www.amazon.com/Think-Again-Power-Knowing-What/dp/1984878107/

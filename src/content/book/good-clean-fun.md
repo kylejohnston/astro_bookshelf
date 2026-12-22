@@ -6,7 +6,7 @@ finishDate: 2025-11-16
 added: 2025-11-16
 notes: true
 favorite: false
-coverImage: good-clean-fun.webp
+coverImage: ../../assets/covers/good-clean-fun.webp
 library: https://share.libbyapp.com/title/2699750
 bookshop: https://bookshop.org/book/9781101984659
 amazon: https://amazon.com/dp/1101984651

@@ -4,7 +4,7 @@ author: Michael Bierut
 finishDate: 2017-03-14
 added: 2017-03-14
 notes: false
-coverImage: how-to.webp
+coverImage: ../../assets/covers/how-to.webp
 # library:
 bookshop: https://bookshop.org/books/how-to-revised-and-expanded-edition/9780063141575
 amazon: https://www.amazon.com/Graphic-Design-Things-Explain-Better/dp/0062413902

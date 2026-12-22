@@ -4,7 +4,7 @@ author: Noah Hawley
 startDate: 2022-04-30
 finishDate: 2022-05-08
 added: 2022-05-08
-coverImage: anthem.webp
+coverImage: ../../assets/covers/anthem.webp
 library: https://share.libbyapp.com/title/7002502
 bookshop: https://bookshop.org/books/anthem-9781538711514/9781538711514
 amazon: https://www.amazon.com/Anthem-Noah-Hawley/dp/1538711516/

@@ -4,7 +4,7 @@ author: Naomi Alderman
 #startDate:
 finishDate: 2021-04-18
 added: 2021-04-18
-coverImage: the-power.webp
+coverImage: ../../assets/covers/the-power.webp
 library: https://share.libbyapp.com/title/3081674
 bookshop: https://bookshop.org/books/the-power/9780316547604
 amazon: https://www.amazon.com/Power-Naomi-Alderman/dp/0316547603/

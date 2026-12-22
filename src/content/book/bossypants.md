@@ -5,7 +5,7 @@ author: Tina Fey
 finishDate: 2018-06-17
 added: 2018-06-17
 notes: true
-coverImage: bossypants.webp
+coverImage: ../../assets/covers/bossypants.webp
 library: https://share.libbyapp.com/title/465826
 bookshop: https://bookshop.org/books/bossypants/9780316056878
 amazon: https://www.amazon.com/Bossypants-Tina-Fey/dp/0316056898

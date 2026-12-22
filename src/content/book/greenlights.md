@@ -4,7 +4,7 @@ author: Matthew McConaughey
 #startDate:
 finishDate: 2021-04-11
 added: 2021-04-11
-coverImage: greenlights.webp
+coverImage: ../../assets/covers/greenlights.webp
 library: https://share.libbyapp.com/title/5359233
 bookshop: https://bookshop.org/books/greenlights-9780593416952/9780593139134
 amazon: https://www.amazon.com/Greenlights-Matthew-McConaughey/dp/0593139135/

@@ -5,7 +5,7 @@ startDate: 2025-05-29
 finishDate: 2025-06-07
 added: 2025-06-07
 notes: true
-coverImage: tiny-experiments.webp
+coverImage: ../../assets/covers/tiny-experiments.webp
 library: https://share.libbyapp.com/title/10971593
 bookshop: https://bookshop.org/book/9780593715130
 amazon: https://amazon.com/dp/0593715136

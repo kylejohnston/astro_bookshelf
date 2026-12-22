@@ -5,7 +5,7 @@ startDate: 2022-08-25
 finishDate: 2022-09-10
 added: 2022-09-10
 notes: true
-coverImage: tokyo-vice.webp
+coverImage: ../../assets/covers/tokyo-vice.webp
 library: https://share.libbyapp.com/title/273183
 bookshop: https://bookshop.org/books/tokyo-vice-an-american-reporter-on-the-police-beat-in-japan/9780307475299
 amazon: https://www.amazon.com/Tokyo-Vice-Jake-Adelstein-audiobook/dp/B002TNABR8/

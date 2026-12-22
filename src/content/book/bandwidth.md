@@ -5,7 +5,7 @@ author: Elliot Peper
 finishDate: 2018-04-21
 added: 2018-04-21
 notes: false
-coverImage: bandwidth.webp
+coverImage: ../../assets/covers/bandwidth.webp
 # library: 
 bookshop: https://bookshop.org/books/bandwidth-9781503954427/9781503954601
 amazon: https://www.amazon.com/Bandwidth-Analog-Novel-Eliot-Peper/dp/1503954420

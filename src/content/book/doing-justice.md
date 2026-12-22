@@ -5,7 +5,7 @@ author: Preet Bharara
 finishDate: 2019-10-31
 added: 2019-10-31
 notes: false
-coverImage: doing-justice.webp
+coverImage: ../../assets/covers/doing-justice.webp
 library: https://share.libbyapp.com/title/4455153
 bookshop: https://bookshop.org/books/doing-justice-a-prosecutor-s-thoughts-on-crime-punishment-and-the-rule-of-law/9780525562931
 amazon: https://www.amazon.com/Doing-Justice-Prosecutors-Thoughts-Punishment/dp/0525521127

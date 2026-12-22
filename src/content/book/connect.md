@@ -5,7 +5,7 @@ startDate: 2025-03-17
 finishDate: 2025-04-07
 added: 2025-04-07
 notes: true
-coverImage: connect.webp
+coverImage: ../../assets/covers/connect.webp
 library: https://share.libbyapp.com/title/5509906
 bookshop: https://bookshop.org/book/9780593237090
 amazon: https://amazon.com/dp/0593237099

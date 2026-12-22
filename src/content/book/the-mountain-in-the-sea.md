@@ -6,7 +6,7 @@ finishDate: 2023-09-03
 added: 2023-09-03
 notes: true
 favorite: true
-coverImage: the-mountain-in-the-sea.webp
+coverImage: ../../assets/covers/the-mountain-in-the-sea.webp
 library: https://share.libbyapp.com/title/8557446
 bookshop: https://bookshop.org/book/9781250872272
 amazon: https://amazon.com/dp/1250872278

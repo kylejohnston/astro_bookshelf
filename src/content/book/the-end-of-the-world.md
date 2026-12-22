@@ -2,10 +2,10 @@
 title: "The End of the World Is Just the Beginning: Mapping the Collapse of Globalization"
 author: Peter Zeihan
 startDate: 2023-10-31
-finishDate: 2023-12-3
-added: 2023-12-3
+finishDate: 2023-12-03
+added: 2023-12-03
 notes: false
-coverImage: the-end-of-the-world.webp
+coverImage: ../../assets/covers/the-end-of-the-world.webp
 library: https://share.libbyapp.com/title/6476521
 bookshop: https://bookshop.org/book/9780063230477
 amazon: https://amazon.com/dp/006323047X

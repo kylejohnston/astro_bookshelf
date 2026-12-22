@@ -4,7 +4,7 @@ author: Neal Stephenson
 #startDate:
 finishDate: 2021-06-23
 added: 2021-06-23
-coverImage: cryptonomicon.webp
+coverImage: ../../assets/covers/cryptonomicon.webp
 library: https://share.libbyapp.com/title/35193
 bookshop: https://bookshop.org/books/cryptonomicon/9780060512804
 amazon: https://www.amazon.com/Cryptonomicon-Neal-Stephenson/dp/0380788624/

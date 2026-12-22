@@ -6,7 +6,7 @@ finishDate: 2026-01-17
 added: 2026-01-17
 notes: false
 favorite: false
-coverImage: hum.webp
+coverImage: ../../assets/covers/hum.webp
 library: https://share.libbyapp.com/title/10057015
 bookshop: https://bookshop.org/book/9781797174556
 amazon: https://amazon.com/dp/166800884X

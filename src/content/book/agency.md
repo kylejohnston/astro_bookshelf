@@ -1,11 +1,11 @@
 ---
 title: "Agency"
 author: William Gibson
-startDate: 2024 Feb 18
+startDate: 2024-02-18
 finishDate: 2024-03-12
 added: 2024-03-12
 notes: false
-coverImage: agency.webp
+coverImage: ../../assets/covers/agency.webp
 library: https://share.libbyapp.com/title/3255435
 bookshop: https://bookshop.org/book/9781101986943
 amazon: https://amazon.com/dp/1101986948

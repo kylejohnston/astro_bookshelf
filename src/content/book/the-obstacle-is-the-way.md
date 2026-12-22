@@ -5,7 +5,7 @@ author: Ryan Holiday
 finishDate: 2016-06-12
 added: 2016-06-12
 notes: false
-coverImage: the-obstacle-is-the-way.webp
+coverImage: ../../assets/covers/the-obstacle-is-the-way.webp
 library: https://share.libbyapp.com/title/1438759
 bookshop: https://bookshop.org/books/the-obstacle-is-the-way-the-timeless-art-of-turning-trials-into-triumph/9781591846352
 amazon: https://www.amazon.com/Obstacle-Way-Timeless-Turning-Triumph/dp/1591846358

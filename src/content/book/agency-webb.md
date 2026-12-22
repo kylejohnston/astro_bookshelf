@@ -6,7 +6,7 @@ finishDate: 2015-01-08
 added: 2015-01-08
 notes: false
 favorite: false
-coverImage: agency.webp
+coverImage: ../../assets/covers/agency-webb.webp
 # library: https://share.libbyapp.com/title/
 bookshop: https://bookshop.org/book/9781137279866
 amazon: https://amazon.com/dp/1137279869

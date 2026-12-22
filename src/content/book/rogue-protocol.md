@@ -6,7 +6,7 @@ finishDate: 2025-11-22
 added: 2025-11-22
 notes: false
 favorite: false
-coverImage: rogue-protocol.webp
+coverImage: ../../assets/covers/rogue-protocol.webp
 library: https://share.libbyapp.com/title/4200634
 bookshop: https://bookshop.org/book/9781250191786
 amazon: https://amazon.com/dp/1250191785

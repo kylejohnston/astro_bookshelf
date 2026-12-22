@@ -4,7 +4,7 @@ author: David Eagleman
 #startDate:
 finishDate: 2021-11-12
 added: 2021-11-12
-coverImage: incognito.webp
+coverImage: ../../assets/covers/incognito.webp
 library: https://share.libbyapp.com/title/494161
 bookshop: https://bookshop.org/books/incognito-the-secret-lives-of-the-brain/9780307389923
 amazon: https://www.amazon.com/Incognito-Secret-Lives-David-Eagleman/dp/0307389928/

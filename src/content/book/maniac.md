@@ -5,7 +5,7 @@ startDate: 2024-09-28
 finishDate: 2024-10-07
 added: 2024-10-07
 notes: false
-coverImage: maniac.webp
+coverImage: ../../assets/covers/maniac.webp
 library: https://share.libbyapp.com/title/9611953
 bookshop: https://bookshop.org/book/9780593654477
 amazon: https://amazon.com/dp/0593654471

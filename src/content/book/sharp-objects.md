@@ -5,7 +5,7 @@ author: Gillian Flynn
 finishDate: 2018-10-03
 added: 2018-10-03
 notes: false
-coverImage: sharp-objects.webp
+coverImage: ../../assets/covers/sharp-objects.webp
 library: https://share.libbyapp.com/title/92818
 bookshop: https://bookshop.org/books/sharp-objects/9780307341556
 amazon: https://www.amazon.com/Sharp-Objects-Gillian-Flynn/dp/0307341550

@@ -5,7 +5,7 @@ startDate: 2024-06-02
 finishDate: 2024-06-07
 added: 2024-06-07
 notes: true
-coverImage: co-intelligence.webp
+coverImage: ../../assets/covers/co-intelligence.webp
 library: https://share.libbyapp.com/title/10276897
 bookshop: https://bookshop.org/book/9780593716717
 amazon: https://amazon.com/dp/059371671X

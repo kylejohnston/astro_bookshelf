@@ -6,7 +6,7 @@ finishDate: 2026-04-02
 added: 2026-04-18
 notes: true
 favorite: false
-coverImage: what-we-can-know.webp
+coverImage: ../../assets/covers/what-we-can-know.webp
 library: https://share.libbyapp.com/title/11568555
 bookshop: https://bookshop.org/book/9780593804728
 amazon: https://amazon.com/dp/0593804724

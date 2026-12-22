@@ -6,7 +6,7 @@ finishDate: 2026-03-22
 added: 2026-03-22
 notes: false
 favorite: false
-coverImage: timeline.webp
+coverImage: ../../assets/covers/timeline.webp
 library: https://share.libbyapp.com/title/37866
 bookshop: https://bookshop.org/book/9780345539014
 amazon: https://amazon.com/dp/0679444815

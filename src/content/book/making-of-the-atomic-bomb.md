@@ -6,7 +6,7 @@ finishDate: 2026-09-25
 added: 2026-09-25
 notes: false
 favorite: false
-coverImage: making-of-the-atomic-bomb.webp
+coverImage: ../../assets/covers/making-of-the-atomic-bomb.webp
 library: https://share.libbyapp.com/title/1067137
 bookshop: https://bookshop.org/book/9781439126226
 amazon: https://amazon.com/dp/1451677618

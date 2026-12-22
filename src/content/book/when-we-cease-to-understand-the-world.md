@@ -5,7 +5,7 @@ startDate: 2024-04-01
 finishDate: 2024-04-07
 added: 2024-04-07
 notes: false
-coverImage: when-we-cease-to-understand-the-world.webp
+coverImage: ../../assets/covers/when-we-cease-to-understand-the-world.webp
 library: https://share.libbyapp.com/title/5979378
 bookshop: https://bookshop.org/book/9781782276142
 amazon: https://amazon.com/dp/1782276149

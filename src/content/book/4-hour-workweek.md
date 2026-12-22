@@ -6,7 +6,7 @@ finishDate: 2015-11-01
 added: 2015-11-01
 notes: false
 favorite: false
-coverImage: 4-hour-workweek.webp
+coverImage: ../../assets/covers/4-hour-workweek.webp
 library: https://share.libbyapp.com/title/844351
 bookshop: https://bookshop.org/book/9780307465351
 amazon: https://amazon.com/dp/0307465357

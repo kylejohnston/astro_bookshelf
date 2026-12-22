@@ -6,7 +6,7 @@ finishDate: 2026-12-11
 added: 2026-12-11
 notes: true
 favorite: false
-coverImage: moby-dick.webp
+coverImage: ../../assets/covers/moby-dick.webp
 library: https://share.libbyapp.com/title/784716
 bookshop: https://bookshop.org/book/9780143105954
 amazon: https://amazon.com/dp/0143105957

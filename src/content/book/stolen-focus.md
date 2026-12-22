@@ -5,7 +5,7 @@ startDate: 2022-04-10
 finishDate: 2022-04-18
 added: 2022-04-18
 notes: true
-coverImage: stolen-focus.webp
+coverImage: ../../assets/covers/stolen-focus.webp
 library: https://share.libbyapp.com/title/6225834
 bookshop: https://bookshop.org/books/stolen-focus-why-you-can-t-pay-attention-and-how-to-think-deeply-again/9780593138519
 amazon: https://www.amazon.com/Stolen-Focus-Attention-Think-Deeply/dp/0593138511

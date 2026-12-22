@@ -5,7 +5,7 @@ startDate: 2025-06-29
 finishDate: 2025-06-29
 added: 2025-07-09
 notes: false
-coverImage: ai-snake-oil.webp
+coverImage: ../../assets/covers/ai-snake-oil.webp
 library: https://share.libbyapp.com/title/10797260
 bookshop: https://bookshop.org/book/9780691249131
 amazon: https://amazon.com/dp/069124913X
