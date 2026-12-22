@@ -10,7 +10,7 @@ const dates = (await booksByRecency()).flatMap(({ data }) => [data.finishDate ??
 const years = [...new Set(dates.map(date => date.getUTCFullYear()))].sort((a, b) => b - a);
 ---
 
-<noscript><style is:inline>.shelf-search { display: none; }</style></noscript>
+<noscript><style is:inline>.shelf-search { display: none !important; }</style></noscript>
 
 <form class="shelf-search col-span-3" role="search" autocomplete="off" data-shelf-search data-home={view === 'list' ? '/list' : '/'}>
 	<input type="search" name="q" aria-label="Search books" placeholder="Search titles, authors, notes…" />
