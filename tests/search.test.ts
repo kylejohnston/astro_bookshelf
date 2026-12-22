@@ -24,6 +24,7 @@ const books = [
   book('Neuromancer', 'William Gibson', { genres: ['science-fiction'], fav: 1 }),
   book('Old Man’s War', 'John Scalzi', { genres: ['science-fiction'] }),
   book('The Dare', 'Lesley Kane'),
+  book('The Fifth Season', 'N.K. Jemisin'),
 ];
 
 const none: SearchState = { q: '', genre: '', year: '', fav: false, notes: false };
@@ -34,6 +35,12 @@ test('typos and accents still find the author', () => {
   assert.deepEqual(find({ q: 'gibosn' }), ['Neuromancer', 'Agency']);
   assert.deepEqual(find({ q: 'le carre' }), ['The Spy Who Came in from the Cold']);
   assert.deepEqual(find({ q: 'mans war' }), ['Old Man’s War']);
+});
+
+test('initials match however they are typed', () => {
+  for (const q of ['nk jemisin', 'n k jemisin', 'n.k. jemisin', 'N. K. Jemisin', 'jemisin']) {
+    assert.deepEqual(find({ q }), ['The Fifth Season'], q);
+  }
 });
 
 test('unrelated words find nothing', () => {

@@ -24,7 +24,10 @@ export interface SearchState {
   notes: boolean;
 }
 
-/** Lowercase words without accents, apostrophes or punctuation, separated by single spaces */
+/**
+ * Lowercase words without accents, apostrophes or punctuation, separated by
+ * single spaces. Initials are joined, so "N.K.", "N. K." and "nk" are the same.
+ */
 export function normalize(text: string): string {
   return text
     .normalize('NFD')
@@ -32,6 +35,7 @@ export function normalize(text: string): string {
     .toLowerCase()
     .replace(/['’]/g, '')
     .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .replace(/(^| )\p{L}( \p{L})+(?= |$)/gu, initials => ' ' + initials.replace(/ /g, ''))
     .trim();
 }
 
