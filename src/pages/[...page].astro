@@ -1,25 +1,20 @@
 ---
 // Homepage - display a paginated list of books
 import type { GetStaticPaths, InferGetStaticPropsType } from 'astro';
-import { getCollection } from 'astro:content';
 import BaseHead from '@components/BaseHead.astro';
 import Footer from '@components/Footer.astro';
 import ViewToggle from '@components/ViewToggle.astro';
 import MainNav from '@components/MainNav.astro'; // logo, nav
 import BookShelf from '@components/BookShelf.astro';
 import Search from "astro-pagefind/components/Search.astro";
+import { booksByRecency } from '../lib/books';
 import siteMeta from '../site-meta.config';
 
 let description = siteMeta.description;
 
 // 1. Generate a new path for every collection entry
 export const getStaticPaths = (async ({ paginate }) => {
-    const books = (await getCollection('book')).sort((a, b) => {
-        const dateA = new Date(a.data.reread ?? a.data.added);
-        const dateB = new Date(b.data.reread ?? b.data.added);
-        return dateB.valueOf() - dateA.valueOf();
-    });
-    return paginate(books, { pageSize: 24 });
+    return paginate(await booksByRecency(), { pageSize: 24 });
 }) satisfies GetStaticPaths;
 
 // 2. When it's time to render, you can get the entry directly from the prop

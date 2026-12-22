@@ -15,3 +15,8 @@ export const GENRES = [
 ] as const;
 
 export type Genre = (typeof GENRES)[number];
+
+/** The genre's name in URLs, e.g. "history-politics" */
+export function genreSlug(genre: Genre): string {
+  return genre.toLowerCase().replace(/[^a-z]+/g, '-');
+}

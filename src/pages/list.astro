@@ -1,11 +1,11 @@
 ---
 // Homepage - display a paginated list of books 
-import { getCollection } from 'astro:content';
 import BaseHead from '@components/BaseHead.astro';
 import Footer from '@components/Footer.astro';
 import ViewToggle from '@components/ViewToggle.astro';
 import MainNav from '@components/MainNav.astro'; // logo, nav
 import Search from "astro-pagefind/components/Search.astro";
+import { booksByRecency } from '../lib/books';
 import { formatDate } from '../lib/format';
 import { bookPath } from '../lib/urls';
 import siteMeta from '../site-meta.config';
@@ -13,11 +13,7 @@ import siteMeta from '../site-meta.config';
 let pageTitle = `${siteMeta.title} · List`
 let description = siteMeta.description;
 
-const books = (await getCollection('book')).sort((a, b) => {
-	const dateA = new Date(a.data.reread ?? a.data.added);
-	const dateB = new Date(b.data.reread ?? b.data.added);
-	return dateB.valueOf() - dateA.valueOf();
-});
+const books = await booksByRecency();
 ---
 
 <html lang="en">
