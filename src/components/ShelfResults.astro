@@ -24,3 +24,20 @@ const { view } = Astro.props;
 		</p>
 	</template>
 )}
+
+<section class="px-4 pb-8 md:px-8" aria-labelledby="text-results-heading" data-text-results hidden>
+	<h2 class="h3" id="text-results-heading">Found inside the text</h2>
+	<div data-text-list></div>
+</section>
+<template data-text-result>
+	<p>
+		<a class="font-normal" data-link data-title></a><br>
+		<span class="text-base font-normal" data-author></span><br>
+		<span class="text-base! text-gray-600" data-excerpt></span>
+	</p>
+</template>
+
+<style>
+	h2 { font-size: 1.25rem !important; line-height: 1.75rem; }
+	[data-text-list] { max-width: 48rem; }
+</style>

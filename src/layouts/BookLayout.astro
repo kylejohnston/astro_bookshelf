@@ -23,7 +23,7 @@ const image = new URL(social.src, Astro.site).href;
 	<body>
 		<MainNav /> <!-- logo, nav -->
     <main>
-    <article class="book-details" data-pagefind-body>
+    <article class="book-details">
       <header>
         <h1 class="title">{title}</h1>
         <h2 class="author"><span>by </span> {author}</h2>
@@ -36,7 +36,7 @@ const image = new URL(social.src, Astro.site).href;
               { reread && <div><h3 class="h4">reread:</h3><p>{formatDate(reread)}</p></div> }
             </div>
             <h3>Book Description</h3>
-            <slot />
+            <div data-pagefind-body><slot /></div> <!-- the only text search looks inside -->
             <h3 class="mt-8">Genre</h3>
             <p>{genres.join(', ')}</p>
             <BuyBook {library} {bookshop} {amazon} {other} />

@@ -1,14 +1,19 @@
 // Runs the search controls on the home and list pages. The URL holds the
 // search, so any result can be shared, reloaded or returned to with Back.
 import { bookPath } from '../lib/urls';
-import { isActive, parseState, searchBooks, stateToParams, type IndexEntry, type SearchState } from '../lib/search';
+import {
+  filterBooks, hasWordStart, isActive, normalize, parseState, searchBooks, stateToParams, type IndexEntry, type SearchState,
+} from '../lib/search';
 
 const find = <T extends HTMLElement>(selector: string) => document.querySelector<T>(selector)!;
 
 const form = find<HTMLFormElement>('[data-shelf-search]');
 const shelf = find('[data-shelf]');
 const results = find('[data-results]');
-const template = find<HTMLTemplateElement>('template[data-result]');
+const resultTemplate = find<HTMLTemplateElement>('template[data-result]');
+const textResults = find('[data-text-results]');
+const textList = find('[data-text-list]');
+const textTemplate = find<HTMLTemplateElement>('template[data-text-result]');
 const count = find('[data-count]');
 const share = find<HTMLButtonElement>('[data-share]');
 const clear = find<HTMLButtonElement>('[data-clear]');
@@ -50,7 +55,7 @@ function loadIndex(): Promise<IndexEntry[]> {
   return index;
 }
 
-function renderBooks(books: IndexEntry[], target: Element) {
+function renderBooks(books: IndexEntry[], target: Element, template: HTMLTemplateElement) {
   target.replaceChildren(...books.map(book => {
     const item = template.content.cloneNode(true) as DocumentFragment;
     const text = (name: string, value: string) => {
@@ -76,11 +81,31 @@ function renderBooks(books: IndexEntry[], target: Element) {
   }));
 }
 
+interface Pagefind {
+  search(query: string): Promise<{ results: { data(): Promise<{ url: string; content: string; excerpt: string }> }[] }>;
+}
+
+/** Books whose description or notes contain the query, best first */
+async function findInText(query: string, books: IndexEntry[]) {
+  const path = '/pagefind/pagefind.js'; // written after the build, so it can't be bundled
+  const pagefind: Pagefind = await import(/* @vite-ignore */ path);
+  const { results } = await pagefind.search(query);
+  const pages = await Promise.all(results.slice(0, 30).map(result => result.data()));
+  const byPath = new Map(books.map(book => [bookPath(book.id), book]));
+  return pages.flatMap(({ url, content, excerpt }) => {
+    const book = byPath.get(url.replace(/\.html$/, ''));
+    // Pagefind also matches parts of words, and every book has this heading
+    const matches = hasWordStart(content.replace('Notes & Highlights', ''), query);
+    return book && matches ? [{ book, excerpt }] : [];
+  }).slice(0, 12);
+}
+
 const plural = (n: number) => `${n} ${n === 1 ? 'book' : 'books'}`;
 
 function showResults(show: boolean) {
   shelf.hidden = show;
   results.hidden = !show;
+  textResults.hidden = true;
 }
 
 let latest = 0;
@@ -101,12 +126,37 @@ async function update() {
   }
 
   try {
-    const books = searchBooks(await loadIndex(), state);
+    const index = await loadIndex();
     if (turn !== latest) return;
-    renderBooks(books, results);
+    const books = searchBooks(index, state);
+    renderBooks(books, results, resultTemplate);
     showResults(true);
+    const searchText = normalize(state.q).length >= 3;
     share.hidden = books.length === 0;
-    count.textContent = books.length ? plural(books.length) : 'No books match.';
+    count.textContent = books.length ? plural(books.length) : searchText ? 'Searching…' : 'No books match.';
+    if (!searchText) return;
+
+    await new Promise(resolve => setTimeout(resolve, 200)); // wait for a pause in typing
+    if (turn !== latest) return;
+    const shown = new Set(books);
+    const others = filterBooks(index, state).filter(book => !shown.has(book));
+    const found = await findInText(state.q, others)
+      .catch(() => undefined); // the text search didn’t load
+    if (turn !== latest) return;
+    if (!found) {
+      if (!books.length) count.textContent = 'No titles or authors match.';
+      return;
+    }
+    renderBooks(found.map(({ book }) => book), textList, textTemplate);
+    textList.querySelectorAll('[data-excerpt]').forEach((element, i) => {
+      element.innerHTML = found[i].excerpt; // the site's own text, escaped by Pagefind
+    });
+    textResults.hidden = found.length === 0;
+    share.hidden = books.length + found.length === 0;
+    count.textContent =
+      books.length && found.length ? `${plural(books.length)}, ${found.length} more inside the text` :
+      found.length ? `${plural(found.length)}, found inside the text` :
+      books.length ? plural(books.length) : 'No books match.';
   } catch {
     if (turn !== latest) return;
     showResults(false);
