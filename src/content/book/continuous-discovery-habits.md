@@ -1,6 +1,7 @@
 ---
 title: "Continuous Discovery Habits, Discover Products that Create Customer Value and Business"
 author: Teresa Torres
+genres: ["Business"]
 startDate: 2023-06-14
 finishDate: 2023-09-22
 added: 2023-07-01

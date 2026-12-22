@@ -1,6 +1,7 @@
 ---
 title: "The Power of Now"
 author: Eckhart Tolle
+genres: ["Psychology & self-help"]
 #startDate:
 finishDate: 2021-01-10
 added: 2021-01-10

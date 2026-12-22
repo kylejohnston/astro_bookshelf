@@ -1,6 +1,7 @@
 ---
 title: "In Praise of Shadows"
 author: Junʼichirō Tanizaki
+genres: ["Design & creativity"]
 startDate: 2023-07-11
 finishDate: 2023-08-12
 added: 2023-08-12

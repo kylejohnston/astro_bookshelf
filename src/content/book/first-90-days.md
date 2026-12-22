@@ -1,6 +1,7 @@
 ---
 title: "The First 90 Days"
 author: Michael D. Watkins
+genres: ["Business"]
 startDate: 2016-11-01
 finishDate: 2016-11-01
 added: 2016-11-01

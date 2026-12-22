@@ -1,6 +1,7 @@
 ---
 title: "Just the Good Stuff"
 author: Jim VandeHei
+genres: ["Business", "Psychology & self-help"]
 startDate: 2025-01-26
 finishDate: 2025-02-01
 added: 2025-02-01

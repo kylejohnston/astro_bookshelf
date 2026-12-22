@@ -1,6 +1,7 @@
 ---
 title: "The Rook"
 author: Daniel O'Malley
+genres: ["Fantasy & horror", "Mystery & thriller"]
 startDate: 2025-05-04
 finishDate: 2025-05-16
 added: 2025-05-16

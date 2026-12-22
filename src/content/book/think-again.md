@@ -1,6 +1,7 @@
 ---
 title: "Think Again"
 author: Adam Grant
+genres: ["Psychology & self-help", "Business"]
 #startDate:
 finishDate: 2021-11-12
 added: 2021-11-12

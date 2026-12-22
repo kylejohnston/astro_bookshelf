@@ -1,6 +1,7 @@
 ---
 title: "The Fifth Season"
 author: N.K. Jemisin
+genres: ["Fantasy & horror", "Science fiction"]
 #startDate:
 finishDate: 2021-04-06
 added: 2021-04-06

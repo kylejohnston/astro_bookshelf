@@ -1,6 +1,7 @@
 ---
 title: "Station Eleven"
 author: Emily St. John Mandel
+genres: ["Literary & general fiction", "Science fiction"]
 #startDate:
 finishDate: 2021-09-12
 added: 2021-09-12

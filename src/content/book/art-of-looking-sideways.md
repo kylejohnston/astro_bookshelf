@@ -1,6 +1,7 @@
 ---
 title: "The Art of Looking Sideways"
 author: Alan Fletcher
+genres: ["Design & creativity"]
 # startDate:
 finishDate: 2015-07-26
 added: 2015-07-26

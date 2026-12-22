@@ -1,6 +1,7 @@
 ---
 title: "Pricing Design"
 author: Daniel Mall
+genres: ["Business", "Design & creativity"]
 # startDate:
 finishDate: 2016-05-15
 added: 2016-05-15

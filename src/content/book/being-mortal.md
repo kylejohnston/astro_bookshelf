@@ -1,6 +1,7 @@
 ---
 title: "Being Mortal"
 author: Atul Gawande
+genres: ["Science & nature"]
 #startDate:
 finishDate: 2021-10-07
 added: 2021-10-07

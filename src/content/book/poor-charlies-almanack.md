@@ -1,6 +1,7 @@
 ---
 title: "Poor Charlie's Almanack: The Essential Wit and Wisdom of Charles T. Munger"
 author: Charles T. Munger
+genres: ["Business"]
 startDate: 2024-03-15
 finishDate: 2024-03-31
 added: 2024-03-31

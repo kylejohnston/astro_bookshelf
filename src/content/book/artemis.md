@@ -1,6 +1,7 @@
 ---
 title: "Artemis"
 author: Andy Weir
+genres: ["Science fiction", "Mystery & thriller"]
 #startDate:
 finishDate: 2019-03-03
 added: 2019-03-03

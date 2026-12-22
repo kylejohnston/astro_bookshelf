@@ -1,6 +1,7 @@
 ---
 title: "The Spy Who Came in from the Cold"
 author: John Le Carré
+genres: ["Mystery & thriller"]
 #startDate:
 finishDate: 2021-04-25
 added: 2021-04-25

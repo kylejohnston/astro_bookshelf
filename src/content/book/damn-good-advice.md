@@ -1,6 +1,7 @@
 ---
 title: "Damn Good Advice (For People with Talent!)"
 author: George Lois
+genres: ["Design & creativity"]
 startDate: 2013-06-01
 finishDate: 2013-06-01
 added: 2013-06-01

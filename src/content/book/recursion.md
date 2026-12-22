@@ -1,6 +1,7 @@
 ---
 title: "Recursion"
 author: Blake Crouch
+genres: ["Science fiction", "Mystery & thriller"]
 startDate: 2024-10-05
 finishDate: 2024-10-12
 added: 2024-10-12

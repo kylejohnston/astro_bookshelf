@@ -1,6 +1,7 @@
 ---
 title: "Tomorrow, and Tomorrow, and Tomorrow"
 author: Gabrielle Zevin
+genres: ["Literary & general fiction"]
 startDate: 2023-01-01
 finishDate: 2023-01-22
 added: 2023-01-01

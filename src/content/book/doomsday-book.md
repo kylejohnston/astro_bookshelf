@@ -1,6 +1,7 @@
 ---
 title: "Doomsday Book"
 author: Connie Willis
+genres: ["Science fiction", "Literary & general fiction"]
 startDate: 2025-08-14
 finishDate: 2025-08-27
 added: 2025-08-27

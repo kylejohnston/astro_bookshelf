@@ -1,6 +1,7 @@
 ---
 title: "Carl’s Doomsday Scenario: Dungeon Crawler Carl Book 2"
 author: Matt Dinniman
+genres: ["Fantasy & horror", "Science fiction"]
 startDate: 2025-09-07
 finishDate: 2025-09-28
 added: 2025-09-28

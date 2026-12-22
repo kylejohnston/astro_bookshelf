@@ -1,6 +1,7 @@
 ---
 title: "The Overstory"
 author: Richard Powers
+genres: ["Literary & general fiction"]
 startDate: 2022-09-22
 finishDate: 2022-10-09
 added: 2022-09-22

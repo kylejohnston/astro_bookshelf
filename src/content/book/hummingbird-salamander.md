@@ -1,6 +1,7 @@
 ---
 title: "Hummingbird Salamander"
 author: Jeff VanderMeer
+genres: ["Mystery & thriller", "Science fiction"]
 #startDate:
 finishDate: 2021-10-14
 added: 2021-10-14

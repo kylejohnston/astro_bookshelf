@@ -1,6 +1,7 @@
 ---
 title: "A User Guide to the Creative Mind"
 author: Dave Birss
+genres: ["Design & creativity", "Psychology & self-help"]
 startDate: 2016-04-14
 finishDate: 2016-04-14
 added: 2016-04-14

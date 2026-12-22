@@ -1,6 +1,7 @@
 ---
 title: "The Righteous Mind: Why Good People are Divided by Politics and Religion"
 author: Jonathan Haidt
+genres: ["Psychology & self-help", "History & politics"]
 #startDate:
 finishDate: 2018-08-21
 added: 2018-08-21

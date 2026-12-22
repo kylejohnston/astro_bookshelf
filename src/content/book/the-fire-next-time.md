@@ -1,6 +1,7 @@
 ---
 title: "The Fire Next Time"
 author: James Baldwin
+genres: ["History & politics", "Biography & memoir"]
 # startDate:
 finishDate: 2020-07-29
 added: 2020-07-29

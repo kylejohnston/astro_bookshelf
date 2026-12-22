@@ -1,6 +1,7 @@
 ---
 title: "Never Let Me Go"
 author: Kazuo Ishiguro
+genres: ["Literary & general fiction", "Science fiction"]
 #startDate:
 finishDate: 2021-03-07
 added: 2021-03-07

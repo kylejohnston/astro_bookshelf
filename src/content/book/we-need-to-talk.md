@@ -1,6 +1,7 @@
 ---
 title: "We Need to Talk. How to Have Conversations That Matter"
 author: Celeste Headlee
+genres: ["Psychology & self-help"]
 startDate: 2023-01-22
 finishDate: 2023-02-06
 added: 2023-01-22

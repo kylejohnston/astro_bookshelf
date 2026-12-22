@@ -1,6 +1,7 @@
 ---
 title: "The Mountain in the Sea"
 author: Ray Nayler
+genres: ["Science fiction", "Mystery & thriller"]
 startDate: 2023-08-12
 finishDate: 2023-09-03
 added: 2023-09-03

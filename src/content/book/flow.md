@@ -1,6 +1,7 @@
 ---
 title: "Flow, The Psychology of Optimal Experience"
 author: Mihaly Csikszentmihalyi
+genres: ["Psychology & self-help"]
 # startDate:
 finishDate: 2019-01-20
 added: 2019-01-20

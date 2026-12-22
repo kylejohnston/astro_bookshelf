@@ -1,6 +1,7 @@
 ---
 title: "Branding in five and a half steps"
 author: Michael Johnson
+genres: ["Design & creativity", "Business"]
 # startDate:
 finishDate: 2016-12-04
 added: 2016-12-04

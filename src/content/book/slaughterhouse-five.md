@@ -1,6 +1,7 @@
 ---
 title: "Slaughterhouse Five"
 author: Kurt Vonnegut
+genres: ["Literary & general fiction", "Science fiction"]
 #startDate:
 finishDate: 2016-05-06
 added: 2016-05-06

@@ -1,6 +1,7 @@
 ---
 title: "The Life That's Waiting"
 author: Brianna Wiest
+genres: ["Psychology & self-help"]
 startDate: 2026-05-31
 finishDate: 2026-06-09
 added: 2026-06-09

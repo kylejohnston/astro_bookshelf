@@ -1,6 +1,7 @@
 ---
 title: "The Obstacle is the Way: The Timeless Art of Turning Trials into Triumph"
 author: Ryan Holiday
+genres: ["Psychology & self-help"]
 #startDate:
 finishDate: 2016-06-12
 added: 2016-06-12

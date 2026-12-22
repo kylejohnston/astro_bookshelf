@@ -1,6 +1,7 @@
 ---
 title: "Van Gogh: The Life"
 author: Steven Naifeh and Gregory White Smith
+genres: ["Biography & memoir", "Design & creativity"]
 #startDate:
 finishDate: 2021-02-24
 added: 2021-02-24

@@ -1,6 +1,7 @@
 ---
 title: "Seveneves"
 author: Neal Stephenson
+genres: ["Science fiction"]
 #startDate:
 finishDate: 2021-07-03
 added: 2021-07-03

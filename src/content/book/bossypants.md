@@ -1,6 +1,7 @@
 ---
 title: "Bossypants"
 author: Tina Fey
+genres: ["Biography & memoir"]
 # startDate:
 finishDate: 2018-06-17
 added: 2018-06-17

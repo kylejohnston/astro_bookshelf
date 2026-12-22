@@ -1,6 +1,7 @@
 ---
 title: "How Google Works"
 author: Eric Schmidt, Jonathan Rosenberg
+genres: ["Business"]
 # startDate:
 finishDate: 2015-01-02
 added: 2015-01-02

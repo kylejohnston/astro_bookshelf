@@ -1,6 +1,7 @@
 ---
 title: "How High We Go in the Dark"
 author: Sequoia Nagamatsu
+genres: ["Science fiction", "Literary & general fiction"]
 startDate: 2022-06-13
 finishDate: 2022-06-21
 added: 2022-06-21

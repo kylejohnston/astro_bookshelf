@@ -1,6 +1,7 @@
 ---
 title: "Dark Matter"
 author: Blake Crouch
+genres: ["Science fiction", "Mystery & thriller"]
 # startDate:
 finishDate: 2019-09-21
 added: 2019-09-21

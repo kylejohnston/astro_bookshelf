@@ -1,6 +1,7 @@
 ---
 title: ""
 author: TK
+genres: [] # one or two from src/lib/genres.ts
 startDate: 2026-01-01
 finishDate: 2026-01-01
 added: 2026-01-01

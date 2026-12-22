@@ -1,6 +1,7 @@
 ---
 title: "Infinity Gate"
 author: M. R. Carey
+genres: ["Science fiction"]
 startDate: 2025-06-11
 finishDate: 2025-06-27
 added: 2025-06-27

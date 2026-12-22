@@ -1,6 +1,7 @@
 ---
 title: "Tools of the Titans"
 author: Tim Ferriss
+genres: ["Psychology & self-help", "Business"]
 startDate: 2016-12-30
 finishDate: 2016-12-30
 added: 2016-12-30

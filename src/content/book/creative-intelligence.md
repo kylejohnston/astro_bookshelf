@@ -1,6 +1,7 @@
 ---
 title: "Creative Intelligence"
 author: Greg Storey
+genres: ["Technology", "Design & creativity"]
 startDate: 2025-07-10
 finishDate: 2025-07-19
 added: 2025-07-19

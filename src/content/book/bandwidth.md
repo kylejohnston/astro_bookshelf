@@ -1,6 +1,7 @@
 ---
 title: "Bandwidth"
 author: Elliot Peper
+genres: ["Science fiction", "Mystery & thriller"]
 # startDate:
 finishDate: 2018-04-21
 added: 2018-04-21

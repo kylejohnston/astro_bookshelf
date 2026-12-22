@@ -1,6 +1,7 @@
 ---
 title: "Doing Justice. A Prosecutor’s Thoughts on Crime, Punishment, and the Rule of Law"
 author: Preet Bharara
+genres: ["History & politics", "Biography & memoir"]
 #startDate:
 finishDate: 2019-10-31
 added: 2019-10-31

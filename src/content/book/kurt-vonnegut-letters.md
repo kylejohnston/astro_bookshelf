@@ -1,6 +1,7 @@
 ---
 title: "Kurt Vonnegut: Letters"
 author: Dan Wakefield
+genres: ["Biography & memoir"]
 startDate: 2026-07-26
 finishDate: 2026-08-13
 added: 2026-08-13

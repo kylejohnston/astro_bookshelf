@@ -1,6 +1,7 @@
 ---
 title: "Helen of Nowhere"
 author: Makenna Goodman
+genres: ["Literary & general fiction"]
 startDate: 2026-10-03
 finishDate: 2026-10-04
 added: 2026-10-04

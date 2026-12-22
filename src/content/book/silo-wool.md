@@ -1,6 +1,7 @@
 ---
 title: "Wool"
 author: Hugh Howey
+genres: ["Science fiction"]
 startDate: 2024-08-07
 finishDate: 2024-09-02
 added: 2024-09-02

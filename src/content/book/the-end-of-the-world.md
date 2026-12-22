@@ -1,6 +1,7 @@
 ---
 title: "The End of the World Is Just the Beginning: Mapping the Collapse of Globalization"
 author: Peter Zeihan
+genres: ["History & politics", "Business"]
 startDate: 2023-10-31
 finishDate: 2023-12-03
 added: 2023-12-03

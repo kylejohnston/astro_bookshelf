@@ -1,6 +1,7 @@
 ---
 title: "Blindsight"
 author: Peter Watts
+genres: ["Science fiction"]
 # startDate:
 finishDate: 2020-11-28
 added: 2020-11-28

@@ -1,6 +1,7 @@
 ---
 title: "How To: Absurd Scientific Advice for Common Real-World Problems"
 author: Randall Munroe
+genres: ["Science & nature"]
 # startDate:
 finishDate: 2020-07-21
 added: 2020-07-21

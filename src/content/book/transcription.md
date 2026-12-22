@@ -1,6 +1,7 @@
 ---
 title: "Transcription"
 author: Ben Lerner
+genres: ["Literary & general fiction"]
 startDate: 2026-08-24
 finishDate: 2026-08-26
 added: 2026-08-24

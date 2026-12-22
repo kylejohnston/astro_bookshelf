@@ -1,6 +1,7 @@
 ---
 title: "Victoria, The Queen"
 author: Julia Baird
+genres: ["Biography & memoir", "History & politics"]
 # startDate:
 finishDate: 2019-05-27
 added: 2019-05-27

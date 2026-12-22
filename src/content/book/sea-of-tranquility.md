@@ -1,6 +1,7 @@
 ---
 title: "Sea of Tranquility"
 author: Emily St. John Mandel
+genres: ["Science fiction", "Literary & general fiction"]
 startDate: 2022-06-05
 finishDate: 2022-06-12
 added: 2022-06-12

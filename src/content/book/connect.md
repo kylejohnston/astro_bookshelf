@@ -1,6 +1,7 @@
 ---
 title: "Connect"
 author: David Bradford, PhD & Carole Robin, PhD
+genres: ["Psychology & self-help"]
 startDate: 2025-03-17
 finishDate: 2025-04-07
 added: 2025-04-07

@@ -1,6 +1,7 @@
 ---
 title: "Zen and the Art of Motorcycle Maintenance"
 author: Robert M. Pirsig
+genres: ["Literary & general fiction", "Psychology & self-help"]
 # startDate:
 finishDate: 2019-12-07
 added: 2019-12-07

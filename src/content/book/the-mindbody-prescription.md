@@ -1,6 +1,7 @@
 ---
 title: "The Mindbody Prescription"
 author: John E. Sarno, M.D.
+genres: ["Psychology & self-help"]
 #startDate:
 finishDate: 2021-10-23
 added: 2021-10-23

@@ -1,6 +1,7 @@
 ---
 title: "The Making of the Atomic Bomb"
 author: Richard Rhodes
+genres: ["History & politics", "Science & nature"]
 startDate: 2026-08-27
 finishDate: 2026-09-25
 added: 2026-09-25

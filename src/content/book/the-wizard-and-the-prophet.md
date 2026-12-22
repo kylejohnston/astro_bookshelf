@@ -1,6 +1,7 @@
 ---
 title: "The Wizard and the Prophet"
 author: Charles C. Mann
+genres: ["Science & nature", "History & politics"]
 # startDate:
 finishDate: 2019-02-20
 added: 2019-02-20

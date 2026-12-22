@@ -1,6 +1,7 @@
 ---
 title: "Race Matters"
 author: Cornel West
+genres: ["History & politics"]
 # startDate:
 finishDate: 2020-06-21
 added: 2020-06-21

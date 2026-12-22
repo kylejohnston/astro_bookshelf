@@ -1,6 +1,7 @@
 ---
 title: "Upgrade"
 author: Blake Crouch
+genres: ["Science fiction", "Mystery & thriller"]
 startDate: 2025-06-28
 finishDate: 2025-06-29
 added: 2025-06-29

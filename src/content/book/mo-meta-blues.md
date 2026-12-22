@@ -1,6 +1,7 @@
 ---
 title: "Mo' Meta Blues"
 author: Ahmir "Questlove" Thompson
+genres: ["Biography & memoir"]
 # startDate:
 finishDate: 2013-07-13
 added: 2013-07-13

@@ -1,6 +1,7 @@
 ---
 title: "The Jungle Book"
 author: Rudyard Kipling
+genres: ["Literary & general fiction"]
 #startDate:
 finishDate: 2018-09-02
 added: 2018-09-02

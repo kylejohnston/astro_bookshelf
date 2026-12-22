@@ -1,6 +1,7 @@
 ---
 title: "All Systems Red: The Murderbot Diaries"
 author: Martha Wells
+genres: ["Science fiction"]
 startDate: 2025-05-04
 finishDate: 2025-05-07
 added: 2025-05-07

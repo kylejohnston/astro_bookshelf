@@ -1,6 +1,7 @@
 ---
 title: "The Peripheral"
 author: William Gibson
+genres: ["Science fiction"]
 startDate: 2024-01-15
 finishDate: 2024-02-10
 added: 2024-02-10

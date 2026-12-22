@@ -1,6 +1,7 @@
 ---
 title: "The Employees"
 author: Olga Ravn
+genres: ["Science fiction", "Literary & general fiction"]
 startDate: 2025-04-28
 finishDate: 2025-05-03
 added: 2025-05-03

@@ -1,6 +1,7 @@
 ---
 title: Zone One
 author: Colson Whitehead
+genres: ["Fantasy & horror", "Literary & general fiction"]
 startDate: 2022-03-26
 finishDate: 2022-04-10
 added: 2022-04-10

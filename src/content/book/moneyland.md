@@ -1,6 +1,7 @@
 ---
 title: "Moneyland"
 author: Oliver Bullough
+genres: ["History & politics", "Business"]
 #startDate:
 finishDate: 2021-12-16
 added: 2021-12-16

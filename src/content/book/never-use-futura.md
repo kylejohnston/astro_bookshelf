@@ -1,6 +1,7 @@
 ---
 title: "Never Use Futura"
 author: Douglas Thomas
+genres: ["Design & creativity"]
 startDate: 2023-09-02
 finishDate: 2023-09-04
 added: 2023-09-04

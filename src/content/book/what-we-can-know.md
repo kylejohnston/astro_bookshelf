@@ -1,6 +1,7 @@
 ---
 title: "What We Can Know"
 author: Ian McEwan
+genres: ["Literary & general fiction", "Science fiction"]
 startDate: 2026-03-23
 finishDate: 2026-04-02
 added: 2026-04-18

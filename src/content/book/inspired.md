@@ -1,6 +1,7 @@
 ---
 title: "Inspired, How to Create Tech Products Customers Love"
 author: Marty Cagan
+genres: ["Business"]
 #startDate:
 finishDate: 2021-03-13
 added: 2021-03-13

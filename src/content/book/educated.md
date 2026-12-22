@@ -1,6 +1,7 @@
 ---
 title: "Educated"
 author: Tara Westover
+genres: ["Biography & memoir"]
 # startDate:
 finishDate: 2020-04-27
 added: 2020-04-27

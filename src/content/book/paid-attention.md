@@ -1,6 +1,7 @@
 ---
 title: "Paid Attention. Innovative Advertising for a Digital World"
 author: Faris Yakob
+genres: ["Business"]
 #startDate:
 finishDate: 2015-09-07
 added: 2015-09-07

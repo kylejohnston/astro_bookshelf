@@ -1,6 +1,7 @@
 ---
 title: "The Machine Stops"
 author: E.M. Forster
+genres: ["Science fiction"]
 startDate: 2024-01-02
 finishDate: 2024-01-03
 added: 2024-01-03

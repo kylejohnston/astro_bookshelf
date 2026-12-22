@@ -1,6 +1,7 @@
 ---
 title: "In Ascension"
 author: Martin MacInnes
+genres: ["Science fiction", "Literary & general fiction"]
 startDate: 2024-09-12
 finishDate: 2024-09-22
 added: 2024-09-22

@@ -1,6 +1,7 @@
 ---
 title: "Influence, The Psychology of Persuasion"
 author: Robert B. Cialdini, Ph.D.
+genres: ["Psychology & self-help", "Business"]
 #startDate:
 finishDate: 2017-03-05
 added: 2017-03-05

@@ -1,6 +1,7 @@
 ---
 title: "Good Clean Fun: Misadventures in Sawdust at Offerman Woodshop"
 author: Nick Offerman
+genres: ["Design & creativity"]
 startDate: 2025-11-02
 finishDate: 2025-11-16
 added: 2025-11-16

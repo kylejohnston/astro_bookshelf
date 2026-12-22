@@ -1,6 +1,7 @@
 ---
 title: "Rosemary's Baby"
 author: Ira Levin
+genres: ["Fantasy & horror"]
 startDate: 2022-05-15
 finishDate: 2022-05-22
 added: 2022-05-22

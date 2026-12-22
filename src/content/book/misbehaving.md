@@ -1,6 +1,7 @@
 ---
 title: "Misbehaving: The Making of Behavioral Economics"
 author: Richard H. Thaler
+genres: ["Business", "Psychology & self-help"]
 #startDate:
 finishDate: 2018-01-03
 added: 2018-01-03

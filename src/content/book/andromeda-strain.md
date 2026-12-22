@@ -1,6 +1,7 @@
 ---
 title: "The Andromeda Strain"
 author: Michael Crichton
+genres: ["Science fiction", "Mystery & thriller"]
 # startDate:
 finishDate: 2019-09-25
 added: 2019-09-25

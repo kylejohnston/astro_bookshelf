@@ -1,6 +1,7 @@
 ---
 title: "Blood Meridian"
 author: Cormac McCarthy
+genres: ["Literary & general fiction"]
 # startDate:
 finishDate: 2020-03-07
 added: 2020-03-07

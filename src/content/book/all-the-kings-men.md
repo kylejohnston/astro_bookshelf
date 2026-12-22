@@ -1,6 +1,7 @@
 ---
 title: "All the King’s Men"
 author: Robert Penn Warren
+genres: ["Literary & general fiction"]
 # startDate:
 finishDate: 2018-07-24
 added: 2018-07-24

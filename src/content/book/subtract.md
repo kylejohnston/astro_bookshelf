@@ -1,6 +1,7 @@
 ---
 title: "Subtract"
 author: Leidy Klotz
+genres: ["Psychology & self-help", "Design & creativity"]
 startDate: 2025-09-26
 finishDate: 2025-10-03
 added: 2025-10-03

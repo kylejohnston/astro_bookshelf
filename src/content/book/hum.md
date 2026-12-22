@@ -1,6 +1,7 @@
 ---
 title: "Hum"
 author: Helen Phillips
+genres: ["Science fiction", "Literary & general fiction"]
 startDate: 2026-01-05
 finishDate: 2026-01-17
 added: 2026-01-17

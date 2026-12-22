@@ -1,6 +1,7 @@
 ---
 title: "Kitchen Confidential: Adventures in the Culinary Underbelly"
 author: Anthony Bourdain
+genres: ["Biography & memoir"]
 #startDate:
 finishDate: 2021-07-24
 added: 2021-07-24

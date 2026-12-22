@@ -1,6 +1,7 @@
 ---
 title: "The Checklist Manifesto: How to Get Things Right"
 author: Atul Gawande
+genres: ["Business", "Science & nature"]
 startDate: 2011-03-05
 finishDate: 2011-03-05
 added: 2011-03-05

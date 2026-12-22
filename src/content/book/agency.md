@@ -1,6 +1,7 @@
 ---
 title: "Agency"
 author: William Gibson
+genres: ["Science fiction"]
 startDate: 2024-02-18
 finishDate: 2024-03-12
 added: 2024-03-12

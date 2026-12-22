@@ -1,6 +1,7 @@
 ---
 title: "American Prometheus: The Tragedy and Triumph of J. Robert Oppenheimer"
 author: Kai Bird and Martin J. Sherwin
+genres: ["Biography & memoir", "History & politics"]
 startDate: 2022-03-05
 finishDate: 2022-03-24
 added: 2022-03-24

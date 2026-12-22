@@ -1,6 +1,7 @@
 ---
 title: "Dust"
 author: Hugh Howey
+genres: ["Science fiction"]
 startDate: 2024-09-28
 finishDate: 2024-10-04
 added: 2024-10-04

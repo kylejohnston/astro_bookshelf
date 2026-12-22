@@ -1,6 +1,7 @@
 ---
 title: "Termination Shock"
 author: Neal Stephenson
+genres: ["Science fiction"]
 startDate: 2024-07-08
 finishDate: 2024-08-06
 added: 2024-08-06

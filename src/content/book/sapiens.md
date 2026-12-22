@@ -1,6 +1,7 @@
 ---
 title: "Sapiens, A Brief History of Humankind"
 author: Yuval Noah Harari
+genres: ["History & politics", "Science & nature"]
 # startDate:
 finishDate: 2016-12-14
 added: 2016-12-14

@@ -1,6 +1,7 @@
 ---
 title: "The Power"
 author: Naomi Alderman
+genres: ["Science fiction", "Literary & general fiction"]
 #startDate:
 finishDate: 2021-04-18
 added: 2021-04-18

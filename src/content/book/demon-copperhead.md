@@ -1,6 +1,7 @@
 ---
 title: "Demon Copperhead"
 author: Barbara Kingsolver
+genres: ["Literary & general fiction"]
 startDate: 2025-09-07
 finishDate: 2025-09-21
 added: 2025-09-21

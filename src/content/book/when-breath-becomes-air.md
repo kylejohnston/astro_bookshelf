@@ -1,6 +1,7 @@
 ---
 title: "When Breath Becomes Air"
 author: Paul Kalanithi
+genres: ["Biography & memoir"]
 startDate: 2022-09-11
 finishDate: 2022-09-21
 added: 2022-09-11

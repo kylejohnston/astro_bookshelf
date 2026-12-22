@@ -1,6 +1,7 @@
 ---
 title: "Neuromancer"
 author: William Gibson
+genres: ["Science fiction"]
 startDate: 2022-05-22
 finishDate: 2022-05-29
 added: 2022-05-29

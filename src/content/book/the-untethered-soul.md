@@ -1,6 +1,7 @@
 ---
 title: "The Untethered Soul: The Journey Beyond Yourself"
 author: Michael A. Singer
+genres: ["Psychology & self-help"]
 startDate: 2023-03-18
 finishDate: 2023-04-06
 added: 2023-03-18

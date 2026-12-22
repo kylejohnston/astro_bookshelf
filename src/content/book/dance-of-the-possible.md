@@ -1,6 +1,7 @@
 ---
 title: "The Dance of the Possible: The Mostly Honest and Completely Irreverent Guide to Creativity"
 author: Scott Berkun
+genres: ["Design & creativity"]
 #startDate:
 finishDate: 2018-04-28
 added: 2018-04-28

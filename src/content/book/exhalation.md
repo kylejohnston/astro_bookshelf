@@ -1,6 +1,7 @@
 ---
 title: "Exhalation"
 author: Ted Chiang
+genres: ["Science fiction"]
 # startDate:
 finishDate: 2019-06-22
 added: 2019-06-22

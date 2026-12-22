@@ -1,6 +1,7 @@
 ---
 title: "Moby-Dick"
 author: Herman Melville
+genres: ["Literary & general fiction"]
 startDate: 2026-10-19
 finishDate: 2026-12-11
 added: 2026-12-11

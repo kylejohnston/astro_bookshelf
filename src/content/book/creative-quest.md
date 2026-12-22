@@ -1,6 +1,7 @@
 ---
 title: "Creative Quest"
 author: Questlove
+genres: ["Design & creativity", "Biography & memoir"]
 #startDate:
 finishDate: 2018-05-23
 added: 2018-05-23

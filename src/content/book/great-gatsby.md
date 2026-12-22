@@ -1,6 +1,7 @@
 ---
 title: "The Great Gatsby"
 author: F. Scott Fitzgerald
+genres: ["Literary & general fiction"]
 # startDate:
 finishDate: 2013-09-01
 added: 2013-09-01

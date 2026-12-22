@@ -1,6 +1,7 @@
 ---
 title: "Yearbook"
 author: Seth Rogen
+genres: ["Biography & memoir"]
 #startDate:
 finishDate: 2021-07-14
 added: 2021-07-14

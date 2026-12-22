@@ -1,6 +1,7 @@
 ---
 title: "The Premonition"
 author: Michael Lewis
+genres: ["Science & nature", "History & politics"]
 startDate: 2022-04-18
 finishDate: 2022-04-29
 added: 2022-04-29

@@ -1,6 +1,7 @@
 ---
 title: "Pandemic (The Extinction Files Book 1)"
 author: A.G. Riddle
+genres: ["Mystery & thriller", "Science fiction"]
 # startDate:
 finishDate: 2018-01-27
 added: 2018-01-27

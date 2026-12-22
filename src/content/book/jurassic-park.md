@@ -1,6 +1,7 @@
 ---
 title: "Jurassic Park"
 author: Michael Crichton
+genres: ["Science fiction", "Mystery & thriller"]
 startDate: 2022-05-29
 finishDate: 2022-06-05
 added: 2022-06-05

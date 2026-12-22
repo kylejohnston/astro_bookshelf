@@ -1,6 +1,7 @@
 ---
 title: "Creative Thinking: A Field Guide to Building Your Strategic Core"
 author: Angus Fletcher
+genres: ["Design & creativity", "Psychology & self-help"]
 startDate: 2023-11-10
 finishDate: 2023-11-19
 added: 2023-11-19

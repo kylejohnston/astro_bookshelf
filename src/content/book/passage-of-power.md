@@ -1,6 +1,7 @@
 ---
 title: "The Passage of Power"
 author: Robert A. Caro
+genres: ["Biography & memoir", "History & politics"]
 # startDate:
 finishDate: 2019-04-15
 added: 2019-04-15

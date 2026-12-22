@@ -1,6 +1,7 @@
 ---
 title: "The Remains of the Day"
 author: Kazuo Ishiguro
+genres: ["Literary & general fiction"]
 #startDate:
 finishDate: 2021-05-04
 added: 2021-05-04
