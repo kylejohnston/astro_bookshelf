@@ -106,9 +106,9 @@ Run `/init` first, because the project has no `CLAUDE.md`.
 ### 2. Genres
 
 - Add `genres` to the schema: one or two values from a fixed list, required. The list lives in one module shared by the schema, search and admin tool.
-- Proposed list **(my call)**:
+- List, approved by Kyle on 2026-12-21:
   - Fiction: Literary & general fiction, Science fiction, Fantasy & horror, Mystery & thriller
-  - Nonfiction: Biography & memoir, History & politics, Science & nature, Psychology & self-help, Business, Design & creativity
+  - Nonfiction: Biography & memoir, History & politics, True crime, Science & nature, Technology, Psychology & self-help, Business, Design & creativity
 - Backfill: Claude proposes genres for every book from its title, author, description and Open Library subjects. Kyle reviews one table and can change the list itself at that point. Nothing is written to the book files before that review.
 - New books: `npm run add` takes the ISBN from the Bookshop or Amazon link, or asks for it. It looks up Open Library with a short timeout and preselects suggested genres. If the lookup fails, the same picker appears with nothing selected.
 - Book pages show their genres, each linking to the shelf filtered by that genre.
