@@ -1,6 +1,6 @@
 ---
 title: "This is How They Tell Me the World Ends"
-author: Nicole Perloth
+author: Nicole Perlroth
 #startDate:
 finishDate: 2021-09-04
 added: 2021-09-04

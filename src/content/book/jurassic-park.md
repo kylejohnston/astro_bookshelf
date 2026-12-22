@@ -1,6 +1,6 @@
 ---
 title: "Jurassic Park"
-author: Michael Chrichton
+author: Michael Crichton
 startDate: 2022-05-29
 finishDate: 2022-06-05
 added: 2022-06-05
