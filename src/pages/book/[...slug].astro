@@ -1,17 +1,19 @@
 ---
-import { getCollection, render } from 'astro:content';
+import { render } from 'astro:content';
 import BookLayout from '../../layouts/BookLayout.astro';
+import { booksByRecency } from '../../lib/books';
+import { relatedBooks } from '../../lib/related';
 // 1. Generate a new path for every collection entry
 export async function getStaticPaths() {
-  const bookEntries = await getCollection('book');
-  return bookEntries.map(book => ({ params: { slug: book.id }, props: { book } }));
+  const bookEntries = await booksByRecency();
+  return bookEntries.map(book => ({ params: { slug: book.id }, props: { book, related: relatedBooks(book, bookEntries) } }));
 }
 // 2. When it's time to render, you can get the entry directly from the prop
-const { book } = Astro.props;
+const { book, related } = Astro.props;
 const { Content } = await render(book);
 ---
 
-<BookLayout {...book.data} body={book.body ?? ''}>
+<BookLayout {...book.data} body={book.body ?? ''} {related}>
   <Content />
 </BookLayout>
 
