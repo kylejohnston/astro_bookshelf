@@ -17,13 +17,13 @@ const fill = (active: boolean) => active
 const favLabel = favActive ? 'Show all books' : 'Show favorites';
 const gridLabel = gridActive ? 'Switch to list view' : 'Switch to grid view';
 ---
-<div class="col-span-1 m-0 pl-4 py-1.5 flex gap-2 content-start justify-end items-start">
+<div class="col-start-4 col-span-1 m-0 pl-4 py-1.5 flex gap-2 content-start justify-end items-start">
   <a href={favActive ? '/' : '/favorites'} class="icon-link" data-active={favActive || undefined} aria-label={favLabel} title={favLabel}>
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="icon" aria-hidden="true" {...fill(favActive)}>
       <path d={favActive ? heartSolid : heartOutline} />
     </svg>
   </a>
-  <a href={gridActive ? '/list' : '/'} class="icon-link" data-active={gridActive || undefined} aria-label={gridLabel} title={gridLabel}>
+  <a href={gridActive ? '/list' : '/'} class="icon-link" data-active={gridActive || undefined} aria-label={gridLabel} data-view-link={!favActive || undefined} title={gridLabel}>
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="icon" aria-hidden="true" {...fill(gridActive)}>
       <path d={squares} />
     </svg>

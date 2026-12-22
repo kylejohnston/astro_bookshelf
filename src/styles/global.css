@@ -45,8 +45,6 @@
         outline: 2px solid var(--color);
         outline-offset: 2px;
     }
-/* Match the search input to the 40px view toggles (24px icon + 8px padding). */
-.pagefind-ui { --pf-input-height: 40px; }
 body { @apply bg-gradient-to-b from-[#FDFBF7] to-[#F8F3E7] flex flex-col font-sans text-black md:flex-row; }
 /* TYPOGRAPHY */
 h1, .headline { font-size: clamp(2.813rem, 1.108rem + 8.52vw, 7.5rem) !important; @apply font-headline uppercase text-balance leading-[85%]; }
@@ -92,7 +90,6 @@ nav a { @apply md:relative md:right-0.5; }
 .logo-tall { width: 24px; height: 65px; @apply hidden mb-2 md:block; }
 .logo-wide { width: 65px; height: 24px; @apply mr-2 md:hidden; }
 .col-span-3 { grid-column: 1 / span 3; }
-.pagefind-ui { margin-top: 6px; }
 
 /* CONTENT */
 main.content { @apply w-full; }

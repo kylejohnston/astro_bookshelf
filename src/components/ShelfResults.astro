@@ -1,0 +1,26 @@
+---
+// Where search results appear, in the same format as the page's own shelf.
+// src/scripts/shelf-search.ts copies the template for each book.
+interface Props { view: 'grid' | 'list' }
+const { view } = Astro.props;
+---
+
+{view === 'grid' ? (
+	<section aria-label="Search results" data-results hidden
+		class="px-4 py-4 gap-4 grid grid-cols-2 items-end md:grid-cols-4 md:px-8 md:py-8 md:gap-8"></section>
+	<template data-result>
+		<article class="post-preview grid items-end">
+			<a data-link><img class="book-cover" width="480" loading="lazy" decoding="async" data-cover /></a>
+			<p class="font-mono text-sm! text-center mt-3 text-gray-600"><a data-link data-badge></a>&nbsp;</p>
+		</article>
+	</template>
+) : (
+	<section aria-label="Search results" data-results hidden class="px-4 py-4 md:px-8 md:py-8"></section>
+	<template data-result>
+		<p>
+			<a class="font-normal" data-link data-title></a><br>
+			<span class="text-base font-normal" data-author></span> &centerdot;{" "}
+			<span class="text-base! text-gray-500"><span data-date></span><span data-fav> &centerdot; ♥︎</span><span data-notes> &centerdot; <a data-link>Notes</a></span></span>
+		</p>
+	</template>
+)}
