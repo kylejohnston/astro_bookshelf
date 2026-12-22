@@ -85,19 +85,25 @@ interface Pagefind {
   search(query: string): Promise<{ results: { data(): Promise<{ url: string; content: string; excerpt: string }> }[] }>;
 }
 
-/** Books whose description or notes contain the query, best first */
-async function findInText(query: string, books: IndexEntry[]) {
+/** Up to 12 books whose description or notes contain the query, best first */
+async function findInText(query: string, books: IndexEntry[], isCurrent: () => boolean) {
   const path = '/pagefind/pagefind.js'; // written after the build, so it can't be bundled
   const pagefind: Pagefind = await import(/* @vite-ignore */ path);
   const { results } = await pagefind.search(query);
-  const pages = await Promise.all(results.slice(0, 30).map(result => result.data()));
   const byPath = new Map(books.map(book => [bookPath(book.id), book]));
-  return pages.flatMap(({ url, content, excerpt }) => {
-    const book = byPath.get(url.replace(/\.html$/, ''));
+  const found: { book: IndexEntry; excerpt: string }[] = [];
+
+  for (let i = 0; i < results.length && found.length < 12 && isCurrent(); i += 30) {
+    const pages = await Promise.all(results.slice(i, i + 30).map(result => result.data()));
     // Pagefind also matches parts of words, and every book has this heading
-    const matches = hasWordStart(content.replace('Notes & Highlights', ''), query);
-    return book && matches ? [{ book, excerpt }] : [];
-  }).slice(0, 12);
+    const matches = pages.filter(({ content }) => hasWordStart(content.replace('Notes & Highlights', ''), query));
+    if (!matches.length) break; // only parts of words from here on
+    for (const { url, excerpt } of matches) {
+      const book = byPath.get(url.replace(/\.html$/, ''));
+      if (book) found.push({ book, excerpt });
+    }
+  }
+  return found.slice(0, 12);
 }
 
 const plural = (n: number) => `${n} ${n === 1 ? 'book' : 'books'}`;
@@ -105,7 +111,7 @@ const plural = (n: number) => `${n} ${n === 1 ? 'book' : 'books'}`;
 function showResults(show: boolean) {
   shelf.hidden = show;
   results.hidden = !show;
-  textResults.hidden = true;
+  if (!show) textResults.hidden = true;
 }
 
 let latest = 0;
@@ -131,19 +137,27 @@ async function update() {
     const books = searchBooks(index, state);
     renderBooks(books, results, resultTemplate);
     showResults(true);
-    const searchText = normalize(state.q).length >= 3;
     share.hidden = books.length === 0;
-    count.textContent = books.length ? plural(books.length) : searchText ? 'Searching…' : 'No books match.';
-    if (!searchText) return;
 
-    await new Promise(resolve => setTimeout(resolve, 200)); // wait for a pause in typing
-    if (turn !== latest) return;
+    if (normalize(state.q)) {
+      // Wait for a pause in typing, so the count isn't announced for every letter
+      await new Promise(resolve => setTimeout(resolve, 250));
+      if (turn !== latest) return;
+    }
+    const searchText = normalize(state.q).length >= 3;
+    count.textContent = books.length ? plural(books.length) : searchText ? 'Searching…' : 'No books match.';
+    if (!searchText) {
+      textResults.hidden = true;
+      return;
+    }
+
     const shown = new Set(books);
     const others = filterBooks(index, state).filter(book => !shown.has(book));
-    const found = await findInText(state.q, others)
+    const found = await findInText(state.q, others, () => turn === latest)
       .catch(() => undefined); // the text search didn’t load
     if (turn !== latest) return;
     if (!found) {
+      textResults.hidden = true;
       if (!books.length) count.textContent = 'No titles or authors match.';
       return;
     }
@@ -193,8 +207,11 @@ share.addEventListener('click', async () => {
   link.search = stateToParams(readControls());
 
   if (useShareSheet) {
-    await navigator.share({ url: link.href }).catch(() => {}); // closing the sheet rejects
-    return;
+    try {
+      return await navigator.share({ url: link.href });
+    } catch (error) {
+      if ((error as Error).name === 'AbortError') return; // the sheet was closed
+    }
   }
   try {
     await navigator.clipboard.writeText(link.href);
@@ -212,4 +229,11 @@ function restore() {
   update();
 }
 addEventListener('popstate', restore);
-restore();
+
+if (!isActive(parseState(new URLSearchParams(location.search))) && isActive(readControls())) {
+  // Someone started searching before this script loaded
+  saveUrl('replaceState');
+  update();
+} else {
+  restore();
+}
