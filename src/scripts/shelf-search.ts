@@ -2,7 +2,7 @@
 // search, so any result can be shared, reloaded or returned to with Back.
 import { bookPath } from '../lib/urls';
 import {
-  filterBooks, hasWordStart, isActive, normalize, parseState, searchBooks, stateToParams, type IndexEntry, type SearchState,
+  countLabel, filterBooks, hasWordStart, isActive, normalize, parseState, searchBooks, stateToParams, type IndexEntry, type SearchState,
 } from '../lib/search';
 
 const find = <T extends HTMLElement>(selector: string) => document.querySelector<T>(selector)!;
@@ -103,8 +103,6 @@ async function findInText(query: string, books: IndexEntry[], isCurrent: () => b
   return found.slice(0, 12);
 }
 
-const plural = (n: number) => `${n} ${n === 1 ? 'book' : 'books'}`;
-
 function showResults(show: boolean) {
   shelf.hidden = show;
   results.hidden = !show;
@@ -147,7 +145,7 @@ async function update() {
       if (turn !== latest) return;
     }
     const searchText = normalize(state.q).length >= 3;
-    count.textContent = books.length ? plural(books.length) : searchText ? 'Searching…' : 'No books match.';
+    count.textContent = books.length ? countLabel(books.length, state) : searchText ? 'Searching…' : `${countLabel(0, state)} match.`;
     if (!searchText) {
       textResults.hidden = true;
       return;
@@ -169,9 +167,9 @@ async function update() {
     });
     textResults.hidden = found.length === 0;
     count.textContent =
-      books.length && found.length ? `${plural(books.length)}, ${found.length} more inside the text` :
-      found.length ? `${plural(found.length)}, found inside the text` :
-      books.length ? plural(books.length) : 'No books match.';
+      books.length && found.length ? `${countLabel(books.length, state)}, ${found.length} more inside the text` :
+      found.length ? `${countLabel(found.length, state)}, found inside the text` :
+      books.length ? countLabel(books.length, state) : `${countLabel(0, state)} match.`;
   } catch {
     if (turn !== latest) return;
     showResults(false);
