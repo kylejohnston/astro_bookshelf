@@ -128,7 +128,7 @@ Run `/init` first, because the project has no `CLAUDE.md`.
 - Filters work with no query. Different filters combine with AND. Genre allows one value at a time **(my call)**.
 - Clearing everything restores the original page and its pagination.
 - State lives in the URL: `?q=`, `genre`, `year`, `fav`, `notes`. Opening such a URL shows the same results. Typing replaces the history entry; choosing a filter adds one, so Back works.
-- **Changed 2026-12-22, after Kyle tried it:** there is no Copy link button, because the address bar already holds the link. Favorites and notes are icon buttons beside the search box, the clear button is an icon inside it, and genre and year appear in a row under the result count only while a search or filter is active.
+- **Changed 2026-12-22, after Kyle tried it:** there is no Copy link button, because the address bar already holds the link. Favorites and notes are icon buttons beside the search box, the clear button is an icon inside it, and a filter button shows and hides a row with genre and year. The row opens by itself when a link already filters by one of them.
 - Genres on book pages link to the shelf filtered by that genre.
 - The result count is announced to screen readers. No results shows a message and a button to clear the filters.
 

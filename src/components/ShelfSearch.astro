@@ -24,7 +24,7 @@ const years = [...new Set(dates.map(date => date.getUTCFullYear()))].sort((a, b)
 		<ViewToggle {view} />
 	</div>
 	<p role="status" data-count></p>
-	<div class="filters" role="group" aria-labelledby="filter-label" data-filters hidden>
+	<div class="filters" id="shelf-filters" role="group" aria-labelledby="filter-label" data-filters hidden>
 		<span id="filter-label">Filter by</span>
 		<select name="genre" aria-label="Genre">
 			<option value="">Any genre</option>
@@ -52,7 +52,7 @@ const years = [...new Set(dates.map(date => date.getUTCFullYear()))].sort((a, b)
 		color: var(--dark);
 	}
 	/* 16px stops iOS zooming in when the field is focused */
-	input { width: 100%; height: 40px; padding: 0 2.75rem 0 0.75rem; font-size: 1rem; border-radius: 12px; text-overflow: ellipsis; }
+	input { width: 100%; height: 40px; padding: 0 2.5rem 0 0.75rem; font-size: 1rem; border-radius: 12px; text-overflow: ellipsis; }
 	input::placeholder { color: var(--mid); opacity: 1; }
 	input::-webkit-search-cancel-button { display: none; } /* the clear button replaces it */
 
@@ -62,7 +62,7 @@ const years = [...new Set(dates.map(date => date.getUTCFullYear()))].sort((a, b)
 	/* Stays rendered while empty, so screen readers announce the first result */
 	p { margin: 0; font-size: 1rem !important; line-height: 1.5rem !important; }
 	/* Room for the count as soon as a search starts, so nothing jumps when it arrives */
-	p:has(+ .filters:not([hidden])) { margin-top: 0.75rem; min-height: 1.5rem; }
+	form[data-active] p { margin-top: 0.75rem; min-height: 1.5rem; }
 
 	.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 0.75rem; font-size: 0.875rem; }
 	.filters span { margin-right: 0.25rem; }

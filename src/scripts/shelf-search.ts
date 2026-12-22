@@ -17,6 +17,7 @@ const textTemplate = find<HTMLTemplateElement>('template[data-text-result]');
 const count = find('[data-count]');
 const clear = find<HTMLButtonElement>('[data-clear]');
 const filters = find('[data-filters]');
+const filterButton = find<HTMLButtonElement>('[data-filter-button]');
 const viewLinks = document.querySelectorAll<HTMLAnchorElement>('[data-view-link]');
 
 const field = (name: string) => form.elements.namedItem(name) as HTMLInputElement;
@@ -110,6 +111,13 @@ function showResults(show: boolean) {
   if (!show) textResults.hidden = true;
 }
 
+function showFilters(show: boolean) {
+  filters.hidden = !show;
+  filterButton.ariaExpanded = String(show);
+  // Stays lit when the row is closed but still filtering
+  filterButton.toggleAttribute('data-active', show || Boolean(field('genre').value || field('year').value));
+}
+
 let latest = 0;
 async function update() {
   const turn = ++latest; // a slower, earlier update must not replace this one
@@ -118,9 +126,8 @@ async function update() {
   const params = stateToParams(state);
 
   viewLinks.forEach(link => { link.search = params; });
-  // Hiding the control in use would lose the keyboard's place
-  if (!active && filters.contains(document.activeElement)) field('q').focus();
-  clear.hidden = filters.hidden = !active;
+  clear.hidden = !active;
+  form.toggleAttribute('data-active', active);
   if (!active) {
     showResults(false);
     count.textContent = '';
@@ -186,15 +193,21 @@ form.addEventListener('input', event => {
   update();
 });
 
+filterButton.addEventListener('click', () => showFilters(filters.hidden));
+
 clear.addEventListener('click', () => {
   form.reset();
+  showFilters(false);
   saveUrl('pushState');
   update();
   field('q').focus();
 });
 
 function restore() {
-  setControls(parseState(new URLSearchParams(location.search)));
+  const state = parseState(new URLSearchParams(location.search));
+  setControls(state);
+  // Show what a shared or genre link filters by, and don't close a row in use
+  showFilters(!filters.hidden || Boolean(state.genre || state.year));
   update();
 }
 addEventListener('popstate', restore);
