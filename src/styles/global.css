@@ -35,7 +35,7 @@
 /* View toggles (ViewToggle.astro). Rings use outline, not border, so no state changes the icon's size. */
 .icon-link {
     padding: 8px;
-    outline: 1px solid hsla(24, 8%, 88%, 0.5);
+    outline: 1px solid hsla(24, 8%, 88%, 0.0);
     outline-offset: -1px;
     border-radius: 8px;
     transition: background-color 200ms ease-in-out, outline-color 200ms ease-in-out, box-shadow 200ms ease-in-out;
